@@ -2,6 +2,1815 @@
  "docs": [
   {
    "counts": {
+    "a": 1,
+    "additional": 1,
+    "administration": 1,
+    "affordable": 2,
+    "american": 1,
+    "and": 4,
+    "are": 3,
+    "as": 1,
+    "at": 1,
+    "bad": 1,
+    "budgets": 1,
+    "business": 1,
+    "businesses": 3,
+    "coloradans": 1,
+    "colorado": 1,
+    "coming": 1,
+    "consistent": 1,
+    "consumers": 1,
+    "cost": 1,
+    "costs": 2,
+    "counting": 1,
+    "doing": 1,
+    "drive": 1,
+    "especially": 1,
+    "everyday": 1,
+    "families": 1,
+    "federal": 1,
+    "for": 3,
+    "form": 1,
+    "goods": 1,
+    "help": 1,
+    "higher": 1,
+    "holiday": 1,
+    "i": 1,
+    "in": 1,
+    "increase": 1,
+    "less": 1,
+    "life": 2,
+    "looking": 1,
+    "lower": 2,
+    "make": 2,
+    "more": 1,
+    "new": 1,
+    "of": 3,
+    "on": 1,
+    "policies": 1,
+    "policy": 1,
+    "prepare": 1,
+    "price": 1,
+    "pursue": 1,
+    "season": 1,
+    "shopping": 1,
+    "small": 2,
+    "strengthen": 1,
+    "stretch": 1,
+    "tariffs": 2,
+    "taxes": 1,
+    "that": 1,
+    "the": 5,
+    "their": 1,
+    "these": 1,
+    "time": 1,
+    "to": 3,
+    "trade": 2,
+    "up": 1,
+    "urge": 1,
+    "ways": 1,
+    "will": 1
+   },
+   "date": "2026-11-25",
+   "entries": {
+    "administration": [
+     0
+    ],
+    "affordable": [
+     0
+    ],
+    "american": [
+     0
+    ],
+    "and": [
+     0
+    ],
+    "businesses": [
+     0
+    ],
+    "consumers": [
+     0
+    ],
+    "costs": [
+     0
+    ],
+    "federal": [
+     0
+    ],
+    "for": [
+     0
+    ],
+    "i": [
+     0
+    ],
+    "life": [
+     0
+    ],
+    "lower": [
+     0
+    ],
+    "make": [
+     0
+    ],
+    "more": [
+     0
+    ],
+    "policies": [
+     0
+    ],
+    "pursue": [
+     0
+    ],
+    "small": [
+     0
+    ],
+    "strengthen": [
+     0
+    ],
+    "that": [
+     0
+    ],
+    "the": [
+     0
+    ],
+    "to": [
+     0
+    ],
+    "trade": [
+     0
+    ],
+    "urge": [
+     0
+    ]
+   },
+   "excerpts": [
+    "I urge the federal administration to pursue trade policies that lower costs for consumers, strengthen American small businesses, and make life more affordable,"
+   ],
+   "id": "2026-11-25-governor-news-governor-polis-urges-end-tariffs-ahead-holiday",
+   "location": "Colorado",
+   "msent": {
+    "a": 1,
+    "additional": 1,
+    "administration": 1,
+    "affordable": 2,
+    "american": 1,
+    "and": 3,
+    "are": 2,
+    "as": 1,
+    "at": 1,
+    "bad": 1,
+    "budgets": 1,
+    "business": 1,
+    "businesses": 2,
+    "coloradans": 1,
+    "colorado": 1,
+    "coming": 1,
+    "consistent": 1,
+    "consumers": 1,
+    "cost": 1,
+    "costs": 2,
+    "counting": 1,
+    "doing": 1,
+    "drive": 1,
+    "especially": 1,
+    "everyday": 1,
+    "families": 1,
+    "federal": 1,
+    "for": 2,
+    "form": 1,
+    "goods": 1,
+    "help": 1,
+    "higher": 1,
+    "holiday": 1,
+    "i": 1,
+    "in": 1,
+    "increase": 1,
+    "less": 1,
+    "life": 2,
+    "looking": 1,
+    "lower": 2,
+    "make": 2,
+    "more": 1,
+    "new": 1,
+    "of": 2,
+    "on": 1,
+    "policies": 1,
+    "policy": 1,
+    "prepare": 1,
+    "price": 1,
+    "pursue": 1,
+    "season": 1,
+    "shopping": 1,
+    "small": 2,
+    "strengthen": 1,
+    "stretch": 1,
+    "tariffs": 2,
+    "taxes": 1,
+    "that": 1,
+    "the": 3,
+    "their": 1,
+    "these": 1,
+    "time": 1,
+    "to": 3,
+    "trade": 2,
+    "up": 1,
+    "urge": 1,
+    "ways": 1,
+    "will": 1
+   },
+   "n_sentences": 3,
+   "note": "Press release, Office of the Governor; only the passages quoted as Governor Polis's own words",
+   "source": "colorado.gov",
+   "source_type": "Statement",
+   "title": "Governor Polis Urges End to Tariffs Ahead of the Holiday Shopping Season",
+   "type": "statement",
+   "url": "https://www.colorado.gov/governor/news/governor-polis-urges-end-tariffs-ahead-holiday-shopping-season",
+   "words": 93
+  },
+  {
+   "counts": {
+    "a": 4,
+    "able": 1,
+    "all": 2,
+    "also": 2,
+    "am": 2,
+    "and": 6,
+    "are": 2,
+    "armed": 1,
+    "as": 1,
+    "back": 1,
+    "be": 3,
+    "beacon": 1,
+    "behalf": 1,
+    "building": 1,
+    "by": 1,
+    "can": 1,
+    "coloradan": 1,
+    "coloradans": 2,
+    "colorado": 1,
+    "day": 1,
+    "dedicated": 1,
+    "each": 1,
+    "employees": 1,
+    "enforcement": 1,
+    "especially": 1,
+    "every": 1,
+    "everyone": 1,
+    "families": 2,
+    "family": 1,
+    "farmers": 1,
+    "food": 2,
+    "for": 5,
+    "forces": 1,
+    "freedom": 1,
+    "from": 1,
+    "frontline": 1,
+    "full": 1,
+    "gather": 1,
+    "give": 1,
+    "good": 1,
+    "grateful": 2,
+    "happy": 1,
+    "hardworking": 1,
+    "has": 1,
+    "have": 1,
+    "historic": 1,
+    "holiday": 1,
+    "hope": 1,
+    "i": 3,
+    "in": 1,
+    "including": 1,
+    "is": 2,
+    "joy": 1,
+    "laughter": 1,
+    "law": 1,
+    "making": 1,
+    "many": 1,
+    "mean": 1,
+    "members": 1,
+    "most": 1,
+    "much": 1,
+    "need": 1,
+    "neighbor": 1,
+    "not": 1,
+    "of": 5,
+    "off": 1,
+    "on": 2,
+    "opportunity": 1,
+    "other": 1,
+    "our": 3,
+    "people": 2,
+    "personal": 1,
+    "please": 1,
+    "put": 1,
+    "ranchers": 1,
+    "sacrifice": 1,
+    "should": 1,
+    "so": 2,
+    "starting": 1,
+    "state": 1,
+    "supporting": 1,
+    "table": 1,
+    "take": 1,
+    "thankful": 2,
+    "thanksgiving": 3,
+    "that": 1,
+    "the": 6,
+    "their": 1,
+    "they": 1,
+    "this": 2,
+    "those": 2,
+    "to": 4,
+    "tomorrow": 1,
+    "we": 1,
+    "welcome": 1,
+    "where": 1,
+    "who": 4,
+    "with": 3,
+    "work": 1,
+    "workers": 1,
+    "year": 1
+   },
+   "date": "2026-11-25",
+   "entries": {
+    "a": [
+     0
+    ],
+    "and": [
+     0
+    ],
+    "as": [
+     0
+    ],
+    "coloradan": [
+     0
+    ],
+    "colorado": [
+     1
+    ],
+    "day": [
+     0
+    ],
+    "every": [
+     0
+    ],
+    "families": [
+     0
+    ],
+    "food": [
+     0
+    ],
+    "full": [
+     0
+    ],
+    "gather": [
+     0
+    ],
+    "good": [
+     0
+    ],
+    "happy": [
+     1
+    ],
+    "has": [
+     0
+    ],
+    "hope": [
+     0
+    ],
+    "i": [
+     0
+    ],
+    "joy": [
+     0
+    ],
+    "laughter": [
+     0
+    ],
+    "mean": [
+     0
+    ],
+    "most": [
+     0
+    ],
+    "of": [
+     0
+    ],
+    "people": [
+     0
+    ],
+    "thanksgiving": [
+     1
+    ],
+    "the": [
+     0,
+     0
+    ],
+    "tomorrow": [
+     0
+    ],
+    "who": [
+     0
+    ],
+    "with": [
+     0
+    ]
+   },
+   "excerpts": [
+    "As families gather tomorrow, I hope every Coloradan has a day full of joy, good food, and laughter with the people who mean the most.",
+    "Happy Thanksgiving, Colorado!"
+   ],
+   "id": "2026-11-25-governor-news-governor-polis-lt-governor-primavera-wish-colo",
+   "location": "Colorado",
+   "msent": {
+    "a": 3,
+    "able": 1,
+    "all": 2,
+    "also": 2,
+    "am": 2,
+    "and": 3,
+    "are": 2,
+    "armed": 1,
+    "as": 1,
+    "back": 1,
+    "be": 3,
+    "beacon": 1,
+    "behalf": 1,
+    "building": 1,
+    "by": 1,
+    "can": 1,
+    "coloradan": 1,
+    "coloradans": 2,
+    "colorado": 1,
+    "day": 1,
+    "dedicated": 1,
+    "each": 1,
+    "employees": 1,
+    "enforcement": 1,
+    "especially": 1,
+    "every": 1,
+    "everyone": 1,
+    "families": 2,
+    "family": 1,
+    "farmers": 1,
+    "food": 2,
+    "for": 5,
+    "forces": 1,
+    "freedom": 1,
+    "from": 1,
+    "frontline": 1,
+    "full": 1,
+    "gather": 1,
+    "give": 1,
+    "good": 1,
+    "grateful": 2,
+    "happy": 1,
+    "hardworking": 1,
+    "has": 1,
+    "have": 1,
+    "historic": 1,
+    "holiday": 1,
+    "hope": 1,
+    "i": 3,
+    "in": 1,
+    "including": 1,
+    "is": 1,
+    "joy": 1,
+    "laughter": 1,
+    "law": 1,
+    "making": 1,
+    "many": 1,
+    "mean": 1,
+    "members": 1,
+    "most": 1,
+    "much": 1,
+    "need": 1,
+    "neighbor": 1,
+    "not": 1,
+    "of": 3,
+    "off": 1,
+    "on": 1,
+    "opportunity": 1,
+    "other": 1,
+    "our": 2,
+    "people": 2,
+    "personal": 1,
+    "please": 1,
+    "put": 1,
+    "ranchers": 1,
+    "sacrifice": 1,
+    "should": 1,
+    "so": 2,
+    "starting": 1,
+    "state": 1,
+    "supporting": 1,
+    "table": 1,
+    "take": 1,
+    "thankful": 2,
+    "thanksgiving": 3,
+    "that": 1,
+    "the": 4,
+    "their": 1,
+    "they": 1,
+    "this": 2,
+    "those": 2,
+    "to": 3,
+    "tomorrow": 1,
+    "we": 1,
+    "welcome": 1,
+    "where": 1,
+    "who": 4,
+    "with": 3,
+    "work": 1,
+    "workers": 1,
+    "year": 1
+   },
+   "n_sentences": 7,
+   "note": "Press release, Office of the Governor; only the passages quoted as Governor Polis's own words",
+   "source": "colorado.gov",
+   "source_type": "Statement",
+   "title": "Governor Polis, Lt. Governor Primavera Wish Coloradans a Happy Thanksgiving",
+   "type": "statement",
+   "url": "https://www.colorado.gov/governor/news/governor-polis-lt-governor-primavera-wish-coloradans-happy-thanksgiving",
+   "words": 153
+  },
+  {
+   "counts": {
+    "a": 2,
+    "access": 1,
+    "and": 4,
+    "are": 2,
+    "assignment": 1,
+    "be": 1,
+    "best": 1,
+    "better": 1,
+    "build": 1,
+    "by": 1,
+    "care": 1,
+    "child": 1,
+    "colorado": 2,
+    "committed": 1,
+    "country": 1,
+    "ensuring": 1,
+    "every": 1,
+    "expanding": 1,
+    "families": 2,
+    "family": 3,
+    "flexibility": 1,
+    "future": 1,
+    "giving": 1,
+    "has": 1,
+    "help": 1,
+    "home": 1,
+    "is": 2,
+    "it's": 1,
+    "many": 1,
+    "matter": 1,
+    "military": 2,
+    "more": 1,
+    "needed": 1,
+    "next": 1,
+    "no": 1,
+    "one": 1,
+    "our": 1,
+    "place": 1,
+    "proud": 1,
+    "raise": 1,
+    "reason": 1,
+    "resources": 1,
+    "serve": 1,
+    "serving": 1,
+    "support": 2,
+    "takes": 1,
+    "the": 3,
+    "them": 1,
+    "those": 1,
+    "thrive": 1,
+    "to": 6,
+    "we": 2,
+    "when": 1,
+    "where": 1
+   },
+   "date": "2026-11-25",
+   "entries": {
+    "a": [
+     0,
+     0
+    ],
+    "and": [
+     0
+    ],
+    "best": [
+     0
+    ],
+    "build": [
+     0
+    ],
+    "colorado": [
+     0
+    ],
+    "family": [
+     0
+    ],
+    "future": [
+     0
+    ],
+    "is": [
+     0
+    ],
+    "it's": [
+     0
+    ],
+    "more": [
+     0
+    ],
+    "one": [
+     0
+    ],
+    "place": [
+     0
+    ],
+    "raise": [
+     0
+    ],
+    "reason": [
+     0
+    ],
+    "serve": [
+     0
+    ],
+    "the": [
+     0
+    ],
+    "to": [
+     0
+    ]
+   },
+   "excerpts": [
+    "It’s one more reason Colorado is the best place to serve, raise a family and build a future,"
+   ],
+   "id": "2026-11-25-governor-news-colorado-department-early-childhood-launches-m",
+   "location": "Colorado",
+   "msent": {
+    "a": 1,
+    "access": 1,
+    "and": 3,
+    "are": 2,
+    "assignment": 1,
+    "be": 1,
+    "best": 1,
+    "better": 1,
+    "build": 1,
+    "by": 1,
+    "care": 1,
+    "child": 1,
+    "colorado": 2,
+    "committed": 1,
+    "country": 1,
+    "ensuring": 1,
+    "every": 1,
+    "expanding": 1,
+    "families": 2,
+    "family": 3,
+    "flexibility": 1,
+    "future": 1,
+    "giving": 1,
+    "has": 1,
+    "help": 1,
+    "home": 1,
+    "is": 2,
+    "it's": 1,
+    "many": 1,
+    "matter": 1,
+    "military": 2,
+    "more": 1,
+    "needed": 1,
+    "next": 1,
+    "no": 1,
+    "one": 1,
+    "our": 1,
+    "place": 1,
+    "proud": 1,
+    "raise": 1,
+    "reason": 1,
+    "resources": 1,
+    "serve": 1,
+    "serving": 1,
+    "support": 2,
+    "takes": 1,
+    "the": 3,
+    "them": 1,
+    "those": 1,
+    "thrive": 1,
+    "to": 3,
+    "we": 2,
+    "when": 1,
+    "where": 1
+   },
+   "n_sentences": 3,
+   "note": "Press release, Office of the Governor; only the passages quoted as Governor Polis's own words",
+   "source": "colorado.gov",
+   "source_type": "Statement",
+   "title": "Colorado Department of Early Childhood Launches Military Care Pilot Program to Support Military Families During Deployments and Emergency Assignments",
+   "type": "statement",
+   "url": "https://www.colorado.gov/governor/news/colorado-department-early-childhood-launches-military-care-pilot-program-support-military",
+   "words": 74
+  },
+  {
+   "counts": {
+    "and": 4,
+    "are": 1,
+    "asking": 1,
+    "colorado": 1,
+    "confidence": 1,
+    "curiosity": 1,
+    "dignity": 1,
+    "encourage": 1,
+    "engaged": 1,
+    "every": 1,
+    "future": 1,
+    "gives": 1,
+    "governors": 1,
+    "great": 1,
+    "i": 1,
+    "in": 1,
+    "issues": 1,
+    "judges": 1,
+    "keep": 1,
+    "lead": 1,
+    "leaders": 1,
+    "legislators": 1,
+    "me": 1,
+    "on": 1,
+    "questions": 1,
+    "respect": 2,
+    "seeing": 1,
+    "stay": 1,
+    "student": 1,
+    "students": 1,
+    "take": 1,
+    "teachers": 1,
+    "them": 1,
+    "to": 1,
+    "today": 1,
+    "tomorrow": 1,
+    "tough": 1,
+    "with": 2
+   },
+   "date": "2026-11-24",
+   "entries": {
+    "and": [
+     0
+    ],
+    "are": [
+     0
+    ],
+    "governors": [
+     0
+    ],
+    "judges": [
+     0
+    ],
+    "leaders": [
+     0
+    ],
+    "legislators": [
+     0
+    ],
+    "students": [
+     0
+    ],
+    "teachers": [
+     0
+    ],
+    "today": [
+     0
+    ],
+    "tomorrow": [
+     0
+    ]
+   },
+   "excerpts": [
+    "Today's students are tomorrow's leaders, legislators, judges, teachers, and Governors."
+   ],
+   "id": "2026-11-24-governor-news-governor-polis-joins-colorados-next-generation",
+   "location": "Colorado",
+   "msent": {
+    "and": 3,
+    "are": 1,
+    "asking": 1,
+    "colorado": 1,
+    "confidence": 1,
+    "curiosity": 1,
+    "dignity": 1,
+    "encourage": 1,
+    "engaged": 1,
+    "every": 1,
+    "future": 1,
+    "gives": 1,
+    "governors": 1,
+    "great": 1,
+    "i": 1,
+    "in": 1,
+    "issues": 1,
+    "judges": 1,
+    "keep": 1,
+    "lead": 1,
+    "leaders": 1,
+    "legislators": 1,
+    "me": 1,
+    "on": 1,
+    "questions": 1,
+    "respect": 2,
+    "seeing": 1,
+    "stay": 1,
+    "student": 1,
+    "students": 1,
+    "take": 1,
+    "teachers": 1,
+    "them": 1,
+    "to": 1,
+    "today": 1,
+    "tomorrow": 1,
+    "tough": 1,
+    "with": 2
+   },
+   "n_sentences": 3,
+   "note": "Press release, Office of the Governor; only the passages quoted as Governor Polis's own words",
+   "source": "colorado.gov",
+   "source_type": "Statement",
+   "title": "Governor Polis Joins Colorado’s Next Generation of Student Leaders at the Colorado YMCA Youth in Government Conference",
+   "type": "statement",
+   "url": "https://www.colorado.gov/governor/news/governor-polis-joins-colorados-next-generation-student-leaders-colorado-ymca-youth-government",
+   "words": 43
+  },
+  {
+   "counts": {
+    "a": 2,
+    "alongside": 1,
+    "an": 1,
+    "and": 2,
+    "are": 1,
+    "as": 1,
+    "at": 1,
+    "back": 2,
+    "can": 2,
+    "coloradan": 1,
+    "coloradans": 2,
+    "colorado": 2,
+    "core": 1,
+    "encourage": 1,
+    "enjoy": 1,
+    "every": 1,
+    "families": 1,
+    "fellow": 1,
+    "find": 1,
+    "give": 1,
+    "giving": 1,
+    "happy": 1,
+    "holiday": 1,
+    "honor": 1,
+    "hopeful": 1,
+    "i": 1,
+    "is": 2,
+    "it": 1,
+    "kids": 1,
+    "more": 1,
+    "my": 1,
+    "of": 1,
+    "so": 1,
+    "thanksgiving": 1,
+    "the": 1,
+    "this": 1,
+    "to": 3,
+    "volunteer": 1,
+    "warm": 1,
+    "way": 1,
+    "we": 1,
+    "week": 1,
+    "who": 2
+   },
+   "date": "2026-11-24",
+   "entries": {
+    "colorado": [
+     0
+    ],
+    "happy": [
+     0
+    ],
+    "thanksgiving": [
+     0
+    ]
+   },
+   "excerpts": [
+    "Happy Thanksgiving, Colorado,"
+   ],
+   "id": "2026-11-24-governor-news-giving-back-governor-polis-volunteers-pueblo-c",
+   "location": "Colorado",
+   "msent": {
+    "a": 1,
+    "alongside": 1,
+    "an": 1,
+    "and": 1,
+    "are": 1,
+    "as": 1,
+    "at": 1,
+    "back": 2,
+    "can": 1,
+    "coloradan": 1,
+    "coloradans": 2,
+    "colorado": 2,
+    "core": 1,
+    "encourage": 1,
+    "enjoy": 1,
+    "every": 1,
+    "families": 1,
+    "fellow": 1,
+    "find": 1,
+    "give": 1,
+    "giving": 1,
+    "happy": 1,
+    "holiday": 1,
+    "honor": 1,
+    "hopeful": 1,
+    "i": 1,
+    "is": 2,
+    "it": 1,
+    "kids": 1,
+    "more": 1,
+    "my": 1,
+    "of": 1,
+    "so": 1,
+    "thanksgiving": 1,
+    "the": 1,
+    "this": 1,
+    "to": 1,
+    "volunteer": 1,
+    "warm": 1,
+    "way": 1,
+    "we": 1,
+    "week": 1,
+    "who": 2
+   },
+   "n_sentences": 3,
+   "note": "Press release, Office of the Governor; only the passages quoted as Governor Polis's own words",
+   "source": "colorado.gov",
+   "source_type": "Statement",
+   "title": "Giving Back: Governor Polis Volunteers in Pueblo, Colorado Springs, and Denver Ahead of the Thanksgiving Holiday",
+   "type": "statement",
+   "url": "https://www.colorado.gov/governor/news/giving-back-governor-polis-volunteers-pueblo-colorado-springs-and-denver-ahead-thanksgiving",
+   "words": 53
+  },
+  {
+   "counts": {
+    "a": 4,
+    "am": 1,
+    "and": 7,
+    "approve": 1,
+    "back": 1,
+    "before": 1,
+    "borders": 1,
+    "both": 1,
+    "business": 1,
+    "coloradans": 1,
+    "colorado": 1,
+    "coming": 1,
+    "communities": 1,
+    "could": 1,
+    "damage": 1,
+    "delegation": 1,
+    "disasters": 1,
+    "do": 1,
+    "don't": 1,
+    "each": 1,
+    "entire": 1,
+    "experiences": 1,
+    "families": 1,
+    "federal": 1,
+    "first": 1,
+    "flood": 1,
+    "for": 2,
+    "from": 1,
+    "get": 1,
+    "has": 1,
+    "hit": 1,
+    "i": 2,
+    "it": 3,
+    "know": 1,
+    "letter": 1,
+    "letters": 1,
+    "local": 1,
+    "made": 1,
+    "many": 1,
+    "needs": 1,
+    "of": 4,
+    "or": 1,
+    "our": 3,
+    "places": 1,
+    "politics": 1,
+    "president": 1,
+    "rebuild": 1,
+    "recognize": 1,
+    "recover": 2,
+    "reopen": 1,
+    "request": 1,
+    "requests": 1,
+    "road": 1,
+    "running": 1,
+    "same": 1,
+    "second": 1,
+    "share": 1,
+    "so": 1,
+    "southwestern": 1,
+    "storm": 1,
+    "support": 2,
+    "takes": 2,
+    "thankful": 1,
+    "the": 7,
+    "their": 1,
+    "them": 1,
+    "these": 1,
+    "time": 1,
+    "to": 7,
+    "together": 1,
+    "took": 1,
+    "up": 1,
+    "urge": 1,
+    "what": 2,
+    "who": 1,
+    "worse": 1,
+    "write": 2
+   },
+   "date": "2026-11-24",
+   "entries": {
+    "a": [
+     0
+    ],
+    "and": [
+     0,
+     0
+    ],
+    "before": [
+     0
+    ],
+    "communities": [
+     0
+    ],
+    "could": [
+     0
+    ],
+    "damage": [
+     0
+    ],
+    "families": [
+     0
+    ],
+    "first": [
+     0
+    ],
+    "flood": [
+     0
+    ],
+    "from": [
+     0
+    ],
+    "hit": [
+     0
+    ],
+    "local": [
+     0
+    ],
+    "made": [
+     0
+    ],
+    "many": [
+     0
+    ],
+    "of": [
+     0
+    ],
+    "places": [
+     0
+    ],
+    "recover": [
+     0
+    ],
+    "same": [
+     0
+    ],
+    "second": [
+     0
+    ],
+    "storm": [
+     0
+    ],
+    "the": [
+     0,
+     0,
+     0
+    ],
+    "worse": [
+     0
+    ]
+   },
+   "excerpts": [
+    "Before families and local communities could recover from the first flood, a second storm hit many of the same places and made the damage worse."
+   ],
+   "id": "2026-11-24-governor-news-colorados-entire-bipartisan-congressional-dele",
+   "location": "Colorado",
+   "msent": {
+    "a": 3,
+    "am": 1,
+    "and": 4,
+    "approve": 1,
+    "back": 1,
+    "before": 1,
+    "borders": 1,
+    "both": 1,
+    "business": 1,
+    "coloradans": 1,
+    "colorado": 1,
+    "coming": 1,
+    "communities": 1,
+    "could": 1,
+    "damage": 1,
+    "delegation": 1,
+    "disasters": 1,
+    "do": 1,
+    "don't": 1,
+    "each": 1,
+    "entire": 1,
+    "experiences": 1,
+    "families": 1,
+    "federal": 1,
+    "first": 1,
+    "flood": 1,
+    "for": 1,
+    "from": 1,
+    "get": 1,
+    "has": 1,
+    "hit": 1,
+    "i": 2,
+    "it": 2,
+    "know": 1,
+    "letter": 1,
+    "letters": 1,
+    "local": 1,
+    "made": 1,
+    "many": 1,
+    "needs": 1,
+    "of": 3,
+    "or": 1,
+    "our": 2,
+    "places": 1,
+    "politics": 1,
+    "president": 1,
+    "rebuild": 1,
+    "recognize": 1,
+    "recover": 2,
+    "reopen": 1,
+    "request": 1,
+    "requests": 1,
+    "road": 1,
+    "running": 1,
+    "same": 1,
+    "second": 1,
+    "share": 1,
+    "so": 1,
+    "southwestern": 1,
+    "storm": 1,
+    "support": 2,
+    "takes": 1,
+    "thankful": 1,
+    "the": 3,
+    "their": 1,
+    "them": 1,
+    "these": 1,
+    "time": 1,
+    "to": 3,
+    "together": 1,
+    "took": 1,
+    "up": 1,
+    "urge": 1,
+    "what": 1,
+    "who": 1,
+    "worse": 1,
+    "write": 2
+   },
+   "n_sentences": 4,
+   "note": "Press release, Office of the Governor; only the passages quoted as Governor Polis's own words",
+   "source": "colorado.gov",
+   "source_type": "Statement",
+   "title": "Colorado’s Entire Bipartisan Congressional Delegation Urges President Trump to Approve Both of Colorado’s Disaster Requests, Joins 131 Community Letters of Support for Governor Polis’s Requests",
+   "type": "statement",
+   "url": "https://www.colorado.gov/governor/news/colorados-entire-bipartisan-congressional-delegation-urges-president-trump-approve-both",
+   "words": 112
+  },
+  {
+   "counts": {
+    "a": 2,
+    "and": 7,
+    "are": 1,
+    "be": 1,
+    "benefits": 1,
+    "brought": 1,
+    "challenges": 1,
+    "colorado": 6,
+    "communities": 1,
+    "council": 1,
+    "despite": 1,
+    "do": 1,
+    "drier": 1,
+    "ecosystem": 1,
+    "essential": 1,
+    "experts": 1,
+    "explains": 1,
+    "for": 2,
+    "forest": 3,
+    "forests": 5,
+    "future": 1,
+    "goal": 1,
+    "habitat": 1,
+    "health": 3,
+    "healthy": 2,
+    "help": 1,
+    "hotter": 1,
+    "in": 1,
+    "keep": 1,
+    "leaders": 1,
+    "life": 1,
+    "local": 1,
+    "more": 1,
+    "need": 1,
+    "of": 4,
+    "one": 1,
+    "our": 4,
+    "outdoor": 1,
+    "part": 1,
+    "people": 1,
+    "protection": 1,
+    "provide": 1,
+    "realize": 1,
+    "recreation": 1,
+    "report": 1,
+    "robust": 1,
+    "shared": 1,
+    "strengthen": 1,
+    "strong": 1,
+    "the": 6,
+    "thrive": 1,
+    "to": 4,
+    "together": 1,
+    "under": 1,
+    "us": 1,
+    "vibrant": 1,
+    "vision": 3,
+    "want": 1,
+    "watershed": 1,
+    "way": 1,
+    "we": 2,
+    "weather": 1,
+    "what": 1,
+    "wildlife": 1,
+    "will": 1,
+    "with": 1,
+    "work": 1
+   },
+   "date": "2026-11-24",
+   "entries": {
+    "and": [
+     0,
+     0
+    ],
+    "are": [
+     0
+    ],
+    "benefits": [
+     0
+    ],
+    "colorado": [
+     0
+    ],
+    "ecosystem": [
+     0
+    ],
+    "essential": [
+     0
+    ],
+    "forests": [
+     0
+    ],
+    "habitat": [
+     0
+    ],
+    "life": [
+     0
+    ],
+    "of": [
+     0,
+     0
+    ],
+    "our": [
+     0,
+     0
+    ],
+    "outdoor": [
+     0
+    ],
+    "part": [
+     0
+    ],
+    "protection": [
+     0
+    ],
+    "provide": [
+     0
+    ],
+    "recreation": [
+     0
+    ],
+    "watershed": [
+     0
+    ],
+    "way": [
+     0
+    ],
+    "wildlife": [
+     0
+    ]
+   },
+   "excerpts": [
+    "Our forests are part of our Colorado way of life, and provide essential ecosystem benefits, outdoor recreation, wildlife habitat and watershed protection."
+   ],
+   "id": "2026-11-24-governor-news-colorado-releases-30-year-vision-guide-future",
+   "location": "Colorado",
+   "msent": {
+    "a": 2,
+    "and": 4,
+    "are": 1,
+    "be": 1,
+    "benefits": 1,
+    "brought": 1,
+    "challenges": 1,
+    "colorado": 5,
+    "communities": 1,
+    "council": 1,
+    "despite": 1,
+    "do": 1,
+    "drier": 1,
+    "ecosystem": 1,
+    "essential": 1,
+    "experts": 1,
+    "explains": 1,
+    "for": 1,
+    "forest": 2,
+    "forests": 5,
+    "future": 1,
+    "goal": 1,
+    "habitat": 1,
+    "health": 2,
+    "healthy": 2,
+    "help": 1,
+    "hotter": 1,
+    "in": 1,
+    "keep": 1,
+    "leaders": 1,
+    "life": 1,
+    "local": 1,
+    "more": 1,
+    "need": 1,
+    "of": 3,
+    "one": 1,
+    "our": 3,
+    "outdoor": 1,
+    "part": 1,
+    "people": 1,
+    "protection": 1,
+    "provide": 1,
+    "realize": 1,
+    "recreation": 1,
+    "report": 1,
+    "robust": 1,
+    "shared": 1,
+    "strengthen": 1,
+    "strong": 1,
+    "the": 4,
+    "thrive": 1,
+    "to": 3,
+    "together": 1,
+    "under": 1,
+    "us": 1,
+    "vibrant": 1,
+    "vision": 3,
+    "want": 1,
+    "watershed": 1,
+    "way": 1,
+    "we": 2,
+    "weather": 1,
+    "what": 1,
+    "wildlife": 1,
+    "will": 1,
+    "with": 1,
+    "work": 1
+   },
+   "n_sentences": 5,
+   "note": "Press release, Office of the Governor; only the passages quoted as Governor Polis's own words",
+   "source": "colorado.gov",
+   "source_type": "Statement",
+   "title": "Colorado releases 30-year vision to guide the future of forest health",
+   "type": "statement",
+   "url": "https://www.colorado.gov/governor/news/colorado-releases-30-year-vision-guide-future-forest-health",
+   "words": 106
+  },
+  {
+   "counts": {
+    "a": 1,
+    "and": 5,
+    "are": 2,
+    "building": 1,
+    "by": 2,
+    "chamber": 1,
+    "clean": 1,
+    "collaborating": 1,
+    "colorado": 3,
+    "create": 1,
+    "cutting": 1,
+    "economy": 2,
+    "efforts": 1,
+    "emissions": 2,
+    "energy": 1,
+    "environment": 2,
+    "finding": 1,
+    "for": 3,
+    "future": 1,
+    "generations": 1,
+    "good": 1,
+    "grow": 1,
+    "i": 1,
+    "in": 1,
+    "investments": 1,
+    "is": 1,
+    "jobs": 1,
+    "leader": 1,
+    "national": 1,
+    "new": 2,
+    "on": 2,
+    "our": 4,
+    "partners": 1,
+    "paying": 1,
+    "permitting": 1,
+    "protect": 2,
+    "recommendations": 1,
+    "red": 1,
+    "reduce": 2,
+    "speeding": 1,
+    "strengthen": 1,
+    "success": 1,
+    "tape": 1,
+    "thank": 1,
+    "that": 3,
+    "the": 1,
+    "these": 1,
+    "to": 2,
+    "unlocking": 1,
+    "up": 1,
+    "ways": 1,
+    "we": 2
+   },
+   "date": "2026-11-23",
+   "entries": {},
+   "excerpts": [],
+   "id": "2026-11-23-governor-news-governor-polis-and-colorado-chamber-release-re",
+   "location": "Colorado",
+   "msent": {
+    "a": 1,
+    "and": 3,
+    "are": 2,
+    "building": 1,
+    "by": 2,
+    "chamber": 1,
+    "clean": 1,
+    "collaborating": 1,
+    "colorado": 2,
+    "create": 1,
+    "cutting": 1,
+    "economy": 2,
+    "efforts": 1,
+    "emissions": 2,
+    "energy": 1,
+    "environment": 2,
+    "finding": 1,
+    "for": 2,
+    "future": 1,
+    "generations": 1,
+    "good": 1,
+    "grow": 1,
+    "i": 1,
+    "in": 1,
+    "investments": 1,
+    "is": 1,
+    "jobs": 1,
+    "leader": 1,
+    "national": 1,
+    "new": 2,
+    "on": 2,
+    "our": 3,
+    "partners": 1,
+    "paying": 1,
+    "permitting": 1,
+    "protect": 2,
+    "recommendations": 1,
+    "red": 1,
+    "reduce": 2,
+    "speeding": 1,
+    "strengthen": 1,
+    "success": 1,
+    "tape": 1,
+    "thank": 1,
+    "that": 2,
+    "the": 1,
+    "these": 1,
+    "to": 2,
+    "unlocking": 1,
+    "up": 1,
+    "ways": 1,
+    "we": 2
+   },
+   "n_sentences": 3,
+   "note": "Press release, Office of the Governor; only the passages quoted as Governor Polis's own words",
+   "source": "colorado.gov",
+   "source_type": "Statement",
+   "title": "Governor Polis and Colorado Chamber Release Report with Solutions to Speed Up Permitting for Emission-Reducing Investments, Supporting Economic Growth and Environmental Goals",
+   "type": "statement",
+   "url": "https://www.colorado.gov/governor/news/governor-polis-and-colorado-chamber-release-report-solutions-speed-permitting-emission",
+   "words": 76
+  },
+  {
+   "counts": {
+    "additional": 1,
+    "administration": 1,
+    "ahead": 1,
+    "am": 1,
+    "an": 1,
+    "and": 2,
+    "back": 1,
+    "been": 1,
+    "by": 1,
+    "can": 1,
+    "colorado": 1,
+    "construction": 1,
+    "crews": 1,
+    "devastating": 1,
+    "do": 1,
+    "emergency": 2,
+    "federal": 1,
+    "feet": 1,
+    "fixing": 1,
+    "floods": 1,
+    "for": 1,
+    "from": 1,
+    "funding": 1,
+    "funds": 1,
+    "getting": 2,
+    "has": 1,
+    "highway": 1,
+    "highways": 1,
+    "i": 1,
+    "impacted": 1,
+    "important": 1,
+    "is": 1,
+    "means": 1,
+    "more": 1,
+    "multiple": 1,
+    "now": 1,
+    "of": 2,
+    "on": 1,
+    "our": 1,
+    "part": 1,
+    "repairs": 1,
+    "roads": 1,
+    "southwest": 1,
+    "thankful": 1,
+    "that": 1,
+    "the": 1,
+    "these": 1,
+    "this": 1,
+    "winter": 1
+   },
+   "date": "2026-11-23",
+   "entries": {
+    "additional": [
+     0
+    ],
+    "administration": [
+     0
+    ],
+    "am": [
+     0
+    ],
+    "emergency": [
+     0
+    ],
+    "federal": [
+     0
+    ],
+    "for": [
+     0
+    ],
+    "from": [
+     0
+    ],
+    "funds": [
+     0
+    ],
+    "highway": [
+     0
+    ],
+    "i": [
+     0
+    ],
+    "thankful": [
+     0
+    ],
+    "the": [
+     0
+    ],
+    "these": [
+     0
+    ]
+   },
+   "excerpts": [
+    "I am thankful for these additional emergency funds from the Federal Highway Administration."
+   ],
+   "id": "2026-11-23-governor-news-fhwa-approves-additional-91-million-quick-rele",
+   "location": "Colorado",
+   "msent": {
+    "additional": 1,
+    "administration": 1,
+    "ahead": 1,
+    "am": 1,
+    "an": 1,
+    "and": 1,
+    "back": 1,
+    "been": 1,
+    "by": 1,
+    "can": 1,
+    "colorado": 1,
+    "construction": 1,
+    "crews": 1,
+    "devastating": 1,
+    "do": 1,
+    "emergency": 2,
+    "federal": 1,
+    "feet": 1,
+    "fixing": 1,
+    "floods": 1,
+    "for": 1,
+    "from": 1,
+    "funding": 1,
+    "funds": 1,
+    "getting": 2,
+    "has": 1,
+    "highway": 1,
+    "highways": 1,
+    "i": 1,
+    "impacted": 1,
+    "important": 1,
+    "is": 1,
+    "means": 1,
+    "more": 1,
+    "multiple": 1,
+    "now": 1,
+    "of": 2,
+    "on": 1,
+    "our": 1,
+    "part": 1,
+    "repairs": 1,
+    "roads": 1,
+    "southwest": 1,
+    "thankful": 1,
+    "that": 1,
+    "the": 1,
+    "these": 1,
+    "this": 1,
+    "winter": 1
+   },
+   "n_sentences": 3,
+   "note": "Press release, Office of the Governor; only the passages quoted as Governor Polis's own words",
+   "source": "colorado.gov",
+   "source_type": "Statement",
+   "title": "FHWA approves additional $9.1 million in quick release funds as Southwest Colorado flood damage estimate rises to $156 million",
+   "type": "statement",
+   "url": "https://www.colorado.gov/governor/news/fhwa-approves-additional-91-million-quick-release-funds-southwest-colorado-flood-damage",
+   "words": 53
+  },
+  {
+   "counts": {
+    "and": 6,
+    "are": 1,
+    "class": 1,
+    "coloradans": 2,
+    "colorado": 1,
+    "conservation": 1,
+    "education": 1,
+    "engage": 1,
+    "enjoy": 1,
+    "equity": 1,
+    "explore": 1,
+    "fun": 1,
+    "generation": 1,
+    "get": 1,
+    "getting": 1,
+    "grants": 1,
+    "help": 1,
+    "helping": 1,
+    "hike": 1,
+    "in": 1,
+    "inspires": 1,
+    "is": 1,
+    "kids": 1,
+    "leaders": 1,
+    "nature": 1,
+    "next": 1,
+    "of": 1,
+    "our": 3,
+    "outdoor": 3,
+    "outdoors": 1,
+    "outside": 2,
+    "prepares": 1,
+    "recreation": 2,
+    "scientists": 1,
+    "spaces": 1,
+    "special": 1,
+    "state": 1,
+    "the": 1,
+    "to": 1,
+    "trails": 1,
+    "wild": 1,
+    "world": 1,
+    "young": 1
+   },
+   "date": "2026-11-23",
+   "entries": {},
+   "excerpts": [],
+   "id": "2026-11-23-governor-news-colorado-parks-and-wildlife-invests-more-37-mi",
+   "location": "Colorado",
+   "msent": {
+    "and": 3,
+    "are": 1,
+    "class": 1,
+    "coloradans": 2,
+    "colorado": 1,
+    "conservation": 1,
+    "education": 1,
+    "engage": 1,
+    "enjoy": 1,
+    "equity": 1,
+    "explore": 1,
+    "fun": 1,
+    "generation": 1,
+    "get": 1,
+    "getting": 1,
+    "grants": 1,
+    "help": 1,
+    "helping": 1,
+    "hike": 1,
+    "in": 1,
+    "inspires": 1,
+    "is": 1,
+    "kids": 1,
+    "leaders": 1,
+    "nature": 1,
+    "next": 1,
+    "of": 1,
+    "our": 1,
+    "outdoor": 3,
+    "outdoors": 1,
+    "outside": 2,
+    "prepares": 1,
+    "recreation": 2,
+    "scientists": 1,
+    "spaces": 1,
+    "special": 1,
+    "state": 1,
+    "the": 1,
+    "to": 1,
+    "trails": 1,
+    "wild": 1,
+    "world": 1,
+    "young": 1
+   },
+   "n_sentences": 3,
+   "note": "Press release, Office of the Governor; only the passages quoted as Governor Polis's own words",
+   "source": "colorado.gov",
+   "source_type": "Statement",
+   "title": "Colorado Parks and Wildlife Invests More Than $3.7 Million in Outdoor Equity Grants to Provide Outdoor Experiences for Youth",
+   "type": "statement",
+   "url": "https://www.colorado.gov/governor/news/colorado-parks-and-wildlife-invests-more-37-million-outdoor-equity-grants-provide-outdoor",
+   "words": 55
+  },
+  {
+   "counts": {
     "a": 4,
     "aashrith": 1,
     "about": 2,
@@ -557,6 +2366,442 @@
   },
   {
    "counts": {
+    "a": 2,
+    "access": 1,
+    "an": 1,
+    "and": 4,
+    "approval": 1,
+    "benefits": 1,
+    "beverages": 1,
+    "by": 1,
+    "can": 1,
+    "choices": 1,
+    "chronic": 1,
+    "coloradans": 1,
+    "colorado": 1,
+    "costs": 1,
+    "dental": 1,
+    "diabetes": 1,
+    "disease": 1,
+    "every": 1,
+    "family": 1,
+    "fight": 1,
+    "food": 1,
+    "foods": 1,
+    "have": 1,
+    "health": 4,
+    "healthcare": 1,
+    "healthy": 3,
+    "helping": 1,
+    "higher": 1,
+    "hope": 1,
+    "i": 1,
+    "important": 1,
+    "improve": 1,
+    "in": 1,
+    "is": 1,
+    "lead": 1,
+    "life": 1,
+    "like": 2,
+    "lower": 1,
+    "make": 1,
+    "negative": 1,
+    "no": 1,
+    "nutritional": 1,
+    "nutritious": 2,
+    "obesity": 1,
+    "of": 3,
+    "on": 1,
+    "or": 1,
+    "our": 1,
+    "outcomes": 1,
+    "plays": 1,
+    "put": 1,
+    "rates": 1,
+    "role": 1,
+    "see": 1,
+    "snap": 1,
+    "soda": 1,
+    "speedy": 1,
+    "staple": 1,
+    "sugary": 1,
+    "supporting": 1,
+    "table": 1,
+    "the": 1,
+    "this": 1,
+    "to": 4,
+    "value": 1,
+    "waiver": 1,
+    "we": 1,
+    "worse": 1
+   },
+   "date": "2026-11-20",
+   "entries": {
+    "an": [
+     0
+    ],
+    "colorado": [
+     0
+    ],
+    "every": [
+     0
+    ],
+    "family": [
+     0
+    ],
+    "food": [
+     0
+    ],
+    "helping": [
+     0
+    ],
+    "important": [
+     0
+    ],
+    "in": [
+     0
+    ],
+    "nutritious": [
+     0
+    ],
+    "on": [
+     0
+    ],
+    "plays": [
+     0
+    ],
+    "put": [
+     0
+    ],
+    "role": [
+     0
+    ],
+    "snap": [
+     0
+    ],
+    "table": [
+     0
+    ],
+    "the": [
+     0
+    ]
+   },
+   "excerpts": [
+    "SNAP plays an important role in helping every Colorado family put nutritious food on the table."
+   ],
+   "id": "2026-11-20-governor-news-focusing-nutrition-and-making-coloradans-healt",
+   "location": "Colorado",
+   "msent": {
+    "a": 1,
+    "access": 1,
+    "an": 1,
+    "and": 3,
+    "approval": 1,
+    "benefits": 1,
+    "beverages": 1,
+    "by": 1,
+    "can": 1,
+    "choices": 1,
+    "chronic": 1,
+    "coloradans": 1,
+    "colorado": 1,
+    "costs": 1,
+    "dental": 1,
+    "diabetes": 1,
+    "disease": 1,
+    "every": 1,
+    "family": 1,
+    "fight": 1,
+    "food": 1,
+    "foods": 1,
+    "have": 1,
+    "health": 2,
+    "healthcare": 1,
+    "healthy": 2,
+    "helping": 1,
+    "higher": 1,
+    "hope": 1,
+    "i": 1,
+    "important": 1,
+    "improve": 1,
+    "in": 1,
+    "is": 1,
+    "lead": 1,
+    "life": 1,
+    "like": 1,
+    "lower": 1,
+    "make": 1,
+    "negative": 1,
+    "no": 1,
+    "nutritional": 1,
+    "nutritious": 2,
+    "obesity": 1,
+    "of": 3,
+    "on": 1,
+    "or": 1,
+    "our": 1,
+    "outcomes": 1,
+    "plays": 1,
+    "put": 1,
+    "rates": 1,
+    "role": 1,
+    "see": 1,
+    "snap": 1,
+    "soda": 1,
+    "speedy": 1,
+    "staple": 1,
+    "sugary": 1,
+    "supporting": 1,
+    "table": 1,
+    "the": 1,
+    "this": 1,
+    "to": 4,
+    "value": 1,
+    "waiver": 1,
+    "we": 1,
+    "worse": 1
+   },
+   "n_sentences": 5,
+   "note": "Press release, Office of the Governor; only the passages quoted as Governor Polis's own words",
+   "source": "colorado.gov",
+   "source_type": "Statement",
+   "title": "Focusing on Nutrition and Making Coloradans Healthier: Colorado Submits Revised SNAP Waiver to Encourage Coloradans to Choose Healthy and Nutritious Beverages",
+   "type": "statement",
+   "url": "https://www.colorado.gov/governor/news/focusing-nutrition-and-making-coloradans-healthier-colorado-submits-revised-snap-waiver",
+   "words": 84
+  },
+  {
+   "counts": {
+    "across": 1,
+    "am": 1,
+    "and": 7,
+    "as": 1,
+    "balanced": 1,
+    "better": 1,
+    "budget": 1,
+    "classes": 1,
+    "coloradans": 1,
+    "colorado": 2,
+    "country": 1,
+    "data": 1,
+    "day": 1,
+    "delivering": 2,
+    "driven": 1,
+    "elected": 1,
+    "elects": 1,
+    "enjoyed": 1,
+    "every": 1,
+    "everyone": 1,
+    "families": 1,
+    "first": 2,
+    "free": 1,
+    "from": 1,
+    "full": 1,
+    "governor": 2,
+    "governors": 1,
+    "guidance": 1,
+    "has": 1,
+    "have": 2,
+    "helped": 1,
+    "i": 3,
+    "improved": 1,
+    "in": 3,
+    "investments": 2,
+    "kindergarten": 1,
+    "learn": 1,
+    "lives": 1,
+    "made": 2,
+    "meeting": 1,
+    "money": 1,
+    "my": 1,
+    "newcomers": 1,
+    "of": 4,
+    "on": 2,
+    "our": 3,
+    "paid": 1,
+    "preschool": 1,
+    "progress": 1,
+    "promises": 1,
+    "proposal": 1,
+    "proud": 1,
+    "providing": 1,
+    "quickly": 1,
+    "responsibility": 1,
+    "results": 1,
+    "save": 1,
+    "smaller": 1,
+    "states": 1,
+    "students": 1,
+    "tackled": 1,
+    "teachers": 1,
+    "the": 4,
+    "thoughtful": 1,
+    "thrive": 1,
+    "through": 1,
+    "to": 2,
+    "today": 1,
+    "universal": 1,
+    "was": 1,
+    "we": 1,
+    "with": 2
+   },
+   "date": "2026-11-19",
+   "entries": {
+    "and": [
+     0,
+     0
+    ],
+    "better": [
+     0
+    ],
+    "classes": [
+     0
+    ],
+    "day": [
+     0
+    ],
+    "families": [
+     0
+    ],
+    "free": [
+     0
+    ],
+    "from": [
+     0
+    ],
+    "full": [
+     0
+    ],
+    "in": [
+     0
+    ],
+    "kindergarten": [
+     0
+    ],
+    "learn": [
+     0
+    ],
+    "money": [
+     0
+    ],
+    "paid": [
+     0
+    ],
+    "preschool": [
+     0
+    ],
+    "save": [
+     0
+    ],
+    "smaller": [
+     0
+    ],
+    "students": [
+     0
+    ],
+    "teachers": [
+     0
+    ],
+    "today": [
+     0
+    ],
+    "universal": [
+     0
+    ],
+    "with": [
+     0
+    ]
+   },
+   "excerpts": [
+    "Today, families save money with full-day kindergarten and Universal Free Preschool and students learn in smaller classes from better-paid teachers."
+   ],
+   "id": "2026-11-19-governor-news-governor-polis-welcomes-and-helps-train-new-go",
+   "location": "Colorado",
+   "msent": {
+    "across": 1,
+    "am": 1,
+    "and": 5,
+    "as": 1,
+    "balanced": 1,
+    "better": 1,
+    "budget": 1,
+    "classes": 1,
+    "coloradans": 1,
+    "colorado": 2,
+    "country": 1,
+    "data": 1,
+    "day": 1,
+    "delivering": 2,
+    "driven": 1,
+    "elected": 1,
+    "elects": 1,
+    "enjoyed": 1,
+    "every": 1,
+    "everyone": 1,
+    "families": 1,
+    "first": 1,
+    "free": 1,
+    "from": 1,
+    "full": 1,
+    "governor": 2,
+    "governors": 1,
+    "guidance": 1,
+    "has": 1,
+    "have": 1,
+    "helped": 1,
+    "i": 3,
+    "improved": 1,
+    "in": 3,
+    "investments": 2,
+    "kindergarten": 1,
+    "learn": 1,
+    "lives": 1,
+    "made": 2,
+    "meeting": 1,
+    "money": 1,
+    "my": 1,
+    "newcomers": 1,
+    "of": 3,
+    "on": 1,
+    "our": 2,
+    "paid": 1,
+    "preschool": 1,
+    "progress": 1,
+    "promises": 1,
+    "proposal": 1,
+    "proud": 1,
+    "providing": 1,
+    "quickly": 1,
+    "responsibility": 1,
+    "results": 1,
+    "save": 1,
+    "smaller": 1,
+    "states": 1,
+    "students": 1,
+    "tackled": 1,
+    "teachers": 1,
+    "the": 2,
+    "thoughtful": 1,
+    "thrive": 1,
+    "through": 1,
+    "to": 1,
+    "today": 1,
+    "universal": 1,
+    "was": 1,
+    "we": 1,
+    "with": 2
+   },
+   "n_sentences": 5,
+   "note": "Press release, Office of the Governor; only the passages quoted as Governor Polis's own words",
+   "source": "colorado.gov",
+   "source_type": "Statement",
+   "title": "Governor Polis Welcomes and Helps Train New Governors at National Governors Association Meeting in Utah",
+   "type": "statement",
+   "url": "https://www.colorado.gov/governor/news/governor-polis-welcomes-and-helps-train-new-governors-national-governors-association-meeting",
+   "words": 100
+  },
+  {
+   "counts": {
     "a": 3,
     "activity": 1,
     "air": 1,
@@ -1048,113 +3293,6 @@
    "type": "statement",
    "url": "https://www.colorado.gov/governor/news/colorado-launches-podcast-chronicling-polis-administrations-statewide-work-achieve-climate",
    "words": 82
-  },
-  {
-   "counts": {
-    "a": 2,
-    "action": 1,
-    "active": 1,
-    "age": 1,
-    "all": 1,
-    "and": 2,
-    "are": 1,
-    "building": 1,
-    "by": 1,
-    "can": 1,
-    "coloradan": 1,
-    "coloradans": 1,
-    "colorado": 2,
-    "communities": 1,
-    "economy": 1,
-    "empowered": 1,
-    "every": 1,
-    "for": 1,
-    "helping": 1,
-    "impressive": 1,
-    "in": 2,
-    "is": 1,
-    "leading": 1,
-    "like": 1,
-    "looks": 1,
-    "matter": 1,
-    "members": 1,
-    "nation": 1,
-    "no": 1,
-    "of": 1,
-    "older": 1,
-    "organizations": 1,
-    "our": 1,
-    "showing": 1,
-    "state": 1,
-    "stay": 1,
-    "the": 1,
-    "these": 1,
-    "thrive": 1,
-    "valued": 1,
-    "what": 1,
-    "where": 1,
-    "workforce": 1,
-    "your": 1
-   },
-   "date": "2026-11-16",
-   "entries": {},
-   "excerpts": [],
-   "id": "2026-11-16-governor-news-state-colorado-announces-winners-inaugural-lea",
-   "location": "Colorado",
-   "msent": {
-    "a": 2,
-    "action": 1,
-    "active": 1,
-    "age": 1,
-    "all": 1,
-    "and": 1,
-    "are": 1,
-    "building": 1,
-    "by": 1,
-    "can": 1,
-    "coloradan": 1,
-    "coloradans": 1,
-    "colorado": 2,
-    "communities": 1,
-    "economy": 1,
-    "empowered": 1,
-    "every": 1,
-    "for": 1,
-    "helping": 1,
-    "impressive": 1,
-    "in": 2,
-    "is": 1,
-    "leading": 1,
-    "like": 1,
-    "looks": 1,
-    "matter": 1,
-    "members": 1,
-    "nation": 1,
-    "no": 1,
-    "of": 1,
-    "older": 1,
-    "organizations": 1,
-    "our": 1,
-    "showing": 1,
-    "state": 1,
-    "stay": 1,
-    "the": 1,
-    "these": 1,
-    "thrive": 1,
-    "valued": 1,
-    "what": 1,
-    "where": 1,
-    "workforce": 1,
-    "your": 1
-   },
-   "n_sentences": 2,
-   "note": "Press release, Office of the Governor; only the passages quoted as Governor Polis's own words",
-   "source": "colorado.gov",
-   "source_type": "Statement",
-   "title": "State of Colorado Announces Winners of Inaugural ‘Leadership and Longevity Awards’",
-   "type": "statement",
-   "url": "https://www.colorado.gov/governor/news/state-colorado-announces-winners-inaugural-leadership-and-longevity-awards",
-   "words": 48
   },
   {
    "counts": {
@@ -1757,2062 +3895,6 @@
    "type": "statement",
    "url": "https://www.colorado.gov/governor/news/governor-polis-and-lt-governor-primavera-announce-colorados-submission-host-united-states",
    "words": 94
-  },
-  {
-   "counts": {
-    "also": 1,
-    "and": 6,
-    "area": 1,
-    "businesses": 1,
-    "coloradans": 1,
-    "colorado": 2,
-    "communities": 2,
-    "creek": 1,
-    "department": 1,
-    "devastating": 1,
-    "economies": 1,
-    "enthusiasts": 1,
-    "fellow": 1,
-    "first": 1,
-    "flooding": 1,
-    "for": 1,
-    "from": 1,
-    "hard": 1,
-    "help": 1,
-    "helps": 1,
-    "highways": 1,
-    "in": 1,
-    "local": 2,
-    "of": 2,
-    "open": 1,
-    "opening": 1,
-    "pass": 1,
-    "quick": 1,
-    "reach": 1,
-    "reconnects": 1,
-    "recovering": 1,
-    "region": 1,
-    "responders": 1,
-    "roads": 1,
-    "small": 1,
-    "support": 1,
-    "thank": 1,
-    "the": 5,
-    "to": 4,
-    "transportation": 1,
-    "up": 1,
-    "visitors": 1,
-    "winter": 1,
-    "wolf": 1,
-    "working": 1,
-    "you": 1
-   },
-   "date": "2026-11-12",
-   "entries": {},
-   "excerpts": [],
-   "id": "2026-11-12-governor-news-us-160-wolf-creek-pass-open-weekend-travel-nov",
-   "location": "Colorado",
-   "msent": {
-    "also": 1,
-    "and": 2,
-    "area": 1,
-    "businesses": 1,
-    "coloradans": 1,
-    "colorado": 2,
-    "communities": 2,
-    "creek": 1,
-    "department": 1,
-    "devastating": 1,
-    "economies": 1,
-    "enthusiasts": 1,
-    "fellow": 1,
-    "first": 1,
-    "flooding": 1,
-    "for": 1,
-    "from": 1,
-    "hard": 1,
-    "help": 1,
-    "helps": 1,
-    "highways": 1,
-    "in": 1,
-    "local": 2,
-    "of": 2,
-    "open": 1,
-    "opening": 1,
-    "pass": 1,
-    "quick": 1,
-    "reach": 1,
-    "reconnects": 1,
-    "recovering": 1,
-    "region": 1,
-    "responders": 1,
-    "roads": 1,
-    "small": 1,
-    "support": 1,
-    "thank": 1,
-    "the": 2,
-    "to": 2,
-    "transportation": 1,
-    "up": 1,
-    "visitors": 1,
-    "winter": 1,
-    "wolf": 1,
-    "working": 1,
-    "you": 1
-   },
-   "n_sentences": 2,
-   "note": "Press release, Office of the Governor; only the passages quoted as Governor Polis's own words",
-   "source": "colorado.gov",
-   "source_type": "Statement",
-   "title": "US 160 Wolf Creek Pass open to weekend travel Nov. 14 and 15",
-   "type": "statement",
-   "url": "https://www.colorado.gov/governor/news/us-160-wolf-creek-pass-open-weekend-travel-nov-14-and-15",
-   "words": 62
-  },
-  {
-   "counts": {
-    "a": 1,
-    "and": 3,
-    "attract": 2,
-    "build": 1,
-    "business": 1,
-    "businesses": 2,
-    "choose": 1,
-    "colorado": 1,
-    "competitive": 1,
-    "connect": 1,
-    "designs": 1,
-    "economy": 1,
-    "educational": 1,
-    "expand": 1,
-    "financial": 1,
-    "funding": 1,
-    "funds": 1,
-    "govgrants": 1,
-    "grow": 1,
-    "helps": 1,
-    "here": 1,
-    "in": 2,
-    "innovative": 1,
-    "invest": 1,
-    "needed": 1,
-    "new": 3,
-    "our": 2,
-    "resources": 1,
-    "sipa": 1,
-    "skilled": 1,
-    "small": 1,
-    "stay": 1,
-    "the": 2,
-    "their": 1,
-    "this": 1,
-    "to": 5,
-    "us": 1,
-    "with": 1,
-    "work": 1,
-    "workforce": 1
-   },
-   "date": "2026-11-12",
-   "entries": {},
-   "excerpts": [],
-   "id": "2026-11-12-governor-news-oedit-launch-new-business-resource-navigation",
-   "location": "Colorado",
-   "msent": {
-    "a": 1,
-    "and": 2,
-    "attract": 2,
-    "build": 1,
-    "business": 1,
-    "businesses": 2,
-    "choose": 1,
-    "colorado": 1,
-    "competitive": 1,
-    "connect": 1,
-    "designs": 1,
-    "economy": 1,
-    "educational": 1,
-    "expand": 1,
-    "financial": 1,
-    "funding": 1,
-    "funds": 1,
-    "govgrants": 1,
-    "grow": 1,
-    "helps": 1,
-    "here": 1,
-    "in": 2,
-    "innovative": 1,
-    "invest": 1,
-    "needed": 1,
-    "new": 1,
-    "our": 2,
-    "resources": 1,
-    "sipa": 1,
-    "skilled": 1,
-    "small": 1,
-    "stay": 1,
-    "the": 1,
-    "their": 1,
-    "this": 1,
-    "to": 2,
-    "us": 1,
-    "with": 1,
-    "work": 1,
-    "workforce": 1
-   },
-   "n_sentences": 2,
-   "note": "Press release, Office of the Governor; only the passages quoted as Governor Polis's own words",
-   "source": "colorado.gov",
-   "source_type": "Statement",
-   "title": "OEDIT to Launch New Business Resource Navigation Tool for Colorado Business Owners",
-   "type": "statement",
-   "url": "https://www.colorado.gov/governor/news/oedit-launch-new-business-resource-navigation-tool-colorado-business-owners",
-   "words": 53
-  },
-  {
-   "counts": {
-    "a": 1,
-    "access": 1,
-    "across": 1,
-    "again": 1,
-    "all": 2,
-    "am": 1,
-    "amazing": 1,
-    "and": 12,
-    "are": 4,
-    "around": 1,
-    "as": 3,
-    "at": 1,
-    "back": 1,
-    "basic": 1,
-    "businesses": 1,
-    "can": 1,
-    "clock": 1,
-    "collaborative": 1,
-    "coloradans": 3,
-    "colorado": 3,
-    "come": 1,
-    "communities": 2,
-    "creek": 1,
-    "critical": 1,
-    "disaster": 1,
-    "each": 1,
-    "effort": 1,
-    "efforts": 1,
-    "encourage": 1,
-    "enjoy": 1,
-    "everyone": 1,
-    "families": 1,
-    "feet": 1,
-    "find": 1,
-    "flooding": 1,
-    "for": 2,
-    "from": 2,
-    "get": 1,
-    "ground": 1,
-    "guard": 1,
-    "has": 2,
-    "have": 2,
-    "hit": 1,
-    "homes": 1,
-    "i": 2,
-    "income": 1,
-    "is": 1,
-    "known": 1,
-    "local": 2,
-    "lost": 1,
-    "making": 1,
-    "many": 1,
-    "national": 1,
-    "offer": 1,
-    "on": 3,
-    "once": 1,
-    "or": 1,
-    "other": 1,
-    "our": 1,
-    "over": 1,
-    "pagosa": 1,
-    "people": 1,
-    "possible": 1,
-    "ready": 1,
-    "rebuild": 1,
-    "recover": 1,
-    "recovery": 1,
-    "region": 1,
-    "reopened": 1,
-    "repair": 1,
-    "repaired": 1,
-    "rescue": 1,
-    "resources": 2,
-    "road": 1,
-    "roads": 1,
-    "search": 1,
-    "see": 1,
-    "seeing": 1,
-    "services": 1,
-    "severe": 1,
-    "skiing": 1,
-    "slopes": 1,
-    "small": 1,
-    "southwestern": 2,
-    "springs": 1,
-    "state": 2,
-    "support": 2,
-    "supporting": 1,
-    "sure": 1,
-    "teams": 3,
-    "thankful": 1,
-    "that": 2,
-    "the": 7,
-    "their": 1,
-    "this": 2,
-    "to": 7,
-    "visit": 2,
-    "volunteers": 1,
-    "we": 2,
-    "who": 1,
-    "winter": 1,
-    "wolf": 1,
-    "workers": 1,
-    "working": 1
-   },
-   "date": "2026-11-10",
-   "entries": {
-    "a": [
-     0
-    ],
-    "am": [
-     0
-    ],
-    "and": [
-     0,
-     0,
-     0,
-     0
-    ],
-    "around": [
-     0
-    ],
-    "clock": [
-     0
-    ],
-    "collaborative": [
-     0
-    ],
-    "colorado": [
-     0
-    ],
-    "critical": [
-     0
-    ],
-    "disaster": [
-     0
-    ],
-    "effort": [
-     0
-    ],
-    "efforts": [
-     0
-    ],
-    "everyone": [
-     0
-    ],
-    "guard": [
-     0
-    ],
-    "i": [
-     0
-    ],
-    "is": [
-     0
-    ],
-    "local": [
-     0
-    ],
-    "national": [
-     0
-    ],
-    "on": [
-     0
-    ],
-    "recovery": [
-     0
-    ],
-    "repair": [
-     0
-    ],
-    "rescue": [
-     0
-    ],
-    "road": [
-     0
-    ],
-    "search": [
-     0
-    ],
-    "state": [
-     0
-    ],
-    "teams": [
-     0,
-     0
-    ],
-    "thankful": [
-     0
-    ],
-    "the": [
-     0,
-     0
-    ],
-    "this": [
-     0
-    ],
-    "to": [
-     0
-    ],
-    "volunteers": [
-     0
-    ],
-    "working": [
-     0
-    ]
-   },
-   "excerpts": [
-    "This is a collaborative effort and I am thankful to the Colorado National Guard, local teams, state teams, volunteers, and everyone working around-the-clock on search and rescue, road repair and critical disaster recovery efforts."
-   ],
-   "id": "2026-11-10-governor-news-governor-polis-provides-update-flooding-southw",
-   "location": "Colorado",
-   "msent": {
-    "a": 1,
-    "access": 1,
-    "across": 1,
-    "again": 1,
-    "all": 1,
-    "am": 1,
-    "amazing": 1,
-    "and": 5,
-    "are": 3,
-    "around": 1,
-    "as": 2,
-    "at": 1,
-    "back": 1,
-    "basic": 1,
-    "businesses": 1,
-    "can": 1,
-    "clock": 1,
-    "collaborative": 1,
-    "coloradans": 3,
-    "colorado": 3,
-    "come": 1,
-    "communities": 2,
-    "creek": 1,
-    "critical": 1,
-    "disaster": 1,
-    "each": 1,
-    "effort": 1,
-    "efforts": 1,
-    "encourage": 1,
-    "enjoy": 1,
-    "everyone": 1,
-    "families": 1,
-    "feet": 1,
-    "find": 1,
-    "flooding": 1,
-    "for": 2,
-    "from": 2,
-    "get": 1,
-    "ground": 1,
-    "guard": 1,
-    "has": 2,
-    "have": 2,
-    "hit": 1,
-    "homes": 1,
-    "i": 2,
-    "income": 1,
-    "is": 1,
-    "known": 1,
-    "local": 2,
-    "lost": 1,
-    "making": 1,
-    "many": 1,
-    "national": 1,
-    "offer": 1,
-    "on": 3,
-    "once": 1,
-    "or": 1,
-    "other": 1,
-    "our": 1,
-    "over": 1,
-    "pagosa": 1,
-    "people": 1,
-    "possible": 1,
-    "ready": 1,
-    "rebuild": 1,
-    "recover": 1,
-    "recovery": 1,
-    "region": 1,
-    "reopened": 1,
-    "repair": 1,
-    "repaired": 1,
-    "rescue": 1,
-    "resources": 2,
-    "road": 1,
-    "roads": 1,
-    "search": 1,
-    "see": 1,
-    "seeing": 1,
-    "services": 1,
-    "severe": 1,
-    "skiing": 1,
-    "slopes": 1,
-    "small": 1,
-    "southwestern": 2,
-    "springs": 1,
-    "state": 2,
-    "support": 2,
-    "supporting": 1,
-    "sure": 1,
-    "teams": 2,
-    "thankful": 1,
-    "that": 2,
-    "the": 3,
-    "their": 1,
-    "this": 2,
-    "to": 4,
-    "visit": 1,
-    "volunteers": 1,
-    "we": 2,
-    "who": 1,
-    "winter": 1,
-    "wolf": 1,
-    "workers": 1,
-    "working": 1
-   },
-   "n_sentences": 5,
-   "note": "Press release, Office of the Governor; only the passages quoted as Governor Polis's own words",
-   "source": "colorado.gov",
-   "source_type": "Statement",
-   "title": "Governor Polis Provides Update on Flooding in Southwestern Colorado, Shares Resources to Support Impacted Coloradans",
-   "type": "statement",
-   "url": "https://www.colorado.gov/governor/news/governor-polis-provides-update-flooding-southwestern-colorado-shares-resources-support",
-   "words": 156
-  },
-  {
-   "counts": {
-    "a": 1,
-    "access": 1,
-    "advantage": 1,
-    "already": 1,
-    "and": 1,
-    "available": 1,
-    "best": 1,
-    "collaborative": 1,
-    "colorado": 3,
-    "credits": 1,
-    "easier": 1,
-    "efficient": 1,
-    "families": 2,
-    "family": 1,
-    "file": 1,
-    "government": 1,
-    "have": 1,
-    "helps": 1,
-    "in": 2,
-    "innovative": 1,
-    "is": 1,
-    "it": 1,
-    "live": 1,
-    "make": 2,
-    "million": 1,
-    "more": 1,
-    "of": 1,
-    "play": 1,
-    "savings": 1,
-    "simplefile": 1,
-    "start": 1,
-    "state": 1,
-    "take": 1,
-    "tax": 1,
-    "taxes": 1,
-    "the": 1,
-    "this": 1,
-    "to": 5,
-    "tool": 1,
-    "used": 1,
-    "want": 1,
-    "we": 1,
-    "work": 1
-   },
-   "date": "2026-11-10",
-   "entries": {
-    "advantage": [
-     0
-    ],
-    "available": [
-     0
-    ],
-    "collaborative": [
-     0
-    ],
-    "colorado": [
-     0
-    ],
-    "credits": [
-     0
-    ],
-    "families": [
-     0
-    ],
-    "helps": [
-     0
-    ],
-    "innovative": [
-     0
-    ],
-    "of": [
-     0
-    ],
-    "take": [
-     0
-    ],
-    "tax": [
-     0
-    ],
-    "this": [
-     0
-    ],
-    "tool": [
-     0
-    ]
-   },
-   "excerpts": [
-    "This collaborative innovative tool helps Colorado families take advantage of available tax credits."
-   ],
-   "id": "2026-11-10-governor-news-governor-polis-celebrates-tax-innovation-filin",
-   "location": "Colorado",
-   "msent": {
-    "a": 1,
-    "access": 1,
-    "advantage": 1,
-    "already": 1,
-    "and": 1,
-    "available": 1,
-    "best": 1,
-    "collaborative": 1,
-    "colorado": 3,
-    "credits": 1,
-    "easier": 1,
-    "efficient": 1,
-    "families": 2,
-    "family": 1,
-    "file": 1,
-    "government": 1,
-    "have": 1,
-    "helps": 1,
-    "in": 1,
-    "innovative": 1,
-    "is": 1,
-    "it": 1,
-    "live": 1,
-    "make": 1,
-    "million": 1,
-    "more": 1,
-    "of": 1,
-    "play": 1,
-    "savings": 1,
-    "simplefile": 1,
-    "start": 1,
-    "state": 1,
-    "take": 1,
-    "tax": 1,
-    "taxes": 1,
-    "the": 1,
-    "this": 1,
-    "to": 3,
-    "tool": 1,
-    "used": 1,
-    "want": 1,
-    "we": 1,
-    "work": 1
-   },
-   "n_sentences": 4,
-   "note": "Press release, Office of the Governor; only the passages quoted as Governor Polis's own words",
-   "source": "colorado.gov",
-   "source_type": "Statement",
-   "title": "Governor Polis Celebrates Tax Innovation for Filing Efficiency and Colorado’s Family-Focused Tax Credits",
-   "type": "statement",
-   "url": "https://www.colorado.gov/governor/news/governor-polis-celebrates-tax-innovation-filing-efficiency-and-colorados-family-focused-tax",
-   "words": 52
-  },
-  {
-   "counts": {
-    "accelerator": 1,
-    "advanced": 1,
-    "and": 3,
-    "are": 2,
-    "businesses": 1,
-    "by": 2,
-    "colorado": 2,
-    "drive": 1,
-    "economic": 1,
-    "effort": 1,
-    "example": 1,
-    "growth": 1,
-    "ibm": 2,
-    "impact": 1,
-    "in": 2,
-    "innovation": 1,
-    "innovative": 1,
-    "jobs": 1,
-    "joining": 1,
-    "leading": 1,
-    "leads": 1,
-    "long": 1,
-    "nation": 1,
-    "new": 1,
-    "on": 1,
-    "partner": 1,
-    "quantum": 1,
-    "supporting": 1,
-    "technologies": 2,
-    "term": 1,
-    "the": 2,
-    "this": 1,
-    "thrilled": 1,
-    "to": 2,
-    "transformative": 1,
-    "utilizing": 1,
-    "we": 2,
-    "with": 1
-   },
-   "date": "2026-11-10",
-   "entries": {
-    "advanced": [
-     0
-    ],
-    "and": [
-     0
-    ],
-    "colorado": [
-     0
-    ],
-    "in": [
-     0
-    ],
-    "innovation": [
-     0
-    ],
-    "leads": [
-     0
-    ],
-    "nation": [
-     0
-    ],
-    "quantum": [
-     0
-    ],
-    "technologies": [
-     0
-    ],
-    "the": [
-     0
-    ]
-   },
-   "excerpts": [
-    "Colorado leads the nation in quantum innovation and advanced technologies."
-   ],
-   "id": "2026-11-10-governor-news-colorado-selected-participate-ibm-impact-accel",
-   "location": "Colorado",
-   "msent": {
-    "accelerator": 1,
-    "advanced": 1,
-    "and": 2,
-    "are": 2,
-    "businesses": 1,
-    "by": 1,
-    "colorado": 2,
-    "drive": 1,
-    "economic": 1,
-    "effort": 1,
-    "example": 1,
-    "growth": 1,
-    "ibm": 2,
-    "impact": 1,
-    "in": 2,
-    "innovation": 1,
-    "innovative": 1,
-    "jobs": 1,
-    "joining": 1,
-    "leading": 1,
-    "leads": 1,
-    "long": 1,
-    "nation": 1,
-    "new": 1,
-    "on": 1,
-    "partner": 1,
-    "quantum": 1,
-    "supporting": 1,
-    "technologies": 2,
-    "term": 1,
-    "the": 2,
-    "this": 1,
-    "thrilled": 1,
-    "to": 2,
-    "transformative": 1,
-    "utilizing": 1,
-    "we": 2,
-    "with": 1
-   },
-   "n_sentences": 3,
-   "note": "Press release, Office of the Governor; only the passages quoted as Governor Polis's own words",
-   "source": "colorado.gov",
-   "source_type": "Statement",
-   "title": "Colorado Selected to Participate in IBM Impact Accelerator, Advancing AI and Quantum Readiness",
-   "type": "statement",
-   "url": "https://www.colorado.gov/governor/news/colorado-selected-participate-ibm-impact-accelerator-advancing-ai-and-quantum-readiness",
-   "words": 49
-  },
-  {
-   "counts": {
-    "a": 1,
-    "about": 1,
-    "accessible": 3,
-    "act": 1,
-    "aging": 1,
-    "all": 1,
-    "amazing": 1,
-    "an": 1,
-    "and": 13,
-    "argo": 1,
-    "as": 1,
-    "at": 1,
-    "blind": 3,
-    "campus": 2,
-    "colorado": 4,
-    "community": 3,
-    "compassionate": 1,
-    "csbd": 1,
-    "csdb": 1,
-    "curriculum": 1,
-    "deaf": 3,
-    "education": 1,
-    "educational": 1,
-    "elect": 1,
-    "elevators": 1,
-    "ensure": 1,
-    "every": 1,
-    "finally": 1,
-    "first": 1,
-    "for": 5,
-    "governor": 1,
-    "grow": 1,
-    "gymnasium": 1,
-    "hall": 1,
-    "have": 1,
-    "helping": 1,
-    "honor": 1,
-    "how": 1,
-    "hubert": 1,
-    "impact": 1,
-    "importance": 1,
-    "improvements": 2,
-    "improving": 1,
-    "in": 3,
-    "including": 1,
-    "infrastructure": 1,
-    "institutions": 1,
-    "is": 1,
-    "it": 1,
-    "it's": 1,
-    "learn": 2,
-    "lifts": 1,
-    "made": 1,
-    "major": 1,
-    "make": 1,
-    "meet": 1,
-    "model": 1,
-    "modernizing": 1,
-    "my": 1,
-    "new": 1,
-    "of": 1,
-    "official": 1,
-    "our": 1,
-    "playground": 1,
-    "predates": 1,
-    "provide": 1,
-    "replacing": 2,
-    "represent": 1,
-    "resources": 1,
-    "roof": 1,
-    "safe": 1,
-    "school": 2,
-    "security": 1,
-    "see": 1,
-    "spaces": 1,
-    "staff": 1,
-    "state": 1,
-    "statehood": 1,
-    "students": 2,
-    "that": 1,
-    "the": 13,
-    "to": 5,
-    "visiting": 1,
-    "was": 2,
-    "water": 1,
-    "we've": 1,
-    "wheelchair": 1,
-    "wide": 1,
-    "with": 1,
-    "work": 1
-   },
-   "date": "2026-11-09",
-   "entries": {
-    "about": [
-     0
-    ],
-    "amazing": [
-     0
-    ],
-    "and": [
-     0,
-     0,
-     0,
-     0
-    ],
-    "colorado": [
-     0
-    ],
-    "community": [
-     0,
-     0
-    ],
-    "csbd": [
-     0
-    ],
-    "curriculum": [
-     0
-    ],
-    "educational": [
-     0
-    ],
-    "every": [
-     0
-    ],
-    "for": [
-     0
-    ],
-    "impact": [
-     0
-    ],
-    "importance": [
-     0
-    ],
-    "in": [
-     0,
-     0
-    ],
-    "institutions": [
-     0
-    ],
-    "it": [
-     0
-    ],
-    "learn": [
-     0
-    ],
-    "meet": [
-     0
-    ],
-    "of": [
-     0
-    ],
-    "our": [
-     0
-    ],
-    "provide": [
-     0
-    ],
-    "represent": [
-     0
-    ],
-    "resources": [
-     0
-    ],
-    "staff": [
-     0
-    ],
-    "state": [
-     0
-    ],
-    "students": [
-     0
-    ],
-    "that": [
-     0
-    ],
-    "the": [
-     0
-    ],
-    "to": [
-     0
-    ],
-    "was": [
-     0
-    ],
-    "with": [
-     0
-    ]
-   },
-   "excerpts": [
-    "It was amazing to meet with students and staff and learn about CSBD’s curriculum, community impact, and the importance of educational institutions in Colorado that represent and provide resources for every community in our state,"
-   ],
-   "id": "2026-11-09-governor-news-governor-polis-visits-students-and-staff-color",
-   "location": "Colorado",
-   "msent": {
-    "a": 1,
-    "about": 1,
-    "accessible": 2,
-    "act": 1,
-    "aging": 1,
-    "all": 1,
-    "amazing": 1,
-    "an": 1,
-    "and": 3,
-    "argo": 1,
-    "as": 1,
-    "at": 1,
-    "blind": 2,
-    "campus": 1,
-    "colorado": 3,
-    "community": 2,
-    "compassionate": 1,
-    "csbd": 1,
-    "csdb": 1,
-    "curriculum": 1,
-    "deaf": 2,
-    "education": 1,
-    "educational": 1,
-    "elect": 1,
-    "elevators": 1,
-    "ensure": 1,
-    "every": 1,
-    "finally": 1,
-    "first": 1,
-    "for": 3,
-    "governor": 1,
-    "grow": 1,
-    "gymnasium": 1,
-    "hall": 1,
-    "have": 1,
-    "helping": 1,
-    "honor": 1,
-    "how": 1,
-    "hubert": 1,
-    "impact": 1,
-    "importance": 1,
-    "improvements": 1,
-    "improving": 1,
-    "in": 2,
-    "including": 1,
-    "infrastructure": 1,
-    "institutions": 1,
-    "is": 1,
-    "it": 1,
-    "it's": 1,
-    "learn": 2,
-    "lifts": 1,
-    "made": 1,
-    "major": 1,
-    "make": 1,
-    "meet": 1,
-    "model": 1,
-    "modernizing": 1,
-    "my": 1,
-    "new": 1,
-    "of": 1,
-    "official": 1,
-    "our": 1,
-    "playground": 1,
-    "predates": 1,
-    "provide": 1,
-    "replacing": 1,
-    "represent": 1,
-    "resources": 1,
-    "roof": 1,
-    "safe": 1,
-    "school": 2,
-    "security": 1,
-    "see": 1,
-    "spaces": 1,
-    "staff": 1,
-    "state": 1,
-    "statehood": 1,
-    "students": 2,
-    "that": 1,
-    "the": 3,
-    "to": 3,
-    "visiting": 1,
-    "was": 2,
-    "water": 1,
-    "we've": 1,
-    "wheelchair": 1,
-    "wide": 1,
-    "with": 1,
-    "work": 1
-   },
-   "n_sentences": 3,
-   "note": "Press release, Office of the Governor; only the passages quoted as Governor Polis's own words",
-   "source": "colorado.gov",
-   "source_type": "Statement",
-   "title": "Governor Polis Visits with Students and Staff at The Colorado School for the Deaf and the Blind",
-   "type": "statement",
-   "url": "https://www.colorado.gov/governor/news/governor-polis-visits-students-and-staff-colorado-school-deaf-and-blind",
-   "words": 142
-  },
-  {
-   "counts": {
-    "a": 4,
-    "access": 1,
-    "all": 1,
-    "am": 1,
-    "an": 1,
-    "and": 3,
-    "are": 1,
-    "artists": 1,
-    "beautiful": 1,
-    "building": 1,
-    "can": 1,
-    "capture": 1,
-    "colorado": 5,
-    "come": 1,
-    "communities": 1,
-    "disability": 2,
-    "draws": 1,
-    "during": 1,
-    "everyone": 1,
-    "exhibit": 1,
-    "far": 1,
-    "for": 1,
-    "from": 1,
-    "fulfilling": 1,
-    "gang": 1,
-    "has": 1,
-    "history": 1,
-    "how": 1,
-    "i": 1,
-    "important": 1,
-    "in": 2,
-    "inspiration": 1,
-    "is": 1,
-    "led": 1,
-    "life": 1,
-    "live": 1,
-    "mandala": 1,
-    "of": 7,
-    "our": 1,
-    "part": 1,
-    "protests": 1,
-    "proud": 1,
-    "public": 1,
-    "rights": 1,
-    "summer": 1,
-    "tenacity": 1,
-    "that": 1,
-    "the": 5,
-    "thrive": 1,
-    "transit": 1,
-    "uniqueness": 1,
-    "where": 1,
-    "who": 1,
-    "with": 1
-   },
-   "date": "2026-11-09",
-   "entries": {
-    "an": [
-     0
-    ],
-    "and": [
-     0
-    ],
-    "are": [
-     0
-    ],
-    "artists": [
-     0
-    ],
-    "capture": [
-     0
-    ],
-    "colorado": [
-     0,
-     0
-    ],
-    "communities": [
-     0
-    ],
-    "important": [
-     0
-    ],
-    "of": [
-     0,
-     0
-    ],
-    "our": [
-     0
-    ],
-    "part": [
-     0
-    ],
-    "the": [
-     0
-    ],
-    "uniqueness": [
-     0
-    ]
-   },
-   "excerpts": [
-    "Colorado artists are an important part of our communities and capture the uniqueness of Colorado."
-   ],
-   "id": "2026-11-09-governor-news-governor-polis-visits-america-250-colorado-150",
-   "location": "Colorado",
-   "msent": {
-    "a": 2,
-    "access": 1,
-    "all": 1,
-    "am": 1,
-    "an": 1,
-    "and": 3,
-    "are": 1,
-    "artists": 1,
-    "beautiful": 1,
-    "building": 1,
-    "can": 1,
-    "capture": 1,
-    "colorado": 3,
-    "come": 1,
-    "communities": 1,
-    "disability": 2,
-    "draws": 1,
-    "during": 1,
-    "everyone": 1,
-    "exhibit": 1,
-    "far": 1,
-    "for": 1,
-    "from": 1,
-    "fulfilling": 1,
-    "gang": 1,
-    "has": 1,
-    "history": 1,
-    "how": 1,
-    "i": 1,
-    "important": 1,
-    "in": 2,
-    "inspiration": 1,
-    "is": 1,
-    "led": 1,
-    "life": 1,
-    "live": 1,
-    "mandala": 1,
-    "of": 3,
-    "our": 1,
-    "part": 1,
-    "protests": 1,
-    "proud": 1,
-    "public": 1,
-    "rights": 1,
-    "summer": 1,
-    "tenacity": 1,
-    "that": 1,
-    "the": 2,
-    "thrive": 1,
-    "transit": 1,
-    "uniqueness": 1,
-    "where": 1,
-    "who": 1,
-    "with": 1
-   },
-   "n_sentences": 3,
-   "note": "Press release, Office of the Governor; only the passages quoted as Governor Polis's own words",
-   "source": "colorado.gov",
-   "source_type": "Statement",
-   "title": "Governor Polis Visits America 250 - Colorado 150 Art Instillation: Access Mandala",
-   "type": "statement",
-   "url": "https://www.colorado.gov/governor/news/governor-polis-visits-america-250-colorado-150-art-instillation-access-mandala",
-   "words": 75
-  },
-  {
-   "counts": {
-    "76th": 1,
-    "a": 1,
-    "about": 1,
-    "afford": 1,
-    "all": 1,
-    "and": 4,
-    "assembly": 2,
-    "bacon": 1,
-    "barriers": 1,
-    "be": 1,
-    "been": 1,
-    "best": 1,
-    "black": 1,
-    "build": 2,
-    "can": 1,
-    "care": 1,
-    "class": 1,
-    "coleman": 1,
-    "coloradans": 2,
-    "colorado": 3,
-    "communities": 1,
-    "congratulations": 1,
-    "connect": 1,
-    "creating": 1,
-    "delivering": 1,
-    "designate": 1,
-    "eight": 1,
-    "elected": 1,
-    "ensure": 1,
-    "first": 1,
-    "focused": 1,
-    "for": 1,
-    "forward": 1,
-    "freedoms": 1,
-    "from": 1,
-    "general": 2,
-    "house": 1,
-    "housing": 1,
-    "how": 1,
-    "i": 1,
-    "improve": 1,
-    "in": 2,
-    "investing": 1,
-    "is": 1,
-    "issues": 1,
-    "james": 1,
-    "jennifer": 1,
-    "lead": 1,
-    "life": 1,
-    "live": 1,
-    "look": 1,
-    "members": 1,
-    "money": 1,
-    "more": 1,
-    "most": 1,
-    "of": 1,
-    "on": 3,
-    "our": 4,
-    "past": 1,
-    "people": 1,
-    "personal": 1,
-    "play": 1,
-    "president": 1,
-    "protecting": 1,
-    "real": 1,
-    "removing": 1,
-    "results": 1,
-    "saving": 1,
-    "seeing": 1,
-    "senate": 1,
-    "speaker": 2,
-    "state": 1,
-    "students": 1,
-    "success": 1,
-    "system": 1,
-    "that": 2,
-    "the": 7,
-    "to": 9,
-    "transportation": 1,
-    "way": 1,
-    "we've": 1,
-    "were": 1,
-    "who": 2,
-    "will": 2,
-    "woman": 1,
-    "work": 2,
-    "world": 1,
-    "years": 1
-   },
-   "date": "2026-11-06",
-   "entries": {
-    "about": [
-     0
-    ],
-    "been": [
-     0
-    ],
-    "care": [
-     0
-    ],
-    "coloradans": [
-     0
-    ],
-    "delivering": [
-     0
-    ],
-    "eight": [
-     0
-    ],
-    "focused": [
-     0
-    ],
-    "for": [
-     0
-    ],
-    "issues": [
-     0
-    ],
-    "most": [
-     0
-    ],
-    "on": [
-     0,
-     0
-    ],
-    "past": [
-     0
-    ],
-    "real": [
-     0
-    ],
-    "results": [
-     0
-    ],
-    "that": [
-     0
-    ],
-    "the": [
-     0,
-     0
-    ],
-    "we've": [
-     0
-    ],
-    "years": [
-     0
-    ]
-   },
-   "excerpts": [
-    "For the past eight years, we’ve been focused on delivering real results on the issues that Coloradans care about most."
-   ],
-   "id": "2026-11-06-governor-news-governor-polis-congratulates-new-colorado-sena",
-   "location": "Colorado",
-   "msent": {
-    "76th": 1,
-    "a": 1,
-    "about": 1,
-    "afford": 1,
-    "all": 1,
-    "and": 3,
-    "assembly": 2,
-    "bacon": 1,
-    "barriers": 1,
-    "be": 1,
-    "been": 1,
-    "best": 1,
-    "black": 1,
-    "build": 2,
-    "can": 1,
-    "care": 1,
-    "class": 1,
-    "coleman": 1,
-    "coloradans": 2,
-    "colorado": 2,
-    "communities": 1,
-    "congratulations": 1,
-    "connect": 1,
-    "creating": 1,
-    "delivering": 1,
-    "designate": 1,
-    "eight": 1,
-    "elected": 1,
-    "ensure": 1,
-    "first": 1,
-    "focused": 1,
-    "for": 1,
-    "forward": 1,
-    "freedoms": 1,
-    "from": 1,
-    "general": 2,
-    "house": 1,
-    "housing": 1,
-    "how": 1,
-    "i": 1,
-    "improve": 1,
-    "in": 2,
-    "investing": 1,
-    "is": 1,
-    "issues": 1,
-    "james": 1,
-    "jennifer": 1,
-    "lead": 1,
-    "life": 1,
-    "live": 1,
-    "look": 1,
-    "members": 1,
-    "money": 1,
-    "more": 1,
-    "most": 1,
-    "of": 1,
-    "on": 2,
-    "our": 2,
-    "past": 1,
-    "people": 1,
-    "personal": 1,
-    "play": 1,
-    "president": 1,
-    "protecting": 1,
-    "real": 1,
-    "removing": 1,
-    "results": 1,
-    "saving": 1,
-    "seeing": 1,
-    "senate": 1,
-    "speaker": 1,
-    "state": 1,
-    "students": 1,
-    "success": 1,
-    "system": 1,
-    "that": 2,
-    "the": 3,
-    "to": 3,
-    "transportation": 1,
-    "way": 1,
-    "we've": 1,
-    "were": 1,
-    "who": 1,
-    "will": 2,
-    "woman": 1,
-    "work": 1,
-    "world": 1,
-    "years": 1
-   },
-   "n_sentences": 4,
-   "note": "Press release, Office of the Governor; only the passages quoted as Governor Polis's own words",
-   "source": "colorado.gov",
-   "source_type": "Statement",
-   "title": "Governor Polis Congratulates New Colorado Senate and House Leadership",
-   "type": "statement",
-   "url": "https://www.colorado.gov/governor/news/governor-polis-congratulates-new-colorado-senate-and-house-leadership-0",
-   "words": 122
-  },
-  {
-   "counts": {
-    "7a": 2,
-    "air": 1,
-    "and": 7,
-    "approval": 1,
-    "as": 1,
-    "been": 1,
-    "care": 1,
-    "child": 1,
-    "class": 1,
-    "clean": 1,
-    "coloradans": 3,
-    "colorado": 2,
-    "come": 1,
-    "communities": 1,
-    "connect": 1,
-    "decades": 1,
-    "deliver": 1,
-    "expand": 1,
-    "families": 1,
-    "for": 1,
-    "forward": 1,
-    "front": 1,
-    "future": 2,
-    "giving": 1,
-    "governor": 1,
-    "great": 1,
-    "have": 1,
-    "how": 1,
-    "i": 1,
-    "improve": 1,
-    "in": 3,
-    "increase": 1,
-    "invest": 1,
-    "investing": 1,
-    "investments": 1,
-    "just": 1,
-    "life": 1,
-    "look": 1,
-    "money": 2,
-    "more": 1,
-    "my": 1,
-    "nn": 2,
-    "now": 1,
-    "of": 3,
-    "on": 1,
-    "options": 1,
-    "our": 5,
-    "passenger": 1,
-    "pay": 1,
-    "preschool": 1,
-    "priorities": 1,
-    "prop": 2,
-    "protect": 1,
-    "rail": 1,
-    "range": 1,
-    "reduce": 2,
-    "save": 2,
-    "schools": 2,
-    "seeing": 1,
-    "sizes": 1,
-    "teacher": 1,
-    "the": 2,
-    "these": 1,
-    "time": 1,
-    "to": 6,
-    "top": 1,
-    "traffic": 1,
-    "transportation": 1,
-    "two": 1,
-    "voted": 1,
-    "way": 2,
-    "we're": 2,
-    "which": 1,
-    "will": 1,
-    "with": 3
-   },
-   "date": "2026-11-05",
-   "entries": {
-    "and": [
-     0,
-     0
-    ],
-    "care": [
-     0
-    ],
-    "child": [
-     0
-    ],
-    "class": [
-     0
-    ],
-    "expand": [
-     0
-    ],
-    "families": [
-     0
-    ],
-    "in": [
-     0
-    ],
-    "increase": [
-     0
-    ],
-    "investing": [
-     0
-    ],
-    "money": [
-     0
-    ],
-    "nn": [
-     0
-    ],
-    "our": [
-     0
-    ],
-    "pay": [
-     0
-    ],
-    "preschool": [
-     0
-    ],
-    "prop": [
-     0
-    ],
-    "reduce": [
-     0
-    ],
-    "save": [
-     0
-    ],
-    "schools": [
-     0
-    ],
-    "sizes": [
-     0
-    ],
-    "teacher": [
-     0
-    ],
-    "to": [
-     0,
-     0
-    ],
-    "we're": [
-     0
-    ],
-    "with": [
-     0
-    ]
-   },
-   "excerpts": [
-    "With Prop NN, we’re investing in our schools to reduce class sizes, increase teacher pay, and expand child care and preschool to save families money."
-   ],
-   "id": "2026-11-05-governor-news-governor-polis-celebrates-approval-prop-nn-and",
-   "location": "Colorado",
-   "msent": {
-    "7a": 2,
-    "air": 1,
-    "and": 4,
-    "approval": 1,
-    "as": 1,
-    "been": 1,
-    "care": 1,
-    "child": 1,
-    "class": 1,
-    "clean": 1,
-    "coloradans": 3,
-    "colorado": 2,
-    "come": 1,
-    "communities": 1,
-    "connect": 1,
-    "decades": 1,
-    "deliver": 1,
-    "expand": 1,
-    "families": 1,
-    "for": 1,
-    "forward": 1,
-    "front": 1,
-    "future": 2,
-    "giving": 1,
-    "governor": 1,
-    "great": 1,
-    "have": 1,
-    "how": 1,
-    "i": 1,
-    "improve": 1,
-    "in": 3,
-    "increase": 1,
-    "invest": 1,
-    "investing": 1,
-    "investments": 1,
-    "just": 1,
-    "life": 1,
-    "look": 1,
-    "money": 2,
-    "more": 1,
-    "my": 1,
-    "nn": 2,
-    "now": 1,
-    "of": 2,
-    "on": 1,
-    "options": 1,
-    "our": 4,
-    "passenger": 1,
-    "pay": 1,
-    "preschool": 1,
-    "priorities": 1,
-    "prop": 2,
-    "protect": 1,
-    "rail": 1,
-    "range": 1,
-    "reduce": 2,
-    "save": 2,
-    "schools": 2,
-    "seeing": 1,
-    "sizes": 1,
-    "teacher": 1,
-    "the": 2,
-    "these": 1,
-    "time": 1,
-    "to": 4,
-    "top": 1,
-    "traffic": 1,
-    "transportation": 1,
-    "two": 1,
-    "voted": 1,
-    "way": 2,
-    "we're": 2,
-    "which": 1,
-    "will": 1,
-    "with": 3
-   },
-   "n_sentences": 4,
-   "note": "Press release, Office of the Governor; only the passages quoted as Governor Polis's own words",
-   "source": "colorado.gov",
-   "source_type": "Statement",
-   "title": "Governor Polis Celebrates Approval of Prop NN and 7A Ballot Measure",
-   "type": "statement",
-   "url": "https://www.colorado.gov/governor/news/governor-polis-celebrates-approval-prop-nn-and-7a-ballot-measure",
-   "words": 110
-  },
-  {
-   "counts": {
-    "a": 2,
-    "ahead": 1,
-    "am": 1,
-    "and": 2,
-    "are": 3,
-    "both": 1,
-    "but": 1,
-    "colorado": 2,
-    "communities": 3,
-    "crime": 2,
-    "data": 1,
-    "delivering": 1,
-    "driven": 1,
-    "enforcement": 1,
-    "foundation": 1,
-    "grateful": 1,
-    "i": 1,
-    "in": 1,
-    "is": 1,
-    "law": 1,
-    "more": 1,
-    "neighborhoods": 1,
-    "of": 1,
-    "officers": 1,
-    "our": 2,
-    "percent": 1,
-    "prevention": 1,
-    "promising": 1,
-    "property": 1,
-    "protect": 1,
-    "rates": 1,
-    "reduction": 1,
-    "results": 1,
-    "safe": 1,
-    "safer": 1,
-    "shows": 1,
-    "still": 1,
-    "strategies": 1,
-    "strong": 1,
-    "that": 1,
-    "the": 2,
-    "there": 1,
-    "these": 1,
-    "to": 2,
-    "violent": 1,
-    "work": 1,
-    "working": 1
-   },
-   "date": "2026-11-05",
-   "entries": {
-    "a": [
-     0
-    ],
-    "are": [
-     0
-    ],
-    "colorado": [
-     0
-    ],
-    "communities": [
-     0
-    ],
-    "foundation": [
-     0
-    ],
-    "of": [
-     0
-    ],
-    "safe": [
-     0
-    ],
-    "strong": [
-     0
-    ],
-    "the": [
-     0
-    ]
-   },
-   "excerpts": [
-    "Safe communities are the foundation of a strong Colorado."
-   ],
-   "id": "2026-11-05-governor-news-governor-polis-and-division-criminal-justice-r",
-   "location": "Colorado",
-   "msent": {
-    "a": 2,
-    "ahead": 1,
-    "am": 1,
-    "and": 2,
-    "are": 3,
-    "both": 1,
-    "but": 1,
-    "colorado": 2,
-    "communities": 3,
-    "crime": 1,
-    "data": 1,
-    "delivering": 1,
-    "driven": 1,
-    "enforcement": 1,
-    "foundation": 1,
-    "grateful": 1,
-    "i": 1,
-    "in": 1,
-    "is": 1,
-    "law": 1,
-    "more": 1,
-    "neighborhoods": 1,
-    "of": 1,
-    "officers": 1,
-    "our": 2,
-    "percent": 1,
-    "prevention": 1,
-    "promising": 1,
-    "property": 1,
-    "protect": 1,
-    "rates": 1,
-    "reduction": 1,
-    "results": 1,
-    "safe": 1,
-    "safer": 1,
-    "shows": 1,
-    "still": 1,
-    "strategies": 1,
-    "strong": 1,
-    "that": 1,
-    "the": 2,
-    "there": 1,
-    "these": 1,
-    "to": 1,
-    "violent": 1,
-    "work": 1,
-    "working": 1
-   },
-   "n_sentences": 4,
-   "note": "Press release, Office of the Governor; only the passages quoted as Governor Polis's own words",
-   "source": "colorado.gov",
-   "source_type": "Statement",
-   "title": "Governor Polis and the Division of Criminal Justice Release New Crime Report: Violent and Property Crime Rates Drop 17% in First Half of 2026",
-   "type": "statement",
-   "url": "https://www.colorado.gov/governor/news/governor-polis-and-division-criminal-justice-release-new-crime-report-violent-and-property",
-   "words": 58
-  },
-  {
-   "counts": {
-    "a": 1,
-    "academic": 1,
-    "and": 2,
-    "are": 1,
-    "businesses": 1,
-    "by": 1,
-    "campus": 1,
-    "career": 2,
-    "coloradans": 1,
-    "colorado": 1,
-    "commitment": 1,
-    "connected": 1,
-    "connecting": 1,
-    "creates": 1,
-    "depends": 1,
-    "designation": 1,
-    "economic": 1,
-    "find": 1,
-    "for": 1,
-    "future": 1,
-    "helps": 1,
-    "institutions": 2,
-    "leading": 1,
-    "learning": 1,
-    "more": 1,
-    "needs": 1,
-    "on": 1,
-    "opportunities": 1,
-    "pipeline": 1,
-    "preparation": 1,
-    "qualified": 1,
-    "receiving": 1,
-    "strong": 1,
-    "student": 1,
-    "succeed": 1,
-    "success": 1,
-    "talent": 2,
-    "the": 3,
-    "these": 1,
-    "to": 2,
-    "way": 1,
-    "with": 1,
-    "workforce": 1
-   },
-   "date": "2026-11-05",
-   "entries": {
-    "a": [
-     0
-    ],
-    "colorado": [
-     0
-    ],
-    "depends": [
-     0
-    ],
-    "economic": [
-     0
-    ],
-    "future": [
-     0
-    ],
-    "on": [
-     0
-    ],
-    "pipeline": [
-     0
-    ],
-    "strong": [
-     0
-    ],
-    "talent": [
-     0
-    ]
-   },
-   "excerpts": [
-    "Colorado’s economic future depends on a strong talent pipeline,"
-   ],
-   "id": "2026-11-05-governor-news-cdhes-career-connected-campus-designation-reco",
-   "location": "Colorado",
-   "msent": {
-    "a": 1,
-    "academic": 1,
-    "and": 2,
-    "are": 1,
-    "businesses": 1,
-    "by": 1,
-    "campus": 1,
-    "career": 1,
-    "coloradans": 1,
-    "colorado": 1,
-    "commitment": 1,
-    "connected": 1,
-    "connecting": 1,
-    "creates": 1,
-    "depends": 1,
-    "designation": 1,
-    "economic": 1,
-    "find": 1,
-    "for": 1,
-    "future": 1,
-    "helps": 1,
-    "institutions": 2,
-    "leading": 1,
-    "learning": 1,
-    "more": 1,
-    "needs": 1,
-    "on": 1,
-    "opportunities": 1,
-    "pipeline": 1,
-    "preparation": 1,
-    "qualified": 1,
-    "receiving": 1,
-    "strong": 1,
-    "student": 1,
-    "succeed": 1,
-    "success": 1,
-    "talent": 2,
-    "the": 1,
-    "these": 1,
-    "to": 1,
-    "way": 1,
-    "with": 1,
-    "workforce": 1
-   },
-   "n_sentences": 3,
-   "note": "Press release, Office of the Governor; only the passages quoted as Governor Polis's own words",
-   "source": "colorado.gov",
-   "source_type": "Statement",
-   "title": "CDHE’s Career Connected Campus Designation Recognizes Institutions That Prepare Students for the Workforce",
-   "type": "statement",
-   "url": "https://www.colorado.gov/governor/news/cdhes-career-connected-campus-designation-recognizes-institutions-prepare-students-workforce",
-   "words": 50
   },
   {
    "counts": {

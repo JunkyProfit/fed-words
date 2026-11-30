@@ -123,11 +123,80 @@ def letter_body(text, signer, start=r"^Dear\b"):
         else: out.append(p)
     return out
 
+def bloomberg_turns(text, who):
+    """All of one person's own turns in a Bloomberg-style transcript (some IR sites
+    post these instead of a FactSet/CallStreet PDF). Speaker labels look like
+    "Colette Kress {BIO 18297352 <GO>}" or "A - Colette Kress {BIO ...}".
+    Page headers/footers (FINAL TRANSCRIPT, ticker line, Bloomberg copyright) are dropped.
+    who: regex matching the name as printed, e.g. r"\bKress\b"."""
+    who_re = re.compile(who)
+    bio = re.compile(r"^(?:[QA]\s*-\s*)?(" + NAME + r")\s*\{BIO\s*\d+\s*<GO>\}\s*$")
+    def junk(s):
+        if re.search(r"(?i)bloomberg lp|copyright\s+20\d\d,\s*bloomberg|all rights reserved", s):
+            return True
+        if re.search(r"(?i)any reproduction, redistribution or retransmission", s):
+            return True
+        if re.match(r"(?i)^final transcript\b", s):
+            return True
+        if re.search(r"(?i)^printed on\b.*\bpage\b", s):
+            return True
+        if re.match(r"(?i)^page\s+\d+(?:\s+of\s+\d+)?$", s):
+            return True
+        if re.match(r"^[A-Z][A-Za-z0-9 .,&'/-]{1,60}\s*\([A-Z]{1,6}(?: US Equity)?\)\s*$", s):
+            return True
+        if re.fullmatch(r"20\d\d-\d\d-\d\d", s):
+            return True
+        return False
+    def ends_sent(p):
+        return bool(re.search(r"[.!?]$", p.rstrip("'\"\u201d\u201c)]")))
+    lines = []
+    for s in (l.strip() for l in text.replace("\f", "\n").split("\n")):
+        if not s:
+            lines.append("")
+            continue
+        if not junk(s):
+            lines.append(s)
+    paras, on, cur = [], False, []
+    def flush():
+        nonlocal cur
+        if cur:
+            p = re.sub(r"\s+", " ", " ".join(cur)).strip()
+            if p and len(p.split()) >= 3:
+                if paras and not ends_sent(paras[-1]):
+                    paras[-1] += " " + p
+                else:
+                    paras.append(p)
+        cur = []
+    for s in lines + [""]:
+        lab = bio.match(s)
+        if lab or re.fullmatch(r"(?i)operator", s):
+            flush()
+            on = bool(lab and who_re.search(lab.group(1)))
+            continue
+        if not on:
+            continue
+        if not s:
+            flush()
+            continue
+        if QA.match(s) or END_SECTIONS.match(s):
+            flush(); on = False
+            continue
+        if cur and cur[-1].endswith("-") and not cur[-1].endswith(" -") and s[:1].islower():
+            cur[-1] = cur[-1][:-1] + s
+        else:
+            cur.append(s)
+    flush()
+    return paras
+
+
 def speaker_turns(text, who):
     """All of one person's own turns in a FactSet/CallStreet-style call transcript (prepared remarks AND Q&A
     answers): blocks are separated by dotted rules; each block opens with the speaker's name and role line
     (then an optional Q/A marker). Operator, IR, analysts and other executives are discarded, as are the
     repeated page headers/footers. who: regex matching the name as printed, e.g. r"\\bHuang\\b"."""
+    if re.search(r"{BIO\s*\d+\s*<GO>}", text) or re.search(r"(?i)bloomberg lp", text):
+        return bloomberg_turns(text, who)
+
     who_re = re.compile(who)
     lines = [l.strip() for l in text.replace("\f", "\n").split("\n")]
     rep = Counter(re.sub(r"\d+", "#", l) for l in lines if l)
