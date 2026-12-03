@@ -1,0 +1,434 @@
+{
+"": {
+"d": "2026-12-03",
+"h": "5bd5979a207cc5df"
+},
+"about.html": {
+"d": "2026-12-03",
+"h": "163686256c3fa188"
+},
+"articles/": {
+"d": "2026-11-23",
+"h": "5624cfafdf13e82d"
+},
+"articles/comparing-presidential-vocabulary.html": {
+"d": "2026-11-23",
+"h": "54963ae9eac2c1c9"
+},
+"articles/how-mouthmath-counts-words.html": {
+"d": "2026-11-23",
+"h": "fa1095b494f9c907"
+},
+"articles/warsh-oct-2026-fomc.html": {
+"d": "2026-11-23",
+"h": "665b8123c4dcdfcc"
+},
+"articles/what-the-fed-chairs-talk-about-most.html": {
+"d": "2026-11-23",
+"h": "ddf853a1fb1ecf0f"
+},
+"contact.html": {
+"d": "2026-11-23",
+"h": "7da27fee6af56294"
+},
+"findings.html": {
+"d": "2026-11-23",
+"h": "d9accd07a97fd5c7"
+},
+"privacy.html": {
+"d": "2026-11-23",
+"h": "7c7aca4fbe910670"
+},
+"speakers/": {
+"d": "2026-11-23",
+"h": "53cbf0b849fad27c"
+},
+"speakers/abbott.html": {
+"d": "2026-12-03",
+"h": "fb4b2e93445d54d6"
+},
+"speakers/abel.html": {
+"d": "2026-12-03",
+"h": "4cd18fdb30408047"
+},
+"speakers/alito.html": {
+"d": "2026-12-03",
+"h": "2719b0346f7f5b3a"
+},
+"speakers/amodei.html": {
+"d": "2026-12-03",
+"h": "abafe9bd43389f71"
+},
+"speakers/amon.html": {
+"d": "2026-12-03",
+"h": "6b9da0465bda1777"
+},
+"speakers/barr.html": {
+"d": "2026-12-03",
+"h": "cd3609cc31656497"
+},
+"speakers/barrasso.html": {
+"d": "2026-12-03",
+"h": "f2181ccf270df626"
+},
+"speakers/barrett.html": {
+"d": "2026-12-03",
+"h": "6c4989caca9717db"
+},
+"speakers/benioff.html": {
+"d": "2026-12-03",
+"h": "34a48d44378ff183"
+},
+"speakers/bennet.html": {
+"d": "2026-12-03",
+"h": "22c254455889af40"
+},
+"speakers/bernanke.html": {
+"d": "2026-12-03",
+"h": "a3e36c5456f69e8c"
+},
+"speakers/bessent.html": {
+"d": "2026-12-03",
+"h": "ad81dff86777a7b1"
+},
+"speakers/biden.html": {
+"d": "2026-12-03",
+"h": "736877675b5342ce"
+},
+"speakers/blackburn.html": {
+"d": "2026-12-03",
+"h": "bdcf7756c0050375"
+},
+"speakers/booker.html": {
+"d": "2026-12-03",
+"h": "1b0860faf4189663"
+},
+"speakers/bowman.html": {
+"d": "2026-12-03",
+"h": "783824bce7977803"
+},
+"speakers/bush41.html": {
+"d": "2026-12-03",
+"h": "9b205ac381feec58"
+},
+"speakers/bush43.html": {
+"d": "2026-12-03",
+"h": "76e7a53a4f67e61b"
+},
+"speakers/carter.html": {
+"d": "2026-12-03",
+"h": "4382a058e28c28ce"
+},
+"speakers/clinton.html": {
+"d": "2026-12-03",
+"h": "770d7440e1d85b1a"
+},
+"speakers/cook.html": {
+"d": "2026-12-03",
+"h": "ae8e6c7c733181a9"
+},
+"speakers/cox.html": {
+"d": "2026-12-03",
+"h": "8464ba622030dec2"
+},
+"speakers/cruz.html": {
+"d": "2026-12-03",
+"h": "59d2e1a3fb8bda8c"
+},
+"speakers/decker.html": {
+"d": "2026-12-03",
+"h": "2e49372bed1067da"
+},
+"speakers/desantis.html": {
+"d": "2026-12-03",
+"h": "2b440421010ead08"
+},
+"speakers/dimon.html": {
+"d": "2026-12-03",
+"h": "2ab1c7c06a2bc235"
+},
+"speakers/duato.html": {
+"d": "2026-12-03",
+"h": "bdd68ba3f026777b"
+},
+"speakers/durbin.html": {
+"d": "2026-12-03",
+"h": "55431319762c8741"
+},
+"speakers/eisenhower.html": {
+"d": "2026-12-03",
+"h": "f617ed6a24644b7d"
+},
+"speakers/ferguson.html": {
+"d": "2026-12-03",
+"h": "06f53e4c4e068c50"
+},
+"speakers/fraser.html": {
+"d": "2026-12-03",
+"h": "d95c5d9a68cb802b"
+},
+"speakers/furner.html": {
+"d": "2026-12-03",
+"h": "6f34ea0e856ecf0a"
+},
+"speakers/giancarlo.html": {
+"d": "2026-12-03",
+"h": "2120c7d45eaa0da7"
+},
+"speakers/gorsuch.html": {
+"d": "2026-12-03",
+"h": "1611ae993547431e"
+},
+"speakers/grassley.html": {
+"d": "2026-12-03",
+"h": "c8da38bf49373db9"
+},
+"speakers/green.html": {
+"d": "2026-12-03",
+"h": "3e94009215e56bc8"
+},
+"speakers/greenspan.html": {
+"d": "2026-12-03",
+"h": "6e8331936ee3b6cb"
+},
+"speakers/hegseth.html": {
+"d": "2026-12-03",
+"h": "260fb07d66334d31"
+},
+"speakers/hickenlooper.html": {
+"d": "2026-12-03",
+"h": "57bd33958c8d3fd1"
+},
+"speakers/hobbs.html": {
+"d": "2026-12-03",
+"h": "c45a1e162f16fea1"
+},
+"speakers/hochul.html": {
+"d": "2026-12-03",
+"h": "3fa153474a7f4d8f"
+},
+"speakers/huang.html": {
+"d": "2026-12-03",
+"h": "30b9f8805ef3dbf1"
+},
+"speakers/jackson.html": {
+"d": "2026-12-03",
+"h": "05a5c29a572ac6e1"
+},
+"speakers/jassy.html": {
+"d": "2026-12-03",
+"h": "6ec8caed1108cf54"
+},
+"speakers/jefferson.html": {
+"d": "2026-12-03",
+"h": "274c897eba23cc6d"
+},
+"speakers/jeffries.html": {
+"d": "2026-12-03",
+"h": "990761ad41327551"
+},
+"speakers/jobs.html": {
+"d": "2026-12-03",
+"h": "59adad9be6774bd5"
+},
+"speakers/johnson.html": {
+"d": "2026-12-03",
+"h": "d604fb172452e4b1"
+},
+"speakers/kagan.html": {
+"d": "2026-12-03",
+"h": "0b4d2b6e8802851f"
+},
+"speakers/karp.html": {
+"d": "2026-12-03",
+"h": "50629dab28235126"
+},
+"speakers/kavanaugh.html": {
+"d": "2026-12-03",
+"h": "4d5c03833feb4d40"
+},
+"speakers/kemp.html": {
+"d": "2026-12-03",
+"h": "9344c10455771056"
+},
+"speakers/kennedy.html": {
+"d": "2026-12-03",
+"h": "2877170a5de5ca9e"
+},
+"speakers/khosrowshahi.html": {
+"d": "2026-12-03",
+"h": "d21ef8340b8bf670"
+},
+"speakers/klobuchar.html": {
+"d": "2026-12-03",
+"h": "5feeeb141b0f0b13"
+},
+"speakers/kress.html": {
+"d": "2026-12-03",
+"h": "11fb9e3a728fb3b8"
+},
+"speakers/lisacook.html": {
+"d": "2026-12-03",
+"h": "c1abc53d018bb96d"
+},
+"speakers/lummis.html": {
+"d": "2026-12-03",
+"h": "06474dfc57899f9c"
+},
+"speakers/lutnick.html": {
+"d": "2026-12-03",
+"h": "9e047a85cea2299b"
+},
+"speakers/mcinerney.html": {
+"d": "2026-12-03",
+"h": "30c620bb47e634c7"
+},
+"speakers/moore.html": {
+"d": "2026-12-03",
+"h": "de9b13b0fddbe77d"
+},
+"speakers/moynihan.html": {
+"d": "2026-12-03",
+"h": "d7265ae7db7d4e63"
+},
+"speakers/murphy.html": {
+"d": "2026-12-03",
+"h": "1c062fb72a3f5375"
+},
+"speakers/musk.html": {
+"d": "2026-12-03",
+"h": "012574129eaa35de"
+},
+"speakers/nadella.html": {
+"d": "2026-12-03",
+"h": "d807b84d204bac85"
+},
+"speakers/newsom.html": {
+"d": "2026-12-03",
+"h": "58130d5acdf0076b"
+},
+"speakers/niccol.html": {
+"d": "2026-12-03",
+"h": "67ea251aa588ccd9"
+},
+"speakers/obama.html": {
+"d": "2026-12-03",
+"h": "67f2c813e6c0c9f1"
+},
+"speakers/ortberg.html": {
+"d": "2026-12-03",
+"h": "a7a45c2e4105cb75"
+},
+"speakers/paul.html": {
+"d": "2026-12-03",
+"h": "100faf7487588883"
+},
+"speakers/pichai.html": {
+"d": "2026-12-03",
+"h": "2f6d391c6dfd9d38"
+},
+"speakers/pick.html": {
+"d": "2026-12-03",
+"h": "9283b8e2fe9e7020"
+},
+"speakers/polis.html": {
+"d": "2026-12-03",
+"h": "852ec5841d34223e"
+},
+"speakers/powell.html": {
+"d": "2026-12-03",
+"h": "22ef2c61a0e5cd0b"
+},
+"speakers/reagan.html": {
+"d": "2026-12-03",
+"h": "fe9e0e772cf62b30"
+},
+"speakers/reynolds.html": {
+"d": "2026-12-03",
+"h": "c5da432dc1765385"
+},
+"speakers/robbins.html": {
+"d": "2026-12-03",
+"h": "0678f1ae46ec44d9"
+},
+"speakers/roberts.html": {
+"d": "2026-12-03",
+"h": "fada746119901d07"
+},
+"speakers/rubio.html": {
+"d": "2026-12-03",
+"h": "73e53ea7b448d201"
+},
+"speakers/sanders.html": {
+"d": "2026-12-03",
+"h": "e9f853449b40b6b9"
+},
+"speakers/schiff.html": {
+"d": "2026-12-03",
+"h": "107e451b90910605"
+},
+"speakers/schumer.html": {
+"d": "2026-12-03",
+"h": "904e470e8950eb45"
+},
+"speakers/sotomayor.html": {
+"d": "2026-12-03",
+"h": "4835fbed3c48bf81"
+},
+"speakers/stankey.html": {
+"d": "2026-12-03",
+"h": "8634d10bbc4b671e"
+},
+"speakers/su.html": {
+"d": "2026-12-03",
+"h": "4d557feb456bbb77"
+},
+"speakers/ternus.html": {
+"d": "2026-12-03",
+"h": "c469716de8abe87e"
+},
+"speakers/thomas.html": {
+"d": "2026-12-03",
+"h": "5f082fb9f9f1e396"
+},
+"speakers/thune.html": {
+"d": "2026-12-03",
+"h": "2439027dcd20d140"
+},
+"speakers/trump.html": {
+"d": "2026-12-03",
+"h": "dad9884084470c43"
+},
+"speakers/volcker.html": {
+"d": "2026-12-03",
+"h": "b4d52f2295978712"
+},
+"speakers/volozh.html": {
+"d": "2026-12-03",
+"h": "f65ed537d6cb6f55"
+},
+"speakers/waller.html": {
+"d": "2026-12-03",
+"h": "de53e9a0aa2d26a5"
+},
+"speakers/warsh.html": {
+"d": "2026-12-03",
+"h": "b84869429c3df90f"
+},
+"speakers/yellen.html": {
+"d": "2026-12-03",
+"h": "a9275c6a502f5a38"
+},
+"speakers/zuckerberg.html": {
+"d": "2026-12-03",
+"h": "2e117a54bcaf0355"
+},
+"terms.html": {
+"d": "2026-11-23",
+"h": "aa463f7c6b31aa2c"
+},
+"whats-new.html": {
+"d": "2026-12-03",
+"h": "b17438fa457f5b94"
+}
+}

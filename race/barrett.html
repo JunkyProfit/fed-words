@@ -7,6 +7,7 @@
 <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png?v=mm237">
 <title>Amy Coney Barrett&#x27;s Word Race — MouthMath</title>
 <meta name="description" content="Amy Coney Barrett&#x27;s Word Race on MouthMath: the top 10 words across all 3 public documents, added up speech by speech.">
+<meta name="robots" content="noindex, follow">
 <link rel="canonical" href="https://mouthmath.com/race/barrett.html">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="MouthMath">
@@ -32,7 +33,7 @@ a:focus-visible{outline:2px solid var(--red);outline-offset:2px;border-radius:2p
 header{border-bottom:1px solid var(--rule);padding:14px 20px}
 header .in{max-width:780px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:16px}
 header .logo{display:block;line-height:0}header .logo img{height:48px;width:auto;aspect-ratio:925/144;display:block}
-header .back{font-size:15px;font-weight:700;white-space:nowrap}
+header .back,header .hl{font-size:15px;font-weight:700;white-space:nowrap}header .hnav{display:flex;align-items:center;gap:18px}
 main{max-width:780px;margin:0 auto;padding:28px 20px 40px}
 h1{font-size:32px;line-height:1.15;letter-spacing:-.025em;margin:0 0 6px}
 .upd{color:var(--muted);font-size:14px;margin:0 0 26px}
@@ -44,7 +45,7 @@ footer{border-top:1px solid var(--rule);color:var(--muted);font-size:14px;paddin
 footer a{color:var(--muted)}
 .mmcopy{margin-top:8px;font:400 12px/1.4 Arial,Helvetica,sans-serif;color:#7d776d;text-align:center;letter-spacing:0}
 @media (max-width:640px){header{padding:12px 16px}header .logo img{height:38px}main{padding:22px 16px 32px}h1{font-size:26px}h2{font-size:18px}body{font-size:15.5px}}
-@media (max-width:420px){header .in{flex-wrap:wrap;row-gap:6px}}
+@media (max-width:520px){header .in{flex-wrap:wrap;row-gap:6px}header .hnav{width:100%;justify-content:space-between}}
 .mmform{display:grid;gap:4px;max-width:520px;margin:6px 0 12px;font-family:Arial,Helvetica,sans-serif}.mmform label{font-size:13px;font-weight:700;color:#f3eee4;margin-top:6px}.mmform .opt{font-weight:400;color:var(--muted)}.mmform input:not([type=checkbox]),.mmform textarea{font:16px/1.35 Arial,Helvetica,sans-serif;color:#f3eee4;background:#0b0b0b;border:1px solid #3a3733;border-radius:6px;padding:9px 11px;width:100%;box-sizing:border-box}.mmform textarea{resize:vertical;min-height:96px}.mmform input:focus,.mmform textarea:focus{outline:2px solid #ff5449;outline-offset:1px;border-color:#ff5449}.mmform button{justify-self:start;margin-top:10px;min-height:44px;padding:0 24px;border:0;border-radius:8px;background:#ff5449;color:#fff;font:700 16px Arial,Helvetica,sans-serif;cursor:pointer}.mmform button:hover{background:#ff6b61}.mmform button:disabled{opacity:.6;cursor:default}.mmform button:focus-visible{outline:2px solid #fff;outline-offset:2px}.mmform .mmhp{position:absolute!important;left:-9999px!important;width:1px;height:1px;opacity:0}.mmform .fmsg{margin:6px 0 0;min-height:1.2em;font-size:14px;color:#f3eee4}.mmform .fmsg.ok{color:#85bb65}.mmform .fmsg.err{color:#ff5449}@media (max-width:640px){.mmform button{width:100%}}
 /* mm33: Back to top (same as the main page's) */
 .abtop{margin:28px 0 0}
@@ -139,7 +140,7 @@ a.rwatch:hover{border-color:#ff5449;color:#fff;box-shadow:0 0 20px rgba(255,84,7
 @media (max-width:440px){.rhero h1{font-size:24px}a.rwatch{width:100%;min-height:46px;font-size:16px}}
 </style></head>
 <body>
-<header><div class="in"><a class="logo" href="../" aria-label="MouthMath home"><img src="../assets/logo.svg?v=mm237" alt="MouthMath"></a><a class="back" href="../">&larr; Back to MouthMath</a></div></header>
+<header><div class="in"><a class="logo" href="../" aria-label="MouthMath home"><img src="../assets/logo.svg?v=mm237" alt="MouthMath"></a><nav class="hnav"><a class="hl" href="../about.html">About</a><a class="back" href="../">&larr; Back to MouthMath</a></nav></div></header>
 <main>
 <div class="rhero">
 <p class="eyb">Word Race</p>
@@ -167,7 +168,7 @@ a.rwatch:hover{border-color:#ff5449;color:#fff;box-shadow:0 0 20px rgba(255,84,7
 
 <p class="abtop"><button type="button" class="totop" id="toTop"><span class="tri" aria-hidden="true">&#9652;</span>Back to top</button></p>
 </main>
-<footer><a href="../">Home</a> · <a href="../findings.html">Findings</a> · <a href="../articles/">Articles</a> · <a href="../contact.html">Contact</a> · <a href="../privacy.html">Privacy Policy</a> · <a href="../terms.html">Terms of Use</a><div class="mmcopy">&copy; 2026 MouthMath</div></footer>
+<footer><a href="../">Home</a> · <a href="../about.html">About</a> · <a href="../findings.html">Findings</a> · <a href="../articles/">Articles</a> · <a href="../whats-new.html">What’s new</a> · <a href="../contact.html">Contact</a> · <a href="../privacy.html">Privacy Policy</a> · <a href="../terms.html">Terms of Use</a><div class="mmcopy">&copy; 2026 MouthMath</div></footer>
 <script>document.querySelectorAll('form.mmform').forEach(f=>f.addEventListener('submit',async e=>{e.preventDefault();const m=f.querySelector('.fmsg'),b=f.querySelector('button');if(f.botcheck.checked)return;if(!f.reportValidity())return;b.disabled=true;m.className='fmsg';m.textContent='Sending…';try{const r=await fetch(f.action,{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(Object.fromEntries(new FormData(f)))});const j=await r.json().catch(()=>({}));if(r.ok&&j.success){f.reset();m.className='fmsg ok';m.textContent='Thanks! Your message was sent.'}else{m.className='fmsg err';m.textContent='Sorry, the message could not be sent'+(j.message?': '+j.message:'')+'. Please try again later.'}}catch(err){m.className='fmsg err';m.textContent='Sorry, the message could not be sent (network error). Please try again later.'}finally{b.disabled=false}}))</script>
 <script>(document.getElementById('toTop')||{}).onclick=()=>{scrollTo({top:0,left:0,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'});const L=document.querySelector('header .logo');if(L)L.focus({preventScroll:true})}</script>
 <script>document.querySelectorAll('a[href^="http"]').forEach(a=>{a.target='_blank';a.rel='noopener noreferrer'})</script>

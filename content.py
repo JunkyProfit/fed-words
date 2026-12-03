@@ -9,8 +9,8 @@ CONTENT = ROOT / "content"
 SITE = "https://mouthmath.com/"
 MONTHS = "January February March April May June July August September October November December".split()
 
-FOOT_LINKS = [("./", "Home"), ("findings.html", "Findings"), ("articles/", "Articles"), ("contact.html", "Contact"),
-              ("privacy.html", "Privacy Policy"), ("terms.html", "Terms of Use")]
+FOOT_LINKS = [("./", "Home"), ("about.html", "About"), ("findings.html", "Findings"), ("articles/", "Articles"), ("whats-new.html", "What’s new"),
+              ("contact.html", "Contact"), ("privacy.html", "Privacy Policy"), ("terms.html", "Terms of Use")]
 
 def footer(current="", prefix=""):
     a = []
@@ -140,13 +140,115 @@ def esc_group(g):
     return {"fed": "Fed Chairs", "Fed Chairs": "Fed Chairs", "ceo": "CEOs", "Presidents": "presidents", "Supreme Court": "justices", "Senate": "senators",
             "House": "House members", "Governors": "governors", "Board of Governors": "Fed governors", "Cabinet": "Cabinet members"}.get(g, "speakers in this group")
 
+# ---- changelog: when each document first appeared on the site (content/doc_added.json) ----
+# build.py records any document it has not seen before with the build date, so "What's new" and the
+# "Last updated" stamp stay accurate without hand edits. content/changelog_extra.json holds the few
+# non-document milestones (articles, findings).
+DOC_ADDED_FILE = CONTENT / "doc_added.json"
+EXTRA_FILE = CONTENT / "changelog_extra.json"
+LAST_UPDATED = ""
+LAST_UPDATED_ISO = ""
+CHANGELOG = []     # [(iso date, [html li, ...])], newest first
+
+def _day_items(people_day, extras):
+    new_sp = [(p, ds) for p, ds, new in people_day if new]
+    old_sp = [(p, ds) for p, ds, new in people_day if not new]
+    lis = []
+    link = lambda p: f'<a href="speakers/{esc(p["slug"])}.html">{esc(p["name"])}</a>'
+    plural = lambda n, w: f"{n:,} {w}" if n == 1 else f"{n:,} {w}s"
+    if len(new_sp) == 1:
+        p, ds = new_sp[0]
+        lis.append(f'New speaker: {link(p)} ({esc(p["role"])}), {plural(len(ds), "document")}.')
+    elif new_sp:
+        tot = sum(len(ds) for _, ds in new_sp)
+        lis.append(f'Added {len(new_sp)} speakers with {plural(tot, "document")}: ' + ", ".join(link(p) for p, _ in sorted(new_sp, key=lambda t: t[0]["name"])) + ".")
+    if len(old_sp) > 8:
+        lis.append(f'New documents for {len(old_sp)} speakers: ' + ", ".join(f'{link(p)} (+{len(ds)})' for p, ds in sorted(old_sp, key=lambda t: t[0]["name"])) + ".")
+    else:
+        for p, ds in sorted(old_sp, key=lambda t: t[0]["name"]):
+            ds = sorted(ds, key=lambda d: d["date"], reverse=True)
+            if len(ds) <= 3:
+                what = "; ".join(f'{esc(d["title"])} ({fdate(d["date"])})' for d in ds)
+                lis.append(f'{link(p)}: {what}.')
+            else:
+                lis.append(f'{link(p)}: {plural(len(ds), "new document")}, the latest {esc(ds[0]["title"])} ({fdate(ds[0]["date"])}).')
+    for e in extras:
+        href = f'<a href="{esc(e["href"])}">' if e.get("href") else ""
+        lis.append(f'{esc(e["text"])}' + (f' {href}Read it &rarr;</a>' if href else ""))
+    return lis
+
+def init_changelog(people, today):
+    """Record first-seen dates for new documents, then build CHANGELOG and LAST_UPDATED. today = 'YYYY-MM-DD'."""
+    global LAST_UPDATED, LAST_UPDATED_ISO, CHANGELOG
+    seen = json.loads(DOC_ADDED_FILE.read_text(encoding="utf-8")) if DOC_ADDED_FILE.exists() else {}
+    before = json.dumps(seen, sort_keys=True)
+    for p in people:
+        m = seen.setdefault(p["slug"], {})
+        for d in p["docs"]:
+            m.setdefault(d["id"], today)
+    after = json.dumps(seen, sort_keys=True)
+    if after != before:
+        DOC_ADDED_FILE.write_text(json.dumps(seen, indent=0, sort_keys=True) + "\n", encoding="utf-8")
+    extras = json.loads(EXTRA_FILE.read_text(encoding="utf-8")) if EXTRA_FILE.exists() else []
+    days = {}
+    for p in people:
+        first = min(seen[p["slug"]].values())
+        per = {}
+        for d in p["docs"]:
+            per.setdefault(seen[p["slug"]][d["id"]], []).append(d)
+        for day, ds in per.items():
+            days.setdefault(day, {"people": [], "extra": []})["people"].append((p, ds, day == first))
+    for e in extras:
+        days.setdefault(e["date"], {"people": [], "extra": []})["extra"].append(e)
+    CHANGELOG = [(day, _day_items(v["people"], v["extra"])) for day, v in sorted(days.items(), reverse=True)]
+    LAST_UPDATED_ISO = CHANGELOG[0][0] if CHANGELOG else today
+    LAST_UPDATED = fdate(LAST_UPDATED_ISO)
+
 # ---- home page: recently added documents ----
-LAST_UPDATED = "October 31, 2026"
 def recent_html(people, n=6):
     ds = sorted(((d["date"], p, d) for p in people for d in p["docs"]), key=lambda t: t[0], reverse=True)[:n]
     li = "".join(f'<li><a href="speakers/{esc(p["slug"])}.html">{esc(p["name"])}</a>: {esc(d["title"])} <span class="dt">· {fdate(d["date"])}</span></li>' for _, p, d in ds)
-    return (f'<h4 class="abcontact" id="recent">Recently added</h4>\n<p class="upd">Last updated: {LAST_UPDATED}</p>\n'
+    return (f'<h4 class="abcontact" id="recent">Recently added</h4>\n<p class="upd">Last updated: {LAST_UPDATED}. <a href="whats-new.html">See everything that has been added</a>.</p>\n'
             f'<ul class="abrecent"><li><a href="articles/warsh-oct-2026-fomc.html"><b>New analysis:</b> What Warsh&#8217;s October 28 press conference words show</a> <span class="dt">· October 31, 2026</span></li>{li}</ul>')
+
+# ---- home page: the default speaker's view, written into the static HTML (the app overwrites it on load) ----
+def _fmt_cnt(p, n):
+    return f"({n:,})" if p.get("category") == "CEOs" else f"{n:,}"
+
+def home_prerender(p, stop_js, n=20):
+    """Static HTML for the homepage's default view: bio, 'What the numbers show', stat counters and the top-N
+    word table for the latest document, the same markup and numbers the page's own JS produces on load."""
+    latest = max(p["docs"], key=lambda d: d["date"])    # JS picks the first document with the latest date
+    latest = next(d for d in p["docs"] if d["date"] == latest["date"])
+    c = counts(p, [latest])
+    base = [(w, k) for w, k in c.items() if w not in stop_js]
+    base.sort(key=lambda t: (-t[1], t[0]))
+    rank, prev, ranked = 0, None, []
+    for i, (w, k) in enumerate(base):
+        if k != prev: rank, prev = i + 1, k
+        ranked.append((rank, w, k))
+    top = ranked[:n]
+    mx = base[0][1] if base else 1
+    full = sorted(c.items(), key=lambda t: (-t[1], t[0]))[:n]
+    tail = [1 for w, _ in full if w in stop_js]
+    top_w = top[0][1] if top else None    # rows are already ordered by count, then alphabetically
+    rows = []
+    for r, w, k in top:
+        cls = " top" if w == top_w else ""
+        extra = ""
+        if w == top_w:
+            lab = f"{w} ({k:,})" if p.get("category") == "CEOs" else f"{w}: {k:,}"
+            extra = f' tabindex="0" role="button" aria-label="#1 word, {esc(lab)} — show excerpts"'
+        rows.append(f'<tr class="{cls}" data-w="{esc(w)}"{extra}><td class="num">{r}</td><td class="w">{esc(w)}</td>'
+                    f'<td class="num cnt">{_fmt_cnt(p, k)}</td><td><div class="bar" style="width:{100 * k / mx:.1f}%"></div></td></tr>')
+    if tail:
+        rows.append(f'<tr class="cwl" tabindex="0" role="button" aria-expanded="false"><td class="num"></td><td class="w" colspan="3">+{len(tail):,} common words</td></tr>')
+    more = (f"Showing the top {len(top):,} of {len(base):,} words · choose Max above to list every word." if len(base) > len(top) else "")
+    y, m, d = max(x["date"] for x in p["docs"]).split("-")
+    through = f"Data through {MONTHS[int(m) - 1][:3]} {int(d)}, {y}."
+    return {"__BIO__": esc(p.get("bio", "")), "__WU__": esc(p.get("wu", "")), "__ROWS__": "".join(rows),
+            "__SDOCS__": "1", "__STOTAL__": f"{sum(k for _, k in base):,}", "__SUNIQUE__": f"{len(base):,}",
+            "__SSHOWN__": f"{len(top):,}", "__MORE__": esc(more), "__THROUGH__": through}
 
 # ---- word counts from the packed doc arrays ----
 def counts(p, docs=None):
@@ -250,7 +352,7 @@ a.rwatch:hover{border-color:#ff5449;color:#fff;box-shadow:0 0 20px rgba(255,84,7
 @media (max-width:440px){.rhero h1{font-size:24px}a.rwatch{width:100%;min-height:46px;font-size:16px}}
 """
 
-def shell(privacy, *, title, desc, path, body, current="", prefix="", og_image="", og_alt=""):
+def shell(privacy, *, title, desc, path, body, current="", prefix="", og_image="", og_alt="", robots=""):
     head, rest = privacy.split("<main>", 1)
     tail = rest.split("</main>", 1)[1]
     url = SITE + path
@@ -265,6 +367,8 @@ def shell(privacy, *, title, desc, path, body, current="", prefix="", og_image="
         head = re.sub(r'(<meta name="twitter:image" content=")[^"]*(">)', r"\1" + og_image + r"\2", head, 1)
     if og_alt:
         head = re.sub(r'(<meta property="og:image:alt" content=")[^"]*(">)', r"\1" + html.escape(og_alt, quote=True) + r"\2", head, 1)
+    if robots:    # e.g. "noindex, follow": pages stay crawlable (robots.txt allows everything) so the tag can be seen
+        head = head.replace("<link rel=\"canonical\"", f'<meta name="robots" content="{robots}">\n<link rel="canonical"', 1)
     head = head.replace("</style>", EXTRA_CSS + "</style>", 1)
     tail = re.sub(r"<footer>.*?</footer>", lambda m: footer(current), tail, 1, flags=re.S)
     tail = tail.replace("document.getElementById('toTop').onclick", "(document.getElementById('toTop')||{}).onclick")
@@ -277,6 +381,23 @@ def shell(privacy, *, title, desc, path, body, current="", prefix="", og_image="
 def esc(s): return html.escape(s, quote=True)
 
 # ---- speaker pages ----
+def race_section(p, stop, tw, privacy, ndocs):
+    """The Word Race now lives on the speaker page (the separate race/ pages are noindex): a short text summary,
+    the share card and a link that opens the animated race in the app."""
+    slug, ver = p["slug"], _ver(privacy)
+    top = tw[:10]
+    if not top: return ""
+    ceo = p.get("category") == "CEOs" or p.get("mode") == "ceo"
+    uses = lambda k: f"{k:,} use" + ("" if k == 1 else "s")
+    q = lambda w: f"“{esc(w)}”"
+    lead = f'{q(top[0][0])} finishes first with {uses(top[0][1])}'
+    if len(top) > 2: lead += f', followed by {q(top[1][0])} ({top[1][1]:,}) and {q(top[2][0])} ({top[2][1]:,})'
+    alt = f"{poss(p['name'])} Word Race: top 10 words on MouthMath"
+    return (f'<h2>Word Race</h2>\n<p>The Word Race adds up {esc(poss(p["name"]))} ten most used words speech by speech across all {ndocs} '
+            f'{"document" if ndocs == 1 else "documents"}, so you can see which word pulls ahead. {lead}. Common words such as “the”, “and” and “of” are left out.</p>\n'
+            f'<div class="rcard"><img src="assets/race/{esc(slug)}.png?v={esc(ver)}" width="1200" height="630" alt="{esc(alt)}" loading="lazy"></div>\n'
+            f'<p><a class="cta" href="index.html#person={esc(slug)}&amp;docs=all&amp;view=race">Watch the Word Race &rarr;</a></p>\n')
+
 def speaker_page(p, stop, privacy):
     tw = top_words(p, stop)
     ceo = p.get("category") == "CEOs" or p.get("mode") == "ceo"
@@ -295,6 +416,7 @@ def speaker_page(p, stop, privacy):
             f'<h2>Top 25 words</h2>\n<p>The most used words across all {len(docs)} {"document" if len(docs)==1 else "documents"} '
             f'({total:,} words in all), leaving out common words such as “the”, “and” and “of”.</p>\n'
             f'<table class="wt"><thead><tr><th class="n">Rank</th><th>Word</th><th class="n">Times said</th></tr></thead>\n<tbody>\n{rows}\n</tbody></table>\n'
+            + race_section(p, stop, tw, privacy, len(docs)) +
             f'<h2>Documents counted</h2>\n<p>Each link opens the original on {esc(p["source"])}.</p>\n<ol class="docs">\n' + "\n".join(li) + "\n</ol>\n"
             + (f'<p class="upd">{esc(p["credit"])}</p>' if p.get("credit") else ""))
     desc = f'{p["name"]}, {p["role"]}: a short profile, the top 25 words and links to the {len(docs)} public documents MouthMath counts.'
@@ -343,11 +465,21 @@ ARTICLES = [("how-mouthmath-counts-words", "How MouthMath counts words"),
             ("comparing-presidential-vocabulary", "Comparing presidential vocabulary"),
             ("warsh-oct-2026-fomc", "What Kevin Warsh’s October 28 press conference words show")]
 
+def article_desc(body):
+    """Meta description: the first real paragraph (skips the 'Published ...' line and anything under 12 words), cut at a word boundary."""
+    for m in re.finditer(r"<p>(.*?)</p>", body, re.S):
+        t = html.unescape(re.sub(r"<[^>]+>", "", m.group(1))).strip()
+        t = re.sub(r"\s+", " ", t)
+        if len(t.split()) >= 12:
+            if len(t) <= 158: return t
+            return t[:157].rsplit(" ", 1)[0].rstrip(",;:—-") + "…"
+    return ""
+
 def article_page(slug, title, privacy, fill):
     body = (CONTENT / "articles" / f"{slug}.html").read_text(encoding="utf-8")
     for k, v in fill.items():
         body = body.replace("{{" + k + "}}", v)
-    desc = re.sub(r"<[^>]+>", "", body.split("</p>", 1)[0].split("<p>", 1)[-1])[:155]
+    desc = article_desc(body)
     return shell(privacy, title=title, desc=desc, path=f"articles/{slug}.html",
                  body=f"<h1>{esc(title)}</h1>\n" + body + '\n<p><a href="./">More articles</a> · <a href="../speakers/">All speakers</a></p>', prefix="../")
 
@@ -829,7 +961,73 @@ def race_page(p, stop, privacy):
         f'<a href="speakers/{esc(slug)}.html">Full profile</a></p>\n'
     )
     return shell(privacy, title=title, desc=desc, path=f"race/{slug}.html", body=body,
-                 prefix="../", og_image=img_abs, og_alt=alt)
+                 prefix="../", og_image=img_abs, og_alt=alt, robots="noindex, follow")
+
+# ---- About and What's new pages ----
+def about_page(people, privacy):
+    ndocs = sum(len(p["docs"]) for p in people)
+    nwords = sum(d["words"] for p in people for d in p["docs"])
+    y0 = min(d["date"] for p in people for d in p["docs"])[:4]
+    groups = {}
+    for p in people:
+        g = p.get("group") or {"fed": "Federal Reserve Chairs", "ceo": "CEOs"}.get(p.get("mode"), p["category"])
+        groups[g] = groups.get(g, 0) + 1
+    gl = ", ".join(f"{n} {esc(g)}" if n != 1 else f"1 {esc(g)}" for g, n in groups.items())
+    body = (
+        '<p class="eyb">About</p>\n<h1>About MouthMath</h1>\n'
+        f'<p class="upd">Word counts from public speeches, testimony, letters and court opinions. Last updated: {LAST_UPDATED}.</p>\n'
+        '<h2>What MouthMath is</h2>\n'
+        '<p>MouthMath is a free reference tool that counts the words in public documents by well-known people and ranks them from most used to least used. '
+        'It turns a long speech, an earnings call or a court opinion into a short list you can read at a glance, and it keeps every count tied to the original sentence so you can check the context.</p>\n'
+        f'<p>Right now MouthMath covers <strong>{len(people)} speakers</strong> ({gl}) and <strong>{ndocs:,} documents</strong> '
+        f'from {y0} to today, about <strong>{nwords / 1e6:.1f} million words</strong> in all. '
+        'Browse everyone in the <a href="speakers/">speakers directory</a>.</p>\n'
+        '<h2>What you can do with it</h2>\n<ul>\n'
+        '<li>Pick a speaker and see their most used words in the latest document, or combine several documents.</li>\n'
+        '<li>Tap any word to see every sentence where it was used, with the surrounding text, so a count never stands alone.</li>\n'
+        '<li>Switch between the ranked list, the Word Race, the Word Cloud and the Word Ring to see the same counts in different ways.</li>\n'
+        '<li>Share a link that opens the exact view you are looking at.</li>\n</ul>\n'
+        '<h2>How the words are counted</h2>\n'
+        '<p>Each document is split into words. Capital letters are ignored (&ldquo;Inflation&rdquo; and &ldquo;inflation&rdquo; are the same word), punctuation is set aside, and numbers on their own, such as a year, are left out. '
+        'Where a source makes it clear, only the speaker&rsquo;s own words are counted, not an analyst&rsquo;s question or a reporter&rsquo;s. '
+        'Very common words like &ldquo;the&rdquo;, &ldquo;and&rdquo; and &ldquo;of&rdquo; are hidden by default, and you can turn that off. '
+        'The full walk-through is in <a href="articles/how-mouthmath-counts-words.html">How MouthMath counts words</a>.</p>\n'
+        '<h2>Where the documents come from</h2>\n'
+        '<p>Everything comes from public sources, and each document on a speaker&rsquo;s page links back to the original:</p>\n<ul>\n'
+        '<li><strong>Federal Reserve:</strong> speeches, FOMC press conferences and testimony from federalreserve.gov, and older material from the St. Louis Fed&rsquo;s FRASER archive.</li>\n'
+        '<li><strong>Presidents:</strong> The American Presidency Project at UC Santa Barbara.</li>\n'
+        '<li><strong>Congress:</strong> floor remarks as printed in the Congressional Record, published on govinfo.gov.</li>\n'
+        '<li><strong>Supreme Court:</strong> written opinions from supremecourt.gov.</li>\n'
+        '<li><strong>Governors and Cabinet:</strong> speeches, news releases and testimony from official government websites.</li>\n'
+        '<li><strong>CEOs:</strong> company investor-relations pages, earnings-call transcripts and public filings with the Securities and Exchange Commission. '
+        'A few transcripts come from third-party sites, which the speaker&rsquo;s page names.</li>\n</ul>\n'
+        '<p>Not every speech is public, and a transcript can contain small errors, so counts are best-effort. '
+        'See the <a href="terms.html">Terms of Use</a> for details.</p>\n'
+        '<h2>Neutral by design</h2>\n'
+        '<p>Every speaker is counted the same way, with the same rules. Speakers are included for public interest and balance, not endorsement, '
+        'and MouthMath is not affiliated with any person or organization listed on it.</p>\n'
+        '<h2>Not advice</h2>\n'
+        '<p>A word count shows what someone talked about and how often. It does not show tone, intent or whether a statement was right. '
+        'Nothing on MouthMath is financial, investment, legal or other professional advice.</p>\n'
+        '<h2>Keeping it current</h2>\n'
+        f'<p>New documents are added as they are published. The most recent update was {LAST_UPDATED}, and the <a href="whats-new.html">What&rsquo;s new</a> page lists every addition by date.</p>\n'
+        '<h2>Questions and corrections</h2>\n'
+        '<p>Found a mistake, or have a speaker you would like counted? Use the <a href="contact.html">Contact page</a>. '
+        'Also see the <a href="privacy.html">Privacy Policy</a>.</p>\n')
+    return shell(privacy, title="About MouthMath",
+                 desc=f"What MouthMath is: free word counts from public speeches, testimony and court opinions by Fed Chairs, CEOs and U.S. officials, how the words are counted, and where the documents come from.",
+                 path="about.html", body=body, current="about.html")
+
+def whats_new_page(privacy):
+    out = ['<p class="eyb">Changelog</p>\n<h1>What&rsquo;s new</h1>\n'
+           f'<p class="upd">Last updated: {LAST_UPDATED}.</p>\n'
+           '<p>New documents and articles on MouthMath, newest first. Each document is listed under the day it was first added, and this page is generated from the site&rsquo;s own records, so it updates itself. '
+           'Documents that are no longer on a speaker&rsquo;s page are not listed.</p>']
+    for day, lis in CHANGELOG:
+        out.append(f'<h2 id="d{day}">{fdate(day)}</h2>\n<ul class="plain">' + "".join(f"<li>{x}</li>" for x in lis) + "</ul>")
+    return shell(privacy, title="What’s new",
+                 desc=f"Every document and article added to MouthMath, by date. Last updated {LAST_UPDATED}.",
+                 path="whats-new.html", body="\n".join(out), current="whats-new.html")
 
 def build_all(people, stop, privacy, write):
     by = {p["slug"]: p for p in people}
@@ -843,10 +1041,10 @@ def build_all(people, stop, privacy, write):
     for f in (ROOT / "speakers").glob("*.html"):
         if f.name not in keep and f.name != "index.html": f.unlink()
     write(ROOT / "speakers" / "index.html", speakers_index(people, privacy)); urls.insert(0, "speakers/")
+    # race/ pages are still built (share links and social cards point at them) but carry noindex and stay out of the sitemap
     rkeep = set()
     for p in people:
         write(ROOT / "race" / f'{p["slug"]}.html', race_page(p, stop, privacy)); rkeep.add(f'{p["slug"]}.html')
-        urls.append(f'race/{p["slug"]}.html')
     for f in (ROOT / "race").glob("*.html"):
         if f.name not in rkeep and f.name != "index.html": f.unlink()
     for f in (ROOT / "assets" / "race").glob("*.png"):
@@ -857,5 +1055,7 @@ def build_all(people, stop, privacy, write):
     write(ROOT / "articles" / "index.html", articles_index(privacy)); urls.insert(0, "articles/")
     write(ROOT / "findings.html", findings_page(privacy)); urls.insert(0, "findings.html")
     write(ROOT / "terms.html", terms_page(privacy)); urls.insert(0, "terms.html")
+    write(ROOT / "whats-new.html", whats_new_page(privacy)); urls.insert(0, "whats-new.html")
+    write(ROOT / "about.html", about_page(people, privacy)); urls.insert(0, "about.html")
     stats(by, stop)
     return urls

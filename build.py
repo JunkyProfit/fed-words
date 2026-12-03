@@ -12,7 +12,7 @@ People are listed in people.json.
 
 Usage: python3 build.py [--keep-numbers] [--top 10] [--split]
 """
-import argparse, html, json, os, re, sys
+import argparse, hashlib, html, json, os, re, subprocess, sys
 from collections import Counter
 from datetime import datetime
 from pathlib import Path
@@ -243,6 +243,51 @@ def load_people():
     it = iter(ceos)
     return [next(it) if p["category"] == "CEOs" else p for p in people]
 
+# ---- sitemap <lastmod>: the date a page's real content last changed (content/lastmod.json) ----
+LASTMOD_FILE = ROOT / "content" / "lastmod.json"
+
+def _page_hash(path, home):
+    """Hash of the part of a page that carries content: <main> for most pages; for the homepage the data JSON and the
+    'Recently added' list. Cache-buster versions (v=mmNN) and the shared header/footer are left out, so a version bump or a
+    new footer link does not make every page look freshly updated."""
+    t = path.read_text(encoding="utf-8")
+    if home:
+        m = re.search(r'<script id="data"[^>]*>.*?</script>', t, re.S)
+        r = re.search(r'id="recent".*?</ul>', t, re.S)
+        t = (m.group(0) if m else "") + (r.group(0) if r else "")
+    else:
+        m = re.search(r"<main>.*?</main>", t, re.S)
+        t = m.group(0) if m else t
+    return hashlib.sha1(re.sub(r"v=mm\d+", "v=X", t).encode("utf-8")).hexdigest()[:16]
+
+def _git(*a):
+    try:
+        return subprocess.run(["git", *a], cwd=ROOT, capture_output=True, text=True, check=True).stdout
+    except Exception:
+        return None
+
+def lastmod_dates(urls, today):
+    man = json.loads(LASTMOD_FILE.read_text(encoding="utf-8")) if LASTMOD_FILE.exists() else {}
+    out = {}
+    for u in urls:
+        f = ROOT / (u + "index.html" if (u == "" or u.endswith("/")) else u)
+        home = (u == "")
+        cur = _page_hash(f, home)
+        if u not in man:        # first time: start from the page's last git commit date if the committed version has the same content
+            old = _git("show", f"HEAD:{f.relative_to(ROOT)}")
+            day = (_git("log", "-1", "--format=%cs", "--", str(f.relative_to(ROOT))) or "").strip()
+            if old is not None and day:
+                tmp = ROOT / ".lastmod_tmp.html"
+                tmp.write_text(old, encoding="utf-8")
+                try: man[u] = {"h": _page_hash(tmp, home), "d": day}
+                finally: tmp.unlink()
+        if u not in man or man[u]["h"] != cur:
+            man[u] = {"h": cur, "d": today}
+        out[u] = man[u]["d"]
+    write_if_changed(LASTMOD_FILE, json.dumps(man, indent=0, sort_keys=True) + "\n")
+    return out
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--keep-numbers", action="store_true", help="count digit-only tokens like 2026")
@@ -313,11 +358,17 @@ def main():
 
     import content
     content.compose_bios(people_out, STOPWORDS | S_CONTRACTIONS)
+    today = datetime.now().strftime("%Y-%m-%d")
+    content.init_changelog(people_out, today)    # records first-seen dates of new documents; sets content.LAST_UPDATED
     common = {"stop": sorted(STOPWORDS), "sc": sorted(S_CONTRACTIONS), "keepNum": a.keep_numbers}
     default = next((p for p in people_out if p["slug"] == "huang"), next((p for p in people_out if p["category"] == "CEOs"), people_out[0]))   # homepage default: Jensen Huang, pinned (not necessarily first in the CEO list)
+    pre = content.home_prerender(default, STOPWORDS)    # the default speaker's bio, summary and top-word table as static HTML
     def render(inline_people):
         data = dict(common, people=inline_people)
-        return TEMPLATE.replace("__DEFAULT_FT__", '<span class="ft">From the mouth of</span>').replace("__LOGO__", (ROOT / "assets" / "logo-inline.svg").read_text(encoding="utf-8").strip()).replace("__DEFAULT_TITLE__", html.escape(default["display"])).replace(
+        t = TEMPLATE
+        for k, v in pre.items():
+            t = t.replace(k, v)
+        return t.replace("__DEFAULT_FT__", '<span class="ft">From the mouth of</span>').replace("__LOGO__", (ROOT / "assets" / "logo-inline.svg").read_text(encoding="utf-8").strip()).replace("__DEFAULT_TITLE__", html.escape(default["display"])).replace(
             "__NUMNOTE__", "included" if a.keep_numbers else "excluded").replace(
             "__RECENT__", content.recent_html(people_out)).replace("__DATA__", json.dumps(data, separators=(",", ":"), ensure_ascii=False).replace("</", "<\\/"))
     page = render(people_out)
@@ -347,14 +398,16 @@ def main():
     write_if_changed(ROOT / "privacy.html", PRIVACY)
     write_if_changed(ROOT / "contact.html", contact_page())
     write_if_changed(ROOT / "robots.txt", "User-agent: *\nAllow: /\n\nSitemap: https://mouthmath.com/sitemap.xml\n")
-    lastmod = datetime.now().strftime("%Y-%m-%d")
-    extra = content.build_all(people_out, STOPWORDS | S_CONTRACTIONS, PRIVACY, write_if_changed)
+    urls = content.build_all(people_out, STOPWORDS | S_CONTRACTIONS, PRIVACY, write_if_changed)   # race/ pages are built but kept out of the sitemap (noindex)
+    prio = {"": ("weekly", "1.0"), "about.html": ("monthly", "0.7"), "whats-new.html": ("weekly", "0.5"),
+            "contact.html": ("yearly", "0.4"), "privacy.html": ("yearly", "0.3"), "terms.html": ("yearly", "0.3")}
+    allu = ["", "about.html", "whats-new.html", "contact.html", "privacy.html"] + [u for u in urls if u not in ("about.html", "whats-new.html")]
+    lm = lastmod_dates(allu, today)
+    def entry(u):
+        cf, pr = prio.get(u, ("monthly", "0.6"))
+        return f'  <url><loc>https://mouthmath.com/{u}</loc><lastmod>{lm[u]}</lastmod><changefreq>{cf}</changefreq><priority>{pr}</priority></url>\n'
     write_if_changed(ROOT / "sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
-                     f'  <url><loc>https://mouthmath.com/</loc><lastmod>{lastmod}</lastmod><changefreq>weekly</changefreq><priority>1.0</priority></url>\n'
-                     f'  <url><loc>https://mouthmath.com/contact.html</loc><lastmod>{lastmod}</lastmod><changefreq>yearly</changefreq><priority>0.4</priority></url>\n'
-                     f'  <url><loc>https://mouthmath.com/privacy.html</loc><lastmod>{lastmod}</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>\n'
-                     + "".join(f'  <url><loc>https://mouthmath.com/{u}</loc><lastmod>{lastmod}</lastmod><changefreq>monthly</changefreq><priority>{"0.3" if u == "terms.html" else "0.6"}</priority></url>\n' for u in extra)
-                     + '</urlset>\n')
+                     + "".join(entry(u) for u in allu) + '</urlset>\n')
     print(f"\nWrote {ROOT / 'index.html'} ({len(page.encode('utf-8')) / 1024:.0f} KB"
           f"{', per-person data in data/' if split else ', all data inline'})")
 
@@ -414,7 +467,7 @@ a:focus-visible{outline:2px solid var(--red);outline-offset:2px;border-radius:2p
 header{border-bottom:1px solid var(--rule);padding:14px 20px}
 header .in{max-width:780px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:16px}
 header .logo{display:block;line-height:0}header .logo img{height:48px;width:auto;aspect-ratio:925/144;display:block}
-header .back{font-size:15px;font-weight:700;white-space:nowrap}
+header .back,header .hl{font-size:15px;font-weight:700;white-space:nowrap}header .hnav{display:flex;align-items:center;gap:18px}
 main{max-width:780px;margin:0 auto;padding:28px 20px 40px}
 h1{font-size:32px;line-height:1.15;letter-spacing:-.025em;margin:0 0 6px}
 .upd{color:var(--muted);font-size:14px;margin:0 0 26px}
@@ -426,7 +479,7 @@ footer{border-top:1px solid var(--rule);color:var(--muted);font-size:14px;paddin
 footer a{color:var(--muted)}
 .mmcopy{margin-top:8px;font:400 12px/1.4 Arial,Helvetica,sans-serif;color:#7d776d;text-align:center;letter-spacing:0}
 @media (max-width:640px){header{padding:12px 16px}header .logo img{height:38px}main{padding:22px 16px 32px}h1{font-size:26px}h2{font-size:18px}body{font-size:15.5px}}
-@media (max-width:420px){header .in{flex-wrap:wrap;row-gap:6px}}
+@media (max-width:520px){header .in{flex-wrap:wrap;row-gap:6px}header .hnav{width:100%;justify-content:space-between}}
 .mmform{display:grid;gap:4px;max-width:520px;margin:6px 0 12px;font-family:Arial,Helvetica,sans-serif}.mmform label{font-size:13px;font-weight:700;color:#f3eee4;margin-top:6px}.mmform .opt{font-weight:400;color:var(--muted)}.mmform input:not([type=checkbox]),.mmform textarea{font:16px/1.35 Arial,Helvetica,sans-serif;color:#f3eee4;background:#0b0b0b;border:1px solid #3a3733;border-radius:6px;padding:9px 11px;width:100%;box-sizing:border-box}.mmform textarea{resize:vertical;min-height:96px}.mmform input:focus,.mmform textarea:focus{outline:2px solid #ff5449;outline-offset:1px;border-color:#ff5449}.mmform button{justify-self:start;margin-top:10px;min-height:44px;padding:0 24px;border:0;border-radius:8px;background:#ff5449;color:#fff;font:700 16px Arial,Helvetica,sans-serif;cursor:pointer}.mmform button:hover{background:#ff6b61}.mmform button:disabled{opacity:.6;cursor:default}.mmform button:focus-visible{outline:2px solid #fff;outline-offset:2px}.mmform .mmhp{position:absolute!important;left:-9999px!important;width:1px;height:1px;opacity:0}.mmform .fmsg{margin:6px 0 0;min-height:1.2em;font-size:14px;color:#f3eee4}.mmform .fmsg.ok{color:#85bb65}.mmform .fmsg.err{color:#ff5449}@media (max-width:640px){.mmform button{width:100%}}
 /* mm33: Back to top (same as the main page's) */
 .abtop{margin:28px 0 0}
@@ -435,7 +488,7 @@ footer a{color:var(--muted)}
 html body p.abtop{text-align:right!important;display:flex!important;justify-content:flex-end!important}
 </style></head>
 <body>
-<header><div class="in"><a class="logo" href="./" aria-label="MouthMath home"><img src="assets/logo.svg?v=mm237" alt="MouthMath"></a><a class="back" href="./">&larr; Back to MouthMath</a></div></header>
+<header><div class="in"><a class="logo" href="./" aria-label="MouthMath home"><img src="assets/logo.svg?v=mm237" alt="MouthMath"></a><nav class="hnav"><a class="hl" href="about.html">About</a><a class="back" href="./">&larr; Back to MouthMath</a></nav></div></header>
 <main>
 <h1>Privacy Policy</h1>
 <p class="upd">Last updated: October 4, 2026</p>
@@ -496,7 +549,7 @@ standard request information such as your IP address; see the <a href="https://w
 <form class="mmform" id="pform" action="https://api.web3forms.com/submit" method="POST"><input type="hidden" name="access_key" value="a7f0f3e1-21eb-42b6-af4b-7d083c91c1b4"><input type="hidden" name="subject" value="MouthMath privacy question"><input type="hidden" name="from_name" value="MouthMath website"><input type="checkbox" name="botcheck" class="mmhp" tabindex="-1" autocomplete="off" aria-hidden="true"><label for="pformN">Name <span class="opt">(optional)</span></label><input id="pformN" name="name" autocomplete="name" maxlength="100"><label for="pformE">Email</label><input id="pformE" type="email" name="email" required autocomplete="email" maxlength="200" inputmode="email"><label for="pformM">Message</label><textarea id="pformM" name="message" required rows="4" maxlength="5000"></textarea><button type="submit">Send</button><p class="fmsg" role="status" aria-live="polite"></p></form>
 <p class="abtop"><button type="button" class="totop" id="toTop"><span class="tri" aria-hidden="true">&#9652;</span>Back to top</button></p>
 </main>
-<footer><a href="./">Home</a> · <a href="findings.html">Findings</a> · <a href="articles/">Articles</a> · <a href="contact.html">Contact</a> · <a href="privacy.html" aria-current="page">Privacy Policy</a> · <a href="terms.html">Terms of Use</a><div class="mmcopy">&copy; 2026 MouthMath</div></footer>
+<footer><a href="./">Home</a> · <a href="about.html">About</a> · <a href="findings.html">Findings</a> · <a href="articles/">Articles</a> · <a href="whats-new.html">What&#8217;s new</a> · <a href="contact.html">Contact</a> · <a href="privacy.html" aria-current="page">Privacy Policy</a> · <a href="terms.html">Terms of Use</a><div class="mmcopy">&copy; 2026 MouthMath</div></footer>
 <script>document.querySelectorAll('form.mmform').forEach(f=>f.addEventListener('submit',async e=>{e.preventDefault();const m=f.querySelector('.fmsg'),b=f.querySelector('button');if(f.botcheck.checked)return;if(!f.reportValidity())return;b.disabled=true;m.className='fmsg';m.textContent='Sending…';try{const r=await fetch(f.action,{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(Object.fromEntries(new FormData(f)))});const j=await r.json().catch(()=>({}));if(r.ok&&j.success){f.reset();m.className='fmsg ok';m.textContent='Thanks! Your message was sent.'}else{m.className='fmsg err';m.textContent='Sorry, the message could not be sent'+(j.message?': '+j.message:'')+'. Please try again later.'}}catch(err){m.className='fmsg err';m.textContent='Sorry, the message could not be sent (network error). Please try again later.'}finally{b.disabled=false}}))</script>
 <script>document.getElementById('toTop').onclick=()=>{scrollTo({top:0,left:0,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'});const L=document.querySelector('header .logo');if(L)L.focus({preventScroll:true})}</script>
 <script>document.querySelectorAll('a[href^="http"]').forEach(a=>{a.target='_blank';a.rel='noopener noreferrer'})</script>
@@ -2137,7 +2190,7 @@ html body .rfoot a.rplay:focus-visible{outline:2px solid #fff;outline-offset:2px
 }
 </style></head><body class="mode-ceo">
 
-<header><div class="hact"><a class="findings-link" href="findings.html" title="18 word-count findings from the transcripts"><span class="fdot" aria-hidden="true"></span>Findings <span class="fcnt">18</span></a><a class="about-link" href="#about">About</a><button type="button" class="hbtn" id="share" title="Copy a link to this exact view">Share</button></div>
+<header><div class="hact"><a class="findings-link" href="findings.html" title="18 word-count findings from the transcripts"><span class="fdot" aria-hidden="true"></span>Findings <span class="fcnt">18</span></a><a class="about-link" href="about.html">About</a><button type="button" class="hbtn" id="share" title="Copy a link to this exact view">Share</button></div>
 <div class="brand"><a class="logo" href="./" title="MouthMath home" aria-label="MouthMath home">__LOGO__</a>
 <p class="tagline">Every word counts.</p>
 
@@ -2172,10 +2225,10 @@ html body .rfoot a.rplay:focus-visible{outline:2px solid #fff;outline-offset:2px
 <ul class="speeches" id="docList"></ul></div></details>
 <div id="selSummary" class="sr-only"></div></div>
 <div class="stats" id="stats" aria-label="Word counts for the selection">
-<div class="stat"><b id="sDocs">–</b><span class="sl" data-s="docs">documents selected</span></div>
-<div class="stat"><b id="sTotal">–</b><span class="sl" data-s="total words">total words</span></div>
-<div class="stat"><b id="sUnique">–</b><span class="sl" data-s="unique">unique words</span></div>
-<div class="stat"><b id="sShown">–</b><span class="sl" data-s="shown">words shown</span></div>
+<div class="stat"><b id="sDocs">__SDOCS__</b><span class="sl" data-s="docs">documents selected</span></div>
+<div class="stat"><b id="sTotal">__STOTAL__</b><span class="sl" data-s="total words">total words</span></div>
+<div class="stat"><b id="sUnique">__SUNIQUE__</b><span class="sl" data-s="unique">unique words</span></div>
+<div class="stat"><b id="sShown">__SSHOWN__</b><span class="sl" data-s="shown">words shown</span></div>
 </div>
 <div id="vtLbl" class="vtlbl" aria-hidden="true">Choose a view</div>
 <div id="vtabs" role="tablist" aria-label="View"><button type="button" role="tab" id="tabMath" data-view="math" aria-selected="true" aria-controls="vMath">Mouth Math</button><span class="valt" aria-hidden="true">Alternative views</span><button type="button" role="tab" id="tabCloud" data-view="cloud" aria-selected="false" aria-controls="vCloud" tabindex="-1">Word Cloud</button><button type="button" role="tab" id="tabRace" data-view="race" aria-selected="false" aria-controls="vRace" tabindex="-1">Word Race</button><button type="button" role="tab" id="tabRing" data-view="ring" aria-selected="false" aria-controls="vRing" tabindex="-1">Word Ring</button></div><script>(()=>{const I={
@@ -2191,15 +2244,15 @@ document.querySelectorAll('#vtabs [data-view]').forEach(b=>{const v=I[b.dataset.
 <div class="rwho vhead" aria-live="polite"><b></b></div>
 <label class="vstop"><input type="checkbox" id="hideStop" checked> Hide common stopwords</label>
 </div>
-<details id="pbio" open><summary>About this speaker</summary><p id="bioText"></p><h4 id="wuHead">What the numbers show</h4><p id="wuText"></p><a id="bioLink" href="speakers/">Full profile and top words &rarr;</a></details>
+<details id="pbio" open><summary>About this speaker</summary><p id="bioText">__BIO__</p><h4 id="wuHead">What the numbers show</h4><p id="wuText">__WU__</p><a id="bioLink" href="speakers/">Full profile and top words &rarr;</a></details>
 <div id="vpanes" class="tab-math">
 <div class="vpane" id="vMath" role="tabpanel" aria-labelledby="tabMath"><h3 class="secth" id="superMath">Mouth Math</h3>
 <div class="cmpbar"><button type="button" class="cmpbtn" id="cmpBtn" aria-expanded="false" aria-controls="cmpPick">Compare <span class="ctri" aria-hidden="true">&#9662;</span></button><a class="cmpbtn findings-pill" href="findings.html" title="Read 18 word-count findings across Fed Chairs, Presidents &amp; CEOs">Findings <span class="fcnt">18</span> &rarr;</a><button type="button" class="cmpx" id="cmpX" hidden>&#10005; Exit compare</button></div>
 <div class="cmppick" id="cmpPick" hidden><input type="search" id="cmpQ" placeholder="Compare with… (search any speaker)" aria-label="Search a speaker to compare"><div id="cmpList"></div></div>
 <div id="cmpOut" hidden></div>
 <div class="tbwrap"><table class="only-standard"><thead><tr><th class="num" data-k="rank">Rank</th><th data-k="word">Word</th><th class="num" data-k="count">Count</th><th class="barc">Frequency</th></tr></thead>
-<tbody id="tb"></tbody></table><div class="topring" id="topRing" aria-hidden="true" hidden></div></div>
-<p class="muted" id="more"></p>
+<tbody id="tb">__ROWS__</tbody></table><noscript><p class="muted">The table above shows the top words from the latest document for the default speaker. Interactive counts, search and charts need JavaScript; static profiles are in the <a href="speakers/">speakers directory</a>.</p></noscript><div class="topring" id="topRing" aria-hidden="true" hidden></div></div>
+<p class="muted" id="more">__MORE__</p>
 <label class="rsrow" id="rsrow" hidden><input type="checkbox" id="realSpots"> View words in actual order</label></div>
 <div class="vpane" id="vCloud" role="tabpanel" aria-labelledby="tabCloud"><h3 class="secth" id="superCloud">Word Cloud</h3>
 <p class="selhint">Select a word for more info</p>
@@ -2212,7 +2265,7 @@ document.querySelectorAll('#vtabs [data-view]').forEach(b=>{const v=I[b.dataset.
 </section>
 <!-- ad slot: leader · 728x90 desktop, 320x50 phone · reserved for an AdSense unit after approval -->
 <aside class="ad" data-slot="leader" data-ad-slot-name="leader" data-ad-size="728x90" data-ad-size-phone="320x50"></aside>
-<p class="muted" id="method"><span id="dataThrough"></span>
+<p class="muted" id="method"><span id="dataThrough">__THROUGH__</span>
 <span class="kbd-hint" id="kbdHint">Shortcuts: <kbd>/</kbd> filter words · <kbd>V</kbd> switch Math ↔ Cloud · <kbd>S</kbd> share · <kbd>?</kbd> this hint</span></p>
 <div id="toast" role="status" aria-live="polite"></div>
 <!-- ad slot: incontent · 300x250 desktop and phone · reserved for an AdSense unit after approval -->
@@ -2240,11 +2293,11 @@ __RECENT__
 <p>New here? Explore <a href="findings.html">18 Key Findings from the Transcripts</a>, read <a href="articles/warsh-oct-2026-fomc.html">What Warsh&#8217;s October press conference words show</a>, <a href="articles/how-mouthmath-counts-words.html">How MouthMath counts words</a>, <a href="articles/what-the-fed-chairs-talk-about-most.html">What the Fed Chairs talk about most</a> and <a href="articles/comparing-presidential-vocabulary.html">Comparing presidential vocabulary</a>, or browse <a href="speakers/">every speaker</a>.</p>
 <h4 class="abcontact" id="contact">Contact</h4>
 <form class="mmform" id="cform" action="https://api.web3forms.com/submit" method="POST"><input type="hidden" name="access_key" value="a7f0f3e1-21eb-42b6-af4b-7d083c91c1b4"><input type="hidden" name="subject" value="MouthMath contact"><input type="hidden" name="from_name" value="MouthMath website"><input type="checkbox" name="botcheck" class="mmhp" tabindex="-1" autocomplete="off" aria-hidden="true"><label for="cformN">Name <span class="opt">(optional)</span></label><input id="cformN" name="name" autocomplete="name" maxlength="100"><label for="cformE">Email</label><input id="cformE" type="email" name="email" required autocomplete="email" maxlength="200" inputmode="email"><label for="cformM">Message</label><textarea id="cformM" name="message" required rows="4" maxlength="5000"></textarea><button type="submit">Send</button><p class="fmsg" role="status" aria-live="polite"></p></form>
-<p class="abfoot"><a href="findings.html">Findings</a> · <a href="articles/">Articles</a> · <a href="speakers/">Speakers</a> · <a href="contact.html">Contact</a> · <a href="privacy.html">Privacy Policy</a> · <a href="terms.html">Terms of Use</a></p>
+<p class="abfoot"><a href="about.html">About</a> · <a href="findings.html">Findings</a> · <a href="articles/">Articles</a> · <a href="speakers/">Speakers</a> · <a href="whats-new.html">What&#8217;s new</a> · <a href="contact.html">Contact</a> · <a href="privacy.html">Privacy Policy</a> · <a href="terms.html">Terms of Use</a></p>
 <p class="abtop"><button type="button" class="totop" id="toTop"><span class="tri" aria-hidden="true">&#9652;</span>Back to top</button></p>
 </section>
 </main>
-<footer class="sitefoot"><a href="./">Home</a> · <a href="findings.html">Findings</a> · <a href="articles/">Articles</a> · <a href="speakers/">Speakers</a> · <a href="contact.html">Contact</a> · <a href="privacy.html">Privacy Policy</a> · <a href="terms.html">Terms of Use</a> · Not financial advice · Not affiliated with anyone listed<div class="mmcopy">&copy; 2026 MouthMath</div></footer>
+<footer class="sitefoot"><a href="./">Home</a> · <a href="about.html">About</a> · <a href="findings.html">Findings</a> · <a href="articles/">Articles</a> · <a href="speakers/">Speakers</a> · <a href="whats-new.html">What&#8217;s new</a> · <a href="contact.html">Contact</a> · <a href="privacy.html">Privacy Policy</a> · <a href="terms.html">Terms of Use</a> · Not financial advice · Not affiliated with anyone listed<div class="mmcopy">&copy; 2026 MouthMath</div></footer>
 <div id="tvModal" class="tvm" hidden><div class="tvm-back" data-close></div>
 <div class="tvm-panel" role="dialog" aria-modal="true" aria-labelledby="tvmTitle"><div class="tvm-head"><h3 id="tvmTitle"></h3><span class="tvm-sub">1-year daily price</span>
 <button type="button" class="tvm-x" id="tvmX" aria-label="Close chart" data-close>&times;</button></div>
