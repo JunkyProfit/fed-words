@@ -9,14 +9,22 @@ CONTENT = ROOT / "content"
 SITE = "https://mouthmath.com/"
 MONTHS = "January February March April May June July August September October November December".split()
 
-FOOT_LINKS = [("./", "Home"), ("about.html", "About"), ("findings.html", "Findings"), ("articles/", "Articles"), ("whats-new.html", "What’s new"),
+FOOT_LINKS = [("./", "Home"), ("about.html", "About"), ("findings.html", "Findings"), ("articles/", "Articles"), ("whats-new.html", "What’s new"),
               ("contact.html", "Contact"), ("privacy.html", "Privacy Policy"), ("terms.html", "Terms of Use")]
+
+X_URL = "https://x.com/MouthMathAI"
+X_ICON = '<svg viewBox="0 0 24 24" width="12" height="12" aria-hidden="true" focusable="false" style="vertical-align:-1px;margin-right:5px;fill:currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>'
+XLINK = f'<a class="xl" href="{X_URL}" rel="me noopener" target="_blank" style="white-space:nowrap">{X_ICON}Follow on X</a>'
+
+ORG_LD = ('<script type="application/ld+json">' + json.dumps({"@context": "https://schema.org", "@type": "Organization", "@id": SITE + "#org", "name": "MouthMath",
+          "url": SITE, "logo": SITE + "assets/logo.png", "sameAs": [X_URL]}, separators=(",", ":")) + '</script>')
 
 def footer(current="", prefix=""):
     a = []
     for href, label in FOOT_LINKS:
         cur = ' aria-current="page"' if href == current else ""
         a.append(f'<a href="{prefix}{href}"{cur}>{label}</a>')
+    a.append(XLINK)
     return "<footer>" + " · ".join(a) + '<div class="mmcopy">&copy; 2026 MouthMath</div></footer>'
 
 def fdate(iso):
@@ -209,7 +217,7 @@ def recent_html(people, n=6):
     ds = sorted(((d["date"], p, d) for p in people for d in p["docs"]), key=lambda t: t[0], reverse=True)[:n]
     li = "".join(f'<li><a href="speakers/{esc(p["slug"])}.html">{esc(p["name"])}</a>: {esc(d["title"])} <span class="dt">· {fdate(d["date"])}</span></li>' for _, p, d in ds)
     return (f'<h4 class="abcontact" id="recent">Recently added</h4>\n<p class="upd">Last updated: {LAST_UPDATED}. <a href="whats-new.html">See everything that has been added</a>.</p>\n'
-            f'<ul class="abrecent"><li><a href="articles/warsh-oct-2026-fomc.html"><b>New analysis:</b> What Warsh&#8217;s October 28 press conference words show</a> <span class="dt">· October 31, 2026</span></li>{li}</ul>')
+            f'<ul class="abrecent"><li><a href="articles/bessent-vs-fed-words-dec-2026.html"><b>New analysis:</b> What Treasury Secretary Bessent says instead of &#8220;inflation&#8221;</a> <span class="dt">· December 3, 2026</span></li><li><a href="articles/warsh-oct-2026-fomc.html"><b>New analysis:</b> What Warsh&#8217;s October 28 press conference words show</a> <span class="dt">· October 31, 2026</span></li>{li}</ul>')
 
 # ---- home page: the default speaker's view, written into the static HTML (the app overwrites it on load) ----
 def _fmt_cnt(p, n):
@@ -352,7 +360,7 @@ a.rwatch:hover{border-color:#ff5449;color:#fff;box-shadow:0 0 20px rgba(255,84,7
 @media (max-width:440px){.rhero h1{font-size:24px}a.rwatch{width:100%;min-height:46px;font-size:16px}}
 """
 
-def shell(privacy, *, title, desc, path, body, current="", prefix="", og_image="", og_alt="", robots=""):
+def shell(privacy, *, title, desc, path, body, current="", prefix="", og_image="", og_alt="", robots="", head_extra=""):
     head, rest = privacy.split("<main>", 1)
     tail = rest.split("</main>", 1)[1]
     url = SITE + path
@@ -370,6 +378,8 @@ def shell(privacy, *, title, desc, path, body, current="", prefix="", og_image="
     if robots:    # e.g. "noindex, follow": pages stay crawlable (robots.txt allows everything) so the tag can be seen
         head = head.replace("<link rel=\"canonical\"", f'<meta name="robots" content="{robots}">\n<link rel="canonical"', 1)
     head = head.replace("</style>", EXTRA_CSS + "</style>", 1)
+    if head_extra:
+        head = head.rstrip() + "\n" + head_extra + "\n"
     tail = re.sub(r"<footer>.*?</footer>", lambda m: footer(current), tail, 1, flags=re.S)
     tail = tail.replace("document.getElementById('toTop').onclick", "(document.getElementById('toTop')||{}).onclick")
     page = head + "<main>\n" + body + '\n<p class="abtop"><button type="button" class="totop" id="toTop"><span class="tri" aria-hidden="true">&#9652;</span>Back to top</button></p>\n</main>' + tail
@@ -381,6 +391,12 @@ def shell(privacy, *, title, desc, path, body, current="", prefix="", og_image="
 def esc(s): return html.escape(s, quote=True)
 
 # ---- speaker pages ----
+def related_section(p):
+    items = [(s, t) for s, t in ARTICLES if p["slug"] in ARTICLE_SPEAKERS.get(s, ())]
+    if not items: return ""
+    li = "".join(f'<li><a href="articles/{esc(s)}.html">{esc(t)}</a> <span class="dt">· {fdate(ARTICLE_DATES[s])}</span></li>' for s, t in items)
+    return f'<h2>Related analysis</h2>\n<ul class="plain">{li}</ul>\n'
+
 def race_section(p, stop, tw, privacy, ndocs):
     """The Word Race now lives on the speaker page (the separate race/ pages are noindex): a short text summary,
     the share card and a link that opens the animated race in the app."""
@@ -416,7 +432,7 @@ def speaker_page(p, stop, privacy):
             f'<h2>Top 25 words</h2>\n<p>The most used words across all {len(docs)} {"document" if len(docs)==1 else "documents"} '
             f'({total:,} words in all), leaving out common words such as “the”, “and” and “of”.</p>\n'
             f'<table class="wt"><thead><tr><th class="n">Rank</th><th>Word</th><th class="n">Times said</th></tr></thead>\n<tbody>\n{rows}\n</tbody></table>\n'
-            + race_section(p, stop, tw, privacy, len(docs)) +
+            + race_section(p, stop, tw, privacy, len(docs)) + related_section(p) +
             f'<h2>Documents counted</h2>\n<p>Each link opens the original on {esc(p["source"])}.</p>\n<ol class="docs">\n' + "\n".join(li) + "\n</ol>\n"
             + (f'<p class="upd">{esc(p["credit"])}</p>' if p.get("credit") else ""))
     desc = f'{p["name"]}, {p["role"]}: a short profile, the top 25 words and links to the {len(docs)} public documents MouthMath counts.'
@@ -463,7 +479,14 @@ def terms_page(privacy):
 ARTICLES = [("how-mouthmath-counts-words", "How MouthMath counts words"),
             ("what-the-fed-chairs-talk-about-most", "What the Fed Chairs talk about most"),
             ("comparing-presidential-vocabulary", "Comparing presidential vocabulary"),
-            ("warsh-oct-2026-fomc", "What Kevin Warsh’s October 28 press conference words show")]
+            ("warsh-oct-2026-fomc", "What Kevin Warsh’s October 28 press conference words show"),
+            ("bessent-vs-fed-words-dec-2026", "What Treasury Secretary Bessent says instead of “inflation”")]
+ARTICLE_DESC = {   # hand-written meta descriptions (anything not listed uses the first full paragraph)
+    "bessent-vs-fed-words-dec-2026": "MouthMath counted 44 Treasury documents by Scott Bessent: “inflation” appears 12 times, against 260 in Powell’s 20 documents and 119 in Warsh’s 7.",
+}
+# speaker pages that link to an article (shown as "Related analysis")
+ARTICLE_SPEAKERS = {"bessent-vs-fed-words-dec-2026": ("bessent", "powell", "warsh")}
+ARTICLE_DATES = {"bessent-vs-fed-words-dec-2026": "2026-12-03"}
 
 def article_desc(body):
     """Meta description: the first real paragraph (skips the 'Published ...' line and anything under 12 words), cut at a word boundary."""
@@ -479,7 +502,7 @@ def article_page(slug, title, privacy, fill):
     body = (CONTENT / "articles" / f"{slug}.html").read_text(encoding="utf-8")
     for k, v in fill.items():
         body = body.replace("{{" + k + "}}", v)
-    desc = article_desc(body)
+    desc = ARTICLE_DESC.get(slug) or article_desc(body)
     return shell(privacy, title=title, desc=desc, path=f"articles/{slug}.html",
                  body=f"<h1>{esc(title)}</h1>\n" + body + '\n<p><a href="./">More articles</a> · <a href="../speakers/">All speakers</a></p>', prefix="../")
 
@@ -519,8 +542,41 @@ def article_fill(by, stop):
         for w in ("data", "prices", "financial", "colleagues", "productivity", "question", "markets"):
             rows.append([w] + [f'{1000 * counts(p, [d]).get(w, 0) / d["words"]:.1f}' for d in pcs])
         f["WARSH_RATE_TABLE"] = table(rows, ["Word"] + [fdate(d["date"]).rsplit(",", 1)[0] for d in pcs])
+    if all(x in by for x in ("bessent", "powell", "warsh")):
+        f.update(bessent_tables(by, stop))
     f["PRES_TABLE"] = table(rows, ["President", "Speeches", "Words per speech", "Different words", "Top 5 words"])
     return f
+
+def bessent_tables(by, stop):
+    """Tables for the Bessent-vs-Fed article: every cell is computed from the corpus."""
+    names = ("bessent", "powell", "warsh")
+    ps = [by[x] for x in names]
+    cs = [counts(p) for p in ps]
+    tots = [sum(c.values()) for c in cs]
+    heads = [f'{esc(p["name"].split()[-1])} ({len(p["docs"])} docs, {t:,} words)' for p, t in zip(ps, tots)]
+    def cell(i, *ws):
+        n = sum(cs[i].get(w, 0) for w in ws)
+        return f"{1000 * n / tots[i]:.2f} ({n:,})"
+    items = [("“inflation”", ("inflation",)), ("“growth”", ("growth",)), ("“tariff” + “tariffs”", ("tariff", "tariffs")),
+             ("“bank” + “banks”", ("bank", "banks")), ("“financial”", ("financial",)), ("“China”", ("china",)), ("“Trump”", ("trump",))]
+    out = {"BESSENT_RATE_TABLE": table([[lab] + [cell(i, *ws) for i in range(3)] for lab, ws in items], ["Uses per 1,000 words (total uses)"] + heads)}
+    rows = []
+    for p in ps:
+        tw = top_words(p, stop, 5)
+        rows.append([f'<a href="speakers/{p["slug"]}.html">{esc(p["name"])}</a>', ", ".join(f"{esc(w)} ({k:,})" for w, k in tw)])
+    out["BESSENT_TOP_TABLE"] = table(rows, ["Speaker", "Top 5 words (uses)"])
+    b = by["bessent"]
+    per = {}
+    for d in sorted(b["docs"], key=lambda d: d["date"]):
+        per.setdefault(f'{d["date"][:4]} H{1 if int(d["date"][5:7]) <= 6 else 2}', []).append(d)
+    rows = []
+    for k, ds in per.items():
+        c = counts(b, ds); t = sum(c.values())
+        rate = lambda *ws: f"{1000 * sum(c.get(w, 0) for w in ws) / t:.1f}"
+        rows.append([k.replace(" H1", ", first half").replace(" H2", ", second half"), str(len(ds)), f"{t // len(ds):,}",
+                     rate("bank", "banks"), rate("trump"), rate("growth")])
+    out["BESSENT_TIME_TABLE"] = table(rows, ["Period", "Documents", "Words per document", "“bank” + “banks” per 1,000", "“Trump” per 1,000", "“growth” per 1,000"])
+    return out
 
 def stats(by, stop):   # printed by build.py so the article text can be checked against the data
     for s, p in by.items():
@@ -1011,10 +1067,12 @@ def about_page(people, privacy):
         'Nothing on MouthMath is financial, investment, legal or other professional advice.</p>\n'
         '<h2>Keeping it current</h2>\n'
         f'<p>New documents are added as they are published. The most recent update was {LAST_UPDATED}, and the <a href="whats-new.html">What&rsquo;s new</a> page lists every addition by date.</p>\n'
+        '<h2>Follow MouthMath</h2>\n'
+        f'<p>MouthMath is on X at <a href="{X_URL}" rel="me noopener" target="_blank">@MouthMathAI</a>.</p>\n'
         '<h2>Questions and corrections</h2>\n'
         '<p>Found a mistake, or have a speaker you would like counted? Use the <a href="contact.html">Contact page</a>. '
         'Also see the <a href="privacy.html">Privacy Policy</a>.</p>\n')
-    return shell(privacy, title="About MouthMath",
+    return shell(privacy, title="About MouthMath", head_extra=ORG_LD,
                  desc=f"What MouthMath is: free word counts from public speeches, testimony and court opinions by Fed Chairs, CEOs and U.S. officials, how the words are counted, and where the documents come from.",
                  path="about.html", body=body, current="about.html")
 

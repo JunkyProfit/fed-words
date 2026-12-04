@@ -140,10 +140,11 @@ a.rwatch:hover{border-color:#ff5449;color:#fff;box-shadow:0 0 20px rgba(255,84,7
 </style></head>
 <body>
 <header><div class="in"><a class="logo" href="./" aria-label="MouthMath home"><img src="assets/logo.svg?v=mm238" alt="MouthMath"></a><nav class="hnav"><a class="hl" href="about.html">About</a><a class="back" href="./">&larr; Back to MouthMath</a></nav></div></header>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","@id":"https://mouthmath.com/#org","name":"MouthMath","url":"https://mouthmath.com/","logo":"https://mouthmath.com/assets/logo.png","sameAs":["https://x.com/MouthMathAI"]}</script>
 <main>
 <p class="eyb">About</p>
 <h1>About MouthMath</h1>
-<p class="upd">Word counts from public speeches, testimony, letters and court opinions. Last updated: November 30, 2026.</p>
+<p class="upd">Word counts from public speeches, testimony, letters and court opinions. Last updated: December 3, 2026.</p>
 <h2>What MouthMath is</h2>
 <p>MouthMath is a free reference tool that counts the words in public documents by well-known people and ranks them from most used to least used. It turns a long speech, an earnings call or a court opinion into a short list you can read at a glance, and it keeps every count tied to the original sentence so you can check the context.</p>
 <p>Right now MouthMath covers <strong>95 speakers</strong> (6 Fed Chairs, 5 Board of Governors, 31 CEOs, 10 Presidents, 4 Cabinet, 15 Senate, 2 House, 13 Governors, 9 Supreme Court) and <strong>1,181 documents</strong> from 1953 to today, about <strong>2.1 million words</strong> in all. Browse everyone in the <a href="speakers/">speakers directory</a>.</p>
@@ -172,13 +173,15 @@ a.rwatch:hover{border-color:#ff5449;color:#fff;box-shadow:0 0 20px rgba(255,84,7
 <h2>Not advice</h2>
 <p>A word count shows what someone talked about and how often. It does not show tone, intent or whether a statement was right. Nothing on MouthMath is financial, investment, legal or other professional advice.</p>
 <h2>Keeping it current</h2>
-<p>New documents are added as they are published. The most recent update was November 30, 2026, and the <a href="whats-new.html">What&rsquo;s new</a> page lists every addition by date.</p>
+<p>New documents are added as they are published. The most recent update was December 3, 2026, and the <a href="whats-new.html">What&rsquo;s new</a> page lists every addition by date.</p>
+<h2>Follow MouthMath</h2>
+<p>MouthMath is on X at <a href="https://x.com/MouthMathAI" rel="me noopener" target="_blank">@MouthMathAI</a>.</p>
 <h2>Questions and corrections</h2>
 <p>Found a mistake, or have a speaker you would like counted? Use the <a href="contact.html">Contact page</a>. Also see the <a href="privacy.html">Privacy Policy</a>.</p>
 
 <p class="abtop"><button type="button" class="totop" id="toTop"><span class="tri" aria-hidden="true">&#9652;</span>Back to top</button></p>
 </main>
-<footer><a href="./">Home</a> · <a href="about.html" aria-current="page">About</a> · <a href="findings.html">Findings</a> · <a href="articles/">Articles</a> · <a href="whats-new.html">What’s new</a> · <a href="contact.html">Contact</a> · <a href="privacy.html">Privacy Policy</a> · <a href="terms.html">Terms of Use</a><div class="mmcopy">&copy; 2026 MouthMath</div></footer>
+<footer><a href="./">Home</a> · <a href="about.html" aria-current="page">About</a> · <a href="findings.html">Findings</a> · <a href="articles/">Articles</a> · <a href="whats-new.html">What’s new</a> · <a href="contact.html">Contact</a> · <a href="privacy.html">Privacy Policy</a> · <a href="terms.html">Terms of Use</a> · <a class="xl" href="https://x.com/MouthMathAI" rel="me noopener" target="_blank" style="white-space:nowrap"><svg viewBox="0 0 24 24" width="12" height="12" aria-hidden="true" focusable="false" style="vertical-align:-1px;margin-right:5px;fill:currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>Follow on X</a><div class="mmcopy">&copy; 2026 MouthMath</div></footer>
 <script>document.querySelectorAll('form.mmform').forEach(f=>f.addEventListener('submit',async e=>{e.preventDefault();const m=f.querySelector('.fmsg'),b=f.querySelector('button');if(f.botcheck.checked)return;if(!f.reportValidity())return;b.disabled=true;m.className='fmsg';m.textContent='Sending…';try{const r=await fetch(f.action,{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(Object.fromEntries(new FormData(f)))});const j=await r.json().catch(()=>({}));if(r.ok&&j.success){f.reset();m.className='fmsg ok';m.textContent='Thanks! Your message was sent.'}else{m.className='fmsg err';m.textContent='Sorry, the message could not be sent'+(j.message?': '+j.message:'')+'. Please try again later.'}}catch(err){m.className='fmsg err';m.textContent='Sorry, the message could not be sent (network error). Please try again later.'}finally{b.disabled=false}}))</script>
 <script>(document.getElementById('toTop')||{}).onclick=()=>{scrollTo({top:0,left:0,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'});const L=document.querySelector('header .logo');if(L)L.focus({preventScroll:true})}</script>
 <script>document.querySelectorAll('a[href^="http"]').forEach(a=>{a.target='_blank';a.rel='noopener noreferrer'})</script>
