@@ -446,7 +446,8 @@ def main():
     for slug in a.only.split(","):
         P = PEOPLE[slug]; d = LOCAL / slug; idx_path = d / "index.json"
         idx = json.loads(idx_path.read_text()) if idx_path.exists() else []
-        have = {m["id"]: m for m in idx if (d / m["file"]).exists()}
+        manual = [m for m in idx if m.get("manual") and (d / m["file"]).exists()]   # hand-added documents (e.g. testimony): kept, not counted toward "max"/rolling
+        have = {m["id"]: m for m in idx if (d / m["file"]).exists() and not m.get("manual")}
         try:
             fn = {"karp": karp_list, "jassy": jassy_list, "abel": abel_list,
                   "pichai": pichai_list, "ternus": ternus_list}.get(slug)
@@ -517,6 +518,7 @@ def main():
         if "cfg" in P and P["cfg"].get("rolling") and len(meta_all) > P["max"]:
             for m in meta_all[P["max"]:]: print(f"[{slug}] rolling off {m['date']} {m['title']} (keeping the newest {P['max']})")
             meta_all = meta_all[:P["max"]]
+        meta_all = sorted(meta_all + manual, key=lambda m: m["date"], reverse=True)
         atomic_write(idx_path, json.dumps(meta_all, indent=2, ensure_ascii=False) + "\n")
         print(f"[{slug}] {len(meta_all)} document(s) in {idx_path.relative_to(ROOT)}")
 

@@ -230,10 +230,11 @@ def load_people():
         turns = c["kind"] == "turns"                                          # turns: all of the person's call remarks + Q&A answers
         people.append({"slug": c["slug"], "name": c["name"], "display": c["name"], "category": "CEOs", "role": c["role"],
                        "org": c["org"], "policy": "excerpt", "source": c["source"], "mode": "ceo", "eyebrow": c.get("eyebrow") or "CEO · " + c["org"],
-                       "doc_noun": "documents" if filings else "shareholder letters" if letter else "earnings call remarks and Q&A answers" if turns else "earnings call prepared remarks",
-                       "doc_noun1": "document" if filings else "shareholder letter" if letter else "earnings call remarks and Q&A answers" if turns else "earnings call prepared remarks",
-                       "unit": "document" if filings else "letter" if letter else "call",
-                       "unit_pl": "documents" if filings else "letters" if letter else "calls",
+                       "doc_noun": c.get("doc_noun") or ("documents" if filings else "shareholder letters" if letter else "earnings call remarks and Q&A answers" if turns else "earnings call prepared remarks"),
+                       "doc_noun1": c.get("doc_noun1") or ("document" if filings else "shareholder letter" if letter else "earnings call remarks and Q&A answers" if turns else "earnings call prepared remarks"),
+                       "unit": c.get("unit") or ("document" if filings else "letter" if letter else "call"),
+                       "unit_fixed": c.get("unit_fixed"),
+                       "unit_pl": c.get("unit_pl") or ("documents" if filings else "letters" if letter else "calls"),
                        "indices": c.get("indices", []), "ticker": c.get("ticker")})
     tvx = cfg.get("tv_exchange", {})
     for p in people:   # TradingView symbol for the price-chart popup (EXCHANGE:TICKER), only when the exchange is known
@@ -323,7 +324,7 @@ def main():
             jdocs.append(jd)
         people_out.append({k: P[k] for k in ("slug", "name", "display", "category", "role", "org", "policy",
                                              "source", "doc_noun")}
-                          | {k: P[k] for k in ("group", "mode", "eyebrow", "doc_noun1", "unit", "unit_pl", "credit", "indices", "ticker", "tv", "bio") if P.get(k)}
+                          | {k: P[k] for k in ("group", "mode", "eyebrow", "doc_noun1", "unit", "unit_pl", "unit_fixed", "credit", "indices", "ticker", "tv", "bio") if P.get(k)}
                           | {"vocab": vocab, "docs": jdocs})
 
         # ---- console report (all numbers come from here) ----
@@ -2522,7 +2523,7 @@ $('btnNone').onclick=()=>{sel=new Set();update()};
 function docKind(d){const t=(d&&d.type||'doc').replace(/^hearing remarks$/i,'remarks').replace(/^opinion of the Court$/i,'opinion');return t.replace(/\b\w/g,c=>c.toUpperCase())}
 function kindNoun(n){   // speech / letter / opinion… per speaker
   const u=P&&P.unit||'',up=P&&P.unit_pl||'';
-  if(u&&u!=='document')return n===1?u:(up||u+'s');
+  if(u&&(u!=='document'||P.unit_fixed))return n===1?u:(up||u+'s');
   const t=DOCS.map(d=>(d.type||'').toLowerCase()),sp=/^(speech|testimony|press conference|remarks|hearing|hearing remarks|address|floor remarks|conference)$/;
   if(t.length&&t.every(x=>sp.test(x)))return n===1?'speech':'speeches';
   if(t.length&&t.every(x=>x==='letter'))return n===1?'letter':'letters';

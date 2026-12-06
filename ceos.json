@@ -564,9 +564,14 @@
     "host": "investor.nvidia.com",
     "title": "^Transcript$"
    },
-   "source": "investor.nvidia.com",
+   "source": "investor.nvidia.com and banking.senate.gov",
    "fiscal": true,
-   "max": 6
+   "max": 6,
+   "unit": "document",
+   "unit_fixed": true,
+   "unit_pl": "documents",
+   "doc_noun": "documents",
+   "doc_noun1": "document"
   },
   {
    "slug": "giancarlo",
