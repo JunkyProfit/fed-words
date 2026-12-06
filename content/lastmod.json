@@ -1,19 +1,19 @@
 {
 "": {
-"d": "2026-12-03",
-"h": "e509ddd827974efa"
+"d": "2026-12-05",
+"h": "3b6ddb3b30ed15b8"
 },
 "about.html": {
-"d": "2026-12-03",
-"h": "a8e6dc9c5f331980"
+"d": "2026-12-05",
+"h": "d42b12d743340cb6"
 },
 "articles/": {
 "d": "2026-12-03",
 "h": "043ae8039e5c7a93"
 },
 "articles/bessent-vs-fed-words-dec-2026.html": {
-"d": "2026-12-03",
-"h": "1bdeac3571482ee0"
+"d": "2026-12-05",
+"h": "3b5f73be3d232775"
 },
 "articles/comparing-presidential-vocabulary.html": {
 "d": "2026-11-23",
@@ -36,8 +36,8 @@
 "h": "817073b87037d8e8"
 },
 "findings.html": {
-"d": "2026-11-23",
-"h": "d9accd07a97fd5c7"
+"d": "2026-12-05",
+"h": "694c5c88ca56425b"
 },
 "privacy.html": {
 "d": "2026-11-23",
@@ -92,8 +92,8 @@
 "h": "a3e36c5456f69e8c"
 },
 "speakers/bessent.html": {
-"d": "2026-12-03",
-"h": "760fd150b6c41496"
+"d": "2026-12-05",
+"h": "cf15b272e3774cd7"
 },
 "speakers/biden.html": {
 "d": "2026-12-03",
@@ -340,8 +340,8 @@
 "h": "852ec5841d34223e"
 },
 "speakers/powell.html": {
-"d": "2026-12-03",
-"h": "32f745160c0cf5af"
+"d": "2026-12-05",
+"h": "1c45039c2c4eb9e7"
 },
 "speakers/reagan.html": {
 "d": "2026-12-03",
@@ -416,8 +416,8 @@
 "h": "de53e9a0aa2d26a5"
 },
 "speakers/warsh.html": {
-"d": "2026-12-03",
-"h": "c3fbad94c7dd77d4"
+"d": "2026-12-05",
+"h": "eebcbbbb247a8346"
 },
 "speakers/yellen.html": {
 "d": "2026-12-03",
@@ -432,7 +432,7 @@
 "h": "aa463f7c6b31aa2c"
 },
 "whats-new.html": {
-"d": "2026-12-03",
-"h": "a48ae796537ccd36"
+"d": "2026-12-05",
+"h": "654a1e6e5caaf765"
 }
 }
