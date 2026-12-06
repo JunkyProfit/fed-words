@@ -217,7 +217,7 @@ def recent_html(people, n=6):
     ds = sorted(((d["date"], p, d) for p in people for d in p["docs"]), key=lambda t: t[0], reverse=True)[:n]
     li = "".join(f'<li><a href="speakers/{esc(p["slug"])}.html">{esc(p["name"])}</a>: {esc(d["title"])} <span class="dt">· {fdate(d["date"])}</span></li>' for _, p, d in ds)
     return (f'<h4 class="abcontact" id="recent">Recently added</h4>\n<p class="upd">Last updated: {LAST_UPDATED}. <a href="whats-new.html">See everything that has been added</a>.</p>\n'
-            f'<ul class="abrecent"><li><a href="articles/bessent-vs-fed-words-dec-2026.html"><b>New analysis:</b> What Treasury Secretary Bessent says instead of &#8220;inflation&#8221;</a> <span class="dt">· December 3, 2026</span></li><li><a href="articles/warsh-oct-2026-fomc.html"><b>New analysis:</b> What Warsh&#8217;s October 28 press conference words show</a> <span class="dt">· October 31, 2026</span></li>{li}</ul>')
+            f'<ul class="abrecent"><li><a href="articles/bessent-vs-fed-words-dec-2026.html"><b>New analysis:</b> What Treasury Secretary Bessent says instead of &#8220;inflation&#8221;</a> <span class="dt">· December 5, 2026</span></li><li><a href="articles/warsh-oct-2026-fomc.html"><b>New analysis:</b> What Warsh&#8217;s October 28 press conference words show</a> <span class="dt">· October 31, 2026</span></li>{li}</ul>')
 
 # ---- home page: the default speaker's view, written into the static HTML (the app overwrites it on load) ----
 def _fmt_cnt(p, n):
@@ -486,7 +486,7 @@ ARTICLE_DESC = {   # hand-written meta descriptions (anything not listed uses th
 }
 # speaker pages that link to an article (shown as "Related analysis")
 ARTICLE_SPEAKERS = {"bessent-vs-fed-words-dec-2026": ("bessent", "powell", "warsh")}
-ARTICLE_DATES = {"bessent-vs-fed-words-dec-2026": "2026-12-03"}
+ARTICLE_DATES = {"bessent-vs-fed-words-dec-2026": "2026-12-05"}
 
 def article_desc(body):
     """Meta description: the first real paragraph (skips the 'Published ...' line and anything under 12 words), cut at a word boundary."""
@@ -641,14 +641,14 @@ def findings_page(privacy):
 <h3>From Volcker to Powell, each Fed Chair in our sample said &ldquo;inflation&rdquo; more often than the one before&mdash;then Warsh broke the streak</h3>
 <div class="fviz">
 <div class="fviz-ttl">&ldquo;inflation&rdquo; mentions per 1,000 total words across six Fed Chairs</div>
-<div class="fbrow"><span class="flbl">Warsh <small>2026</small></span><div class="fbtrack"><div class="fbfill alt" style="width:44%"></div></div><span class="fbval"><em>5.11</em>/1k <small>(119 uses)</small></span></div>
+<div class="fbrow"><span class="flbl">Warsh <small>2026</small></span><div class="fbtrack"><div class="fbfill alt" style="width:41%"></div></div><span class="fbval"><em>4.77</em>/1k <small>(119 uses)</small></span></div>
 <div class="fbrow"><span class="flbl">Powell <small>2024&ndash;26</small></span><div class="fbtrack"><div class="fbfill" style="width:100%"></div></div><span class="fbval"><em>11.53</em>/1k <small>(260 uses)</small></span></div>
 <div class="fbrow"><span class="flbl">Yellen <small>2016&ndash;17</small></span><div class="fbtrack"><div class="fbfill" style="width:51%"></div></div><span class="fbval"><em>5.84</em>/1k <small>(282 uses)</small></span></div>
 <div class="fbrow"><span class="flbl">Bernanke <small>2013&ndash;14</small></span><div class="fbtrack"><div class="fbfill alt" style="width:24%"></div></div><span class="fbval">2.71/1k <small>(131 uses)</small></span></div>
 <div class="fbrow"><span class="flbl">Greenspan <small>2005</small></span><div class="fbtrack"><div class="fbfill alt" style="width:12%"></div></div><span class="fbval">1.37/1k <small>(60 uses)</small></span></div>
 <div class="fbrow"><span class="flbl">Volcker <small>1986&ndash;87</small></span><div class="fbtrack"><div class="fbfill alt" style="width:8%"></div></div><span class="fbval">0.96/1k <small>(70 uses)</small></span></div>
 </div>
-<p>Measured per 1,000 total words, <strong>&ldquo;inflation&rdquo;</strong> rises in every consecutive Chair&rsquo;s corpus: <strong>Paul Volcker</strong> at <span class="pnum">0.96</span> (<span class="pnum">70 uses</span> in 1986&ndash;87), <strong>Alan Greenspan</strong> at <span class="pnum">1.37</span> (<span class="pnum">60 uses</span> in 2005), <strong>Ben Bernanke</strong> at <span class="pnum">2.71</span> (<span class="pnum">131 uses</span> in 2013&ndash;14), <strong>Janet Yellen</strong> at <span class="num">5.84</span> (<span class="num">282 uses</span> in 2016&ndash;17), and <strong>Jerome Powell</strong> at <span class="num">11.53</span> (<span class="num">260 uses</span> in 2024&ndash;26). <strong>Kevin Warsh</strong> breaks that run at <span class="num">5.11</span> (<span class="num">119 uses</span> in 23,297 words, June&ndash;October 2026)&mdash;see <a href="#f16">Finding #16</a>.</p>
+<p>Measured per 1,000 total words, <strong>&ldquo;inflation&rdquo;</strong> rises in every consecutive Chair&rsquo;s corpus: <strong>Paul Volcker</strong> at <span class="pnum">0.96</span> (<span class="pnum">70 uses</span> in 1986&ndash;87), <strong>Alan Greenspan</strong> at <span class="pnum">1.37</span> (<span class="pnum">60 uses</span> in 2005), <strong>Ben Bernanke</strong> at <span class="pnum">2.71</span> (<span class="pnum">131 uses</span> in 2013&ndash;14), <strong>Janet Yellen</strong> at <span class="num">5.84</span> (<span class="num">282 uses</span> in 2016&ndash;17), and <strong>Jerome Powell</strong> at <span class="num">11.53</span> (<span class="num">260 uses</span> in 2024&ndash;26). <strong>Kevin Warsh</strong> breaks that run at <span class="num">4.77</span> (<span class="num">119 uses</span> in 24,938 words, June&ndash;November 2026)&mdash;see <a href="#f16">Finding #16</a>.</p>
 <p>While each Chair&rsquo;s 20-speech sample captures the economic backdrop near the end of their tenure, the steady climb from Volcker through Powell also aligns with the institutional shift toward explicit inflation targeting and modern &ldquo;forward guidance,&rdquo; where public communication is itself part of monetary policy. These are sample-level word counts, not a full record of each Chair&rsquo;s remarks, and Warsh&rsquo;s sample so far is only six documents, mostly press conferences.</p>
 <div class="flinks">
 <a href="./#person=warsh&amp;docs=all">Warsh &rarr;</a>
@@ -874,16 +874,16 @@ def findings_page(privacy):
 <div class="fsec-hd" id="warsh"><h2>IV. New Fed Chair</h2><span>Findings 16 &ndash; 18 &middot; Kevin Warsh (Jun &ndash; Oct 2026)</span></div>
 
 <article class="fcard" id="f16">
-<div class="ftop"><span class="fnum">#16</span><span class="ftag">Federal Reserve Chair &middot; Kevin Warsh (Jun &ndash; Oct 2026)</span></div>
+<div class="ftop"><span class="fnum">#16</span><span class="ftag">Federal Reserve Chair &middot; Kevin Warsh (Jun &ndash; Nov 2026)</span></div>
 <h3>Warsh breaks the Chair-by-Chair climb in &ldquo;inflation&rdquo; talk</h3>
 <div class="fgrid">
-<div class="fstat"><div class="fsw">Warsh &ldquo;inflation&rdquo;</div><div class="fsv">5.11 / 1k</div><div class="fss">119 uses in 23,297 words</div></div>
+<div class="fstat"><div class="fsw">Warsh &ldquo;inflation&rdquo;</div><div class="fsv">4.77 / 1k</div><div class="fss">119 uses in 24,938 words</div></div>
 <div class="fstat"><div class="fsw">Powell &ldquo;inflation&rdquo;</div><div class="fsv">11.53 / 1k</div><div class="fss">260 uses, 2024&ndash;26</div></div>
-<div class="fstat"><div class="fsw">Warsh prepared texts</div><div class="fsv">6.98 / 1k</div><div class="fss">34 uses in 4,871 words</div></div>
+<div class="fstat"><div class="fsw">Warsh prepared texts</div><div class="fsv">5.22 / 1k</div><div class="fss">34 uses in 6,512 words</div></div>
 <div class="fstat"><div class="fsw">Warsh press conferences</div><div class="fsv">4.61 / 1k</div><div class="fss">85 uses in 18,426 words</div></div>
 </div>
-<p>Across <strong>Kevin Warsh&rsquo;s</strong> six indexed documents (June 17 to October 28, 2026: four FOMC press conferences, one Congressional testimony, and one speech), <strong>&ldquo;inflation&rdquo;</strong> appears <span class="num">119 times</span> in <span class="num">23,297 words</span>, or <span class="num">5.11 per 1,000</span>&mdash;tied with <strong>&ldquo;policy&rdquo;</strong> (also 119) as his most-used content word, and less than half of Powell&rsquo;s <span class="pnum">11.53</span>. That ends the run in <a href="#f3">Finding #03</a>, where each Chair from Volcker through Powell came in higher than the one before.</p>
-<p><strong>Caveat:</strong> Powell&rsquo;s sample is speeches and testimony, while most of Warsh&rsquo;s words come from press-conference answers. Counting only Warsh&rsquo;s prepared testimony and speech, his rate is <span class="pnum">6.98 per 1,000</span>&mdash;still below Powell, but closer. This is a word-count pattern in a small, early sample, not evidence of a change in policy.</p>
+<p>Across <strong>Kevin Warsh&rsquo;s</strong> seven indexed documents (June 17 to November 16, 2026: four FOMC press conferences, one Congressional testimony, and two speeches), <strong>&ldquo;inflation&rdquo;</strong> appears <span class="num">119 times</span> in <span class="num">24,938 words</span>, or <span class="num">4.77 per 1,000</span>&mdash;less than half of Powell&rsquo;s <span class="pnum">11.53</span>. <strong>&ldquo;Policy&rdquo;</strong> is now his most-used content word (123 uses). His November 16 speech added 1,641 words and no uses of &ldquo;inflation,&rdquo; which broke the earlier tie between the two words and pulled the overall rate down from 5.11. That still ends the run in <a href="#f3">Finding #03</a>, where each Chair from Volcker through Powell came in higher than the one before.</p>
+<p><strong>Caveat:</strong> Powell&rsquo;s sample is speeches and testimony, while most of Warsh&rsquo;s words come from press-conference answers. Counting only Warsh&rsquo;s prepared testimony and two speeches, his rate is <span class="pnum">5.22 per 1,000</span>&mdash;still below Powell, and closer than the all-documents figure. This is a word-count pattern in a small, early sample, not evidence of a change in policy.</p>
 <div class="flinks"><a href="./#person=warsh&amp;docs=all">Explore Kevin Warsh &rarr;</a><a href="articles/warsh-oct-2026-fomc.html">Warsh&rsquo;s October press conference &rarr;</a></div>
 </article>
 
