@@ -1,11 +1,11 @@
 {
 "": {
-"d": "2026-12-05",
-"h": "79aa0cca90be7dda"
+"d": "2026-12-07",
+"h": "bf5def2f9fa129c8"
 },
 "about.html": {
-"d": "2026-12-05",
-"h": "7e8e9563d7204e25"
+"d": "2026-12-07",
+"h": "50924ebdadd42602"
 },
 "articles/": {
 "d": "2026-12-03",
@@ -48,8 +48,8 @@
 "h": "53cbf0b849fad27c"
 },
 "speakers/abbott.html": {
-"d": "2026-12-03",
-"h": "fb4b2e93445d54d6"
+"d": "2026-12-07",
+"h": "bd5f6801cd4801aa"
 },
 "speakers/abel.html": {
 "d": "2026-12-03",
@@ -132,8 +132,8 @@
 "h": "ae8e6c7c733181a9"
 },
 "speakers/cox.html": {
-"d": "2026-12-03",
-"h": "8464ba622030dec2"
+"d": "2026-12-07",
+"h": "3b7297f97a6c7cde"
 },
 "speakers/cruz.html": {
 "d": "2026-12-03",
@@ -144,8 +144,8 @@
 "h": "2e49372bed1067da"
 },
 "speakers/desantis.html": {
-"d": "2026-12-03",
-"h": "2b440421010ead08"
+"d": "2026-12-07",
+"h": "ca19df0f1f7b1ff1"
 },
 "speakers/dimon.html": {
 "d": "2026-12-03",
@@ -164,8 +164,8 @@
 "h": "f617ed6a24644b7d"
 },
 "speakers/ferguson.html": {
-"d": "2026-12-03",
-"h": "06f53e4c4e068c50"
+"d": "2026-12-07",
+"h": "5e6bb16389e6e5a6"
 },
 "speakers/fraser.html": {
 "d": "2026-12-03",
@@ -188,8 +188,8 @@
 "h": "c8da38bf49373db9"
 },
 "speakers/green.html": {
-"d": "2026-12-03",
-"h": "3e94009215e56bc8"
+"d": "2026-12-07",
+"h": "bebe1608383b630b"
 },
 "speakers/greenspan.html": {
 "d": "2026-12-03",
@@ -204,12 +204,12 @@
 "h": "57bd33958c8d3fd1"
 },
 "speakers/hobbs.html": {
-"d": "2026-12-03",
-"h": "c45a1e162f16fea1"
+"d": "2026-12-07",
+"h": "0a3689a1317ccd17"
 },
 "speakers/hochul.html": {
-"d": "2026-12-03",
-"h": "3fa153474a7f4d8f"
+"d": "2026-12-07",
+"h": "1f6181a2875d9fad"
 },
 "speakers/huang.html": {
 "d": "2026-12-05",
@@ -252,8 +252,8 @@
 "h": "4d5c03833feb4d40"
 },
 "speakers/kemp.html": {
-"d": "2026-12-03",
-"h": "9344c10455771056"
+"d": "2026-12-07",
+"h": "51ed7b1c33bab217"
 },
 "speakers/kennedy.html": {
 "d": "2026-12-03",
@@ -288,8 +288,8 @@
 "h": "30c620bb47e634c7"
 },
 "speakers/moore.html": {
-"d": "2026-12-03",
-"h": "de9b13b0fddbe77d"
+"d": "2026-12-07",
+"h": "b030d2228b6634d7"
 },
 "speakers/moynihan.html": {
 "d": "2026-12-03",
@@ -308,8 +308,8 @@
 "h": "d807b84d204bac85"
 },
 "speakers/newsom.html": {
-"d": "2026-12-03",
-"h": "58130d5acdf0076b"
+"d": "2026-12-07",
+"h": "d7048a21292e82a4"
 },
 "speakers/niccol.html": {
 "d": "2026-12-03",
@@ -336,8 +336,8 @@
 "h": "9283b8e2fe9e7020"
 },
 "speakers/polis.html": {
-"d": "2026-12-03",
-"h": "852ec5841d34223e"
+"d": "2026-12-07",
+"h": "33b1af0689f351e0"
 },
 "speakers/powell.html": {
 "d": "2026-12-05",
@@ -348,8 +348,8 @@
 "h": "fe9e0e772cf62b30"
 },
 "speakers/reynolds.html": {
-"d": "2026-12-03",
-"h": "c5da432dc1765385"
+"d": "2026-12-07",
+"h": "ce69fe0585d86b23"
 },
 "speakers/robbins.html": {
 "d": "2026-12-03",
@@ -364,8 +364,8 @@
 "h": "73e53ea7b448d201"
 },
 "speakers/sanders.html": {
-"d": "2026-12-03",
-"h": "e9f853449b40b6b9"
+"d": "2026-12-07",
+"h": "c9837a88d0b16c1c"
 },
 "speakers/schiff.html": {
 "d": "2026-12-03",
@@ -432,7 +432,7 @@
 "h": "aa463f7c6b31aa2c"
 },
 "whats-new.html": {
-"d": "2026-12-05",
-"h": "bd32ec5ad8c122be"
+"d": "2026-12-07",
+"h": "52ea7301b9507425"
 }
 }
