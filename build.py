@@ -438,9 +438,9 @@ PRIVACY = r"""<!doctype html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5930727143587260" crossorigin="anonymous"></script>
-<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon.png?v=mm240">
-<link rel="icon" type="image/svg+xml" href="assets/favicon.svg?v=mm240">
-<link rel="apple-touch-icon" href="assets/apple-touch-icon.png?v=mm240">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon.png?v=mm241">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg?v=mm241">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png?v=mm241">
 <title>Privacy Policy — MouthMath</title>
 <meta name="description" content="MouthMath privacy policy: no accounts or logins, no personal data collected by the site itself; Google AdSense cookies and personalized ads; TradingView chart embed.">
 <link rel="canonical" href="https://mouthmath.com/privacy.html">
@@ -448,7 +448,7 @@ PRIVACY = r"""<!doctype html>
 <meta property="og:site_name" content="MouthMath">
 <meta property="og:title" content="Privacy Policy — MouthMath">
 <meta property="og:url" content="https://mouthmath.com/privacy.html">
-<meta property="og:image" content="https://mouthmath.com/assets/og-image.png?v=mm240">
+<meta property="og:image" content="https://mouthmath.com/assets/og-image.png?v=mm241">
 <meta property="og:description" content="MouthMath privacy policy: no accounts or logins, no personal data collected by the site itself; Google AdSense cookies and personalized ads; TradingView chart embed.">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -456,7 +456,7 @@ PRIVACY = r"""<!doctype html>
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Privacy Policy — MouthMath">
 <meta name="twitter:description" content="MouthMath privacy policy: no accounts or logins, no personal data collected by the site itself; Google AdSense cookies and personalized ads; TradingView chart embed.">
-<meta name="twitter:image" content="https://mouthmath.com/assets/og-image.png?v=mm240">
+<meta name="twitter:image" content="https://mouthmath.com/assets/og-image.png?v=mm241">
 <style>
 :root{--ink:#f3eee4;--muted:#a49e93;--rule:#2c2a27;--red:#ff5449;color-scheme:dark}
 *{box-sizing:border-box}
@@ -489,7 +489,7 @@ footer a{color:var(--muted)}
 html body p.abtop{text-align:right!important;display:flex!important;justify-content:flex-end!important}
 </style></head>
 <body>
-<header><div class="in"><a class="logo" href="./" aria-label="MouthMath home"><img src="assets/logo.svg?v=mm240" alt="MouthMath"></a><nav class="hnav"><a class="hl" href="about.html">About</a><a class="back" href="./">&larr; Back to MouthMath</a></nav></div></header>
+<header><div class="in"><a class="logo" href="./" aria-label="MouthMath home"><img src="assets/logo.svg?v=mm241" alt="MouthMath"></a><nav class="hnav"><a class="hl" href="about.html">About</a><a class="back" href="./">&larr; Back to MouthMath</a></nav></div></header>
 <main>
 <h1>Privacy Policy</h1>
 <p class="upd">Last updated: October 4, 2026</p>
@@ -561,10 +561,10 @@ TEMPLATE = r"""<!doctype html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5930727143587260" crossorigin="anonymous"></script>
-<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon.png?v=mm240">
-<link rel="icon" type="image/svg+xml" href="assets/favicon.svg?v=mm240">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon.png?v=mm241">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg?v=mm241">
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
-<link rel="apple-touch-icon" href="assets/apple-touch-icon.png?v=mm240">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png?v=mm241">
 <title>MouthMath — Word Counts from Fed Chairman Speeches &amp; CEO Earnings Calls</title>
 <meta name="description" content="Word counts from Fed Chairman Kevin Warsh&#39;s speeches and testimony, CEO earnings calls and shareholder letters (JPMorgan&#39;s Jamie Dimon and more) and US government officials. See which words lead. Built for investors, traders, prediction-market players, journalists and researchers.">
 <meta name="keywords" content="Federal Reserve, Fed Chairman, Kevin Warsh, Jerome Powell, Janet Yellen, Ben Bernanke, Alan Greenspan, FOMC, interest rates, inflation, monetary policy, banks, banking, CEO earnings calls, shareholder letters, JPMorgan, Jamie Dimon, US Treasury, Scott Bessent, Congress, Senate, Senators, Governors, Supreme Court, word frequency, word count, speech analysis, text analysis">
@@ -577,14 +577,14 @@ TEMPLATE = r"""<!doctype html>
 <meta property="og:title" content="MouthMath — Word Counts from Fed Chairman Speeches &amp; CEO Earnings Calls">
 <meta property="og:description" content="Every word counts. Fed Chairman speeches, CEO earnings calls and shareholder letters, and US government remarks, ranked by word frequency in Word Cloud and the sortable Mouth Math table.">
 <meta property="og:url" content="https://mouthmath.com/">
-<meta property="og:image" content="https://mouthmath.com/assets/og-image.png?v=mm240">
+<meta property="og:image" content="https://mouthmath.com/assets/og-image.png?v=mm241">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="MouthMath logo">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="MouthMath — Word Counts from Fed Chairman Speeches &amp; CEO Earnings Calls">
 <meta name="twitter:description" content="Every word counts. Fed Chairman speeches, CEO earnings calls and shareholder letters, and US government remarks, ranked by word frequency in Word Cloud and the sortable Mouth Math table.">
-<meta name="twitter:image" content="https://mouthmath.com/assets/og-image.png?v=mm240">
+<meta name="twitter:image" content="https://mouthmath.com/assets/og-image.png?v=mm241">
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://mouthmath.com/#org","name":"MouthMath","url":"https://mouthmath.com/","logo":"https://mouthmath.com/assets/logo.png","sameAs":["https://x.com/MouthMathAI"]},{"@type":"WebSite","@id":"https://mouthmath.com/#website","name":"MouthMath","url":"https://mouthmath.com/","inLanguage":"en","publisher":{"@id":"https://mouthmath.com/#org"},"description":"Word counts from official Federal Reserve Chair speeches, CEO earnings calls and shareholder letters, and US government remarks."},{"@type":"WebApplication","@id":"https://mouthmath.com/#app","name":"MouthMath","url":"https://mouthmath.com/","applicationCategory":"ReferenceApplication","operatingSystem":"Any (web browser)","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"Free word-frequency and speech analysis tool: pick a speaker and documents, then see every word counted and ranked in Word Cloud (words sized by count) or Mouth Math (a sortable ranked table), with the sentences behind each count.","isPartOf":{"@id":"https://mouthmath.com/#website"}},{"@type":"Dataset","@id":"https://mouthmath.com/#dataset","name":"MouthMath word counts","description":"Word frequency counts computed from official, publicly available texts: Federal Reserve Chair speeches and congressional testimony (federalreserve.gov), CEO earnings call prepared remarks and shareholder letters from company investor-relations sites, and remarks, testimony and opinions by US Cabinet secretaries, US senators, House leaders, state governors and Supreme Court Justices.","url":"https://mouthmath.com/","isAccessibleForFree":true,"keywords":["Federal Reserve","Fed Chairman","monetary policy","inflation","interest rates","banks","CEO earnings calls","shareholder letters","US government","word frequency","speech analysis"],"variableMeasured":"Word frequency (count of each word per selected speaker and documents)","creator":{"@id":"https://mouthmath.com/#org"}}]}</script>
 <style>
 :root{--num-red:#9e1b24;--bg:#f5f0e6;--card:#fffdf8;--ink:#2b2a26;--muted:#6e6658;--accent:#3f6250;--line:#e6dccb;--header:#4f6656;--green:#7fa98b;--sage:#9cc7ad;--green-soft:#edf5f0;--chip-on:#dcebdf;--chip-ink:#2f4f3b}
@@ -1489,6 +1489,13 @@ body #tfbar #docPick[open]>summary.dbtn{border-color:#f3eee4!important}
 #docPick .dbn{font:700 17px/1.2 Arial,Helvetica,sans-serif;color:var(--num-red)}
 #docPick .dbv{font:700 15px/1.2 Arial,Helvetica,sans-serif;color:#f3eee4;white-space:nowrap}#docPick .dbv::after{content:" \25BE";font-size:15px}#docPick[open] .dbv::after{content:" \25B4"}
 #docPick .dbl2{font:400 13px/1.3 Arial,Helvetica,sans-serif;color:#8f897f;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+/* mm241: the word "Latest" in the Add Speeches button slowly glows and fades (3.6s ease-in-out cycle). At the low point it is close to the
+   button background (#0f0f0f); at the peak it is bright with a soft glow. */
+#docPick .ltag{animation:ltagPulse 3.6s ease-in-out infinite}
+@keyframes ltagPulse{
+  0%,100%{color:#3a3631;text-shadow:none}
+  50%{color:#f6efe2;text-shadow:0 0 6px rgba(255,120,100,.55),0 0 14px rgba(255,84,73,.3)}}
+@media (prefers-reduced-motion:reduce){#docPick .ltag{animation:none;color:inherit;text-shadow:none}}
 body #stats .stat:first-child .sl::after{content:" \25BE"}@media (max-width:640px){body #stats .stat:first-child .sl::after{content:attr(data-s) " \25BE"!important}}
 body #stats .stat:first-child .sl{text-decoration:underline dotted #ff544988;text-underline-offset:3px}
 #stats .stat:first-child{cursor:pointer}#stats .stat:first-child:focus-visible{outline:2px solid #fff;outline-offset:2px}
@@ -2533,7 +2540,7 @@ function dbFill(){const n=DOCS.length,k=sel.size,e=$('dbN'),v=$('dbV');if(!e)ret
   const pl=kindNoun(2);const Pl=pl.charAt(0).toUpperCase()+pl.slice(1);if(v)v.textContent='Add '+Pl;{const h=document.querySelector('#docPick .dshead b');if(h)h.textContent=Pl}
   const L=n?DOCS.reduce((a,b)=>b.date>a.date?b:a,DOCS[0]):null,only=!!L&&k===1&&sel.has(L.id);
   e.textContent=k===n?`All ${n.toLocaleString()}`:`${k.toLocaleString()} of ${n.toLocaleString()}`;
-  const l=$('dbLatest');if(l)l.textContent=only?`Latest · ${fmtDate(L.date)} · ${L.title}`:'';
+  const l=$('dbLatest');if(l){if(only)l.innerHTML=`<span class="ltag">Latest</span> · ${esc(fmtDate(L.date))} · ${esc(L.title)}`;else l.textContent=''}   // mm241: "Latest" pulses (CSS .ltag)
   const sl=$('sDocs').closest('.stat').querySelector('.sl');if(sl){const w=kindNoun(k);sl.textContent=w;sl.setAttribute('data-s',w)}
   e.closest('summary').setAttribute('aria-label',`${Pl}: ${e.textContent} selected. Choose`)}
 function yrsFit(){const y=$('years');if(y)y.classList.toggle('ovf',y.scrollWidth>y.clientWidth+1)}   // fade only when the years overflow
