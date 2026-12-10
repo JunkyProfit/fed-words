@@ -930,13 +930,26 @@ body #tfbar #docPick[open]>summary.dbtn{border-color:#f3eee4!important}
 #docPick .dbn{font:700 17px/1.2 Arial,Helvetica,sans-serif;color:var(--num-red)}
 #docPick .dbv{font:700 15px/1.2 Arial,Helvetica,sans-serif;color:#f3eee4;white-space:nowrap}#docPick .dbv::after{content:" \25BE";font-size:15px}#docPick[open] .dbv::after{content:" \25B4"}
 #docPick .dbl2{font:400 13px/1.3 Arial,Helvetica,sans-serif;color:#8f897f;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-/* mm241: the word "Latest" in the Add Speeches button slowly glows and fades (3.6s ease-in-out cycle). At the low point it is close to the
-   button background (#0f0f0f); at the peak it is bright with a soft glow. */
-#docPick .ltag{animation:ltagPulse 3.6s ease-in-out infinite}
-@keyframes ltagPulse{
-  0%,100%{color:#3a3631;text-shadow:none}
-  50%{color:#f6efe2;text-shadow:0 0 6px rgba(255,120,100,.55),0 0 14px rgba(255,84,73,.3)}}
-@media (prefers-reduced-motion:reduce){#docPick .ltag{animation:none;color:inherit;text-shadow:none}}
+/* mm241: the word "Latest" in the Add Speeches button flickers like a neon sign: quick stutter drops, a held bright glow, a slow dim into the
+   button background, a pause, then another shorter stutter. 4.8s cycle, linear between unevenly placed steps (no metronome). Each letter is its
+   own span (.ltc) with a 70ms delay, so the flicker ripples across the word. At most two on/off flips inside any 0.3s: no sustained strobe. */
+#docPick .ltag .ltc{animation:ltagFlicker 4.8s linear infinite backwards;animation-delay:calc(var(--i) * 70ms)}   /* backwards: letters wait dim, not gray, during their delay */
+@keyframes ltagFlicker{
+  0%{color:#2c2926;text-shadow:none}                 /* start dim, near the button background */
+  2.5%{color:#fff4e6;text-shadow:0 0 5px #ff7a66,0 0 12px rgba(255,60,45,.85),0 0 26px rgba(255,40,30,.5)}   /* snap on */
+  4%{color:#5a544d;text-shadow:none}                 /* flicker drop */
+  6%{color:#fff4e6;text-shadow:0 0 5px #ff7a66,0 0 12px rgba(255,60,45,.85),0 0 26px rgba(255,40,30,.5)}   /* back on */
+  7.2%{color:#8d847a;text-shadow:none}               /* small dip */
+  9%{color:#fff8ee;text-shadow:0 0 6px #ff8570,0 0 14px rgba(255,60,45,.9),0 0 30px rgba(255,40,30,.55)}    /* bright, hold */
+  34%{color:#fff8ee;text-shadow:0 0 6px #ff8570,0 0 14px rgba(255,60,45,.9),0 0 30px rgba(255,40,30,.55)}
+  58%{color:#2c2926;text-shadow:none}                /* slow dim into the background */
+  70%{color:#2c2926;text-shadow:none}                /* pause, dim */
+  72.5%{color:#f3e6d6;text-shadow:0 0 5px rgba(255,110,90,.8),0 0 12px rgba(255,60,45,.6)}   /* second stutter: on */
+  74%{color:#3a3631;text-shadow:none}                /* off */
+  76%{color:#ffeede;text-shadow:0 0 5px #ff7a66,0 0 12px rgba(255,60,45,.8),0 0 24px rgba(255,40,30,.45)}   /* on */
+  84%{color:#e6d8c8;text-shadow:0 0 4px rgba(255,110,90,.5),0 0 10px rgba(255,60,45,.35)}    /* easing down */
+  100%{color:#2c2926;text-shadow:none}}
+@media (prefers-reduced-motion:reduce){#docPick .ltag .ltc{animation:none;color:inherit;text-shadow:none}}
 body #stats .stat:first-child .sl::after{content:" \25BE"}@media (max-width:640px){body #stats .stat:first-child .sl::after{content:attr(data-s) " \25BE"!important}}
 body #stats .stat:first-child .sl{text-decoration:underline dotted #ff544988;text-underline-offset:3px}
 #stats .stat:first-child{cursor:pointer}#stats .stat:first-child:focus-visible{outline:2px solid #fff;outline-offset:2px}
@@ -1983,7 +1996,7 @@ function dbFill(){const n=DOCS.length,k=sel.size,e=$('dbN'),v=$('dbV');if(!e)ret
   const pl=kindNoun(2);const Pl=pl.charAt(0).toUpperCase()+pl.slice(1);if(v)v.textContent='Add '+Pl;{const h=document.querySelector('#docPick .dshead b');if(h)h.textContent=Pl}
   const L=n?DOCS.reduce((a,b)=>b.date>a.date?b:a,DOCS[0]):null,only=!!L&&k===1&&sel.has(L.id);
   e.textContent=k===n?`All ${n.toLocaleString()}`:`${k.toLocaleString()} of ${n.toLocaleString()}`;
-  const l=$('dbLatest');if(l){if(only)l.innerHTML=`<span class="ltag">Latest</span> · ${esc(fmtDate(L.date))} · ${esc(L.title)}`;else l.textContent=''}   // mm241: "Latest" pulses (CSS .ltag)
+  const l=$('dbLatest');if(l){if(only)l.innerHTML=`<span class="ltag">${[...'Latest'].map((c,i)=>`<span class="ltc" style="--i:${i}">${c}</span>`).join('')}</span> · ${esc(fmtDate(L.date))} · ${esc(L.title)}`;else l.textContent=''}   // mm241: "Latest" pulses (CSS .ltag)
   const sl=$('sDocs').closest('.stat').querySelector('.sl');if(sl){const w=kindNoun(k);sl.textContent=w;sl.setAttribute('data-s',w)}
   e.closest('summary').setAttribute('aria-label',`${Pl}: ${e.textContent} selected. Choose`)}
 function yrsFit(){const y=$('years');if(y)y.classList.toggle('ovf',y.scrollWidth>y.clientWidth+1)}   // fade only when the years overflow
