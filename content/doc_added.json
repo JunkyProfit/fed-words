@@ -65,7 +65,10 @@
 "barr20260714a": "2026-10-13",
 "barr20260901a": "2026-10-13",
 "barr20260923a": "2026-10-13",
-"barr20260929a": "2026-10-13"
+"barr20260929a": "2026-10-13",
+"barr20261112a": "2026-12-14",
+"barr20261116a": "2026-12-14",
+"barr20261118a": "2026-12-14"
 },
 "barrasso": {
 "CREC-2026-05-20-pt1-PgS2385": "2026-10-09",
@@ -106,7 +109,8 @@
 "CREC-2026-03-19-pt1-PgS1314": "2026-11-02",
 "CREC-2026-04-29-pt1-PgS2105-2": "2026-11-02",
 "CREC-2026-09-23-pt1-PgS4902-2": "2026-11-02",
-"CREC-2026-09-30-pt1-PgS5226-4": "2026-11-02"
+"CREC-2026-09-30-pt1-PgS5226-4": "2026-11-02",
+"CREC-2026-12-11-pt1-PgS6386": "2026-12-14"
 },
 "bernanke": {
 "20130404a": "2026-10-05",
@@ -174,7 +178,8 @@
 "sb0614": "2026-10-02",
 "sb0630": "2026-10-03",
 "sb0671": "2026-11-02",
-"sb0688": "2026-11-23"
+"sb0688": "2026-11-23",
+"sb0707": "2026-12-14"
 },
 "biden": {
 "address-before-joint-session-the-congress-3": "2026-10-10",
@@ -253,7 +258,10 @@
 "bowman20260929a": "2026-10-13",
 "bowman20261001a": "2026-10-13",
 "bowman20261006a": "2026-10-13",
-"bowman20261014a": "2026-10-15"
+"bowman20261014a": "2026-10-15",
+"bowman20261110a": "2026-12-14",
+"bowman20261125a": "2026-12-14",
+"bowman20261201a": "2026-12-14"
 },
 "bush41": {
 "address-administration-goals-before-joint-session-congress": "2026-10-10",
@@ -739,7 +747,9 @@
 "jefferson20260527a": "2026-10-13",
 "jefferson20260716a": "2026-10-13",
 "jefferson20260922a": "2026-10-13",
-"jefferson20261001a": "2026-10-13"
+"jefferson20261001a": "2026-10-13",
+"jefferson20261113a": "2026-12-14",
+"jefferson20261119a": "2026-12-14"
 },
 "jeffries": {
 "CREC-2026-04-15-pt1-PgH2913": "2026-10-02",
@@ -918,7 +928,9 @@
 "cook20260715a": "2026-10-13",
 "cook20260805a": "2026-10-13",
 "cook20260928a": "2026-10-13",
-"cook20260930a": "2026-10-13"
+"cook20260930a": "2026-10-13",
+"cook20261120a": "2026-12-14",
+"cook20261211a": "2026-12-14"
 },
 "lummis": {
 "CREC-2026-02-25-pt1-PgS659-2": "2026-10-09",
@@ -1155,7 +1167,15 @@
 "2026-12-03-governor-news-governor-polis-and-colorado-department-public": "2026-12-07",
 "2026-12-03-governor-news-governor-polis-directs-state-agencies-reduce-w": "2026-12-07",
 "2026-12-03-governor-news-happy-holidays-colorado-governor-polis-invites": "2026-12-07",
-"2026-12-04-governor-news-colorado-commission-higher-education-approves": "2026-12-07"
+"2026-12-04-governor-news-colorado-commission-higher-education-approves": "2026-12-07",
+"2026-12-07-governor-news-governor-polis-welcomes-bipartisan-agreement-d": "2026-12-14",
+"2026-12-08-governor-news-colorado-launches-new-wildlife-collision-preve": "2026-12-14",
+"2026-12-09-governor-news-biotechnology-company-endolith-expands-arvada": "2026-12-14",
+"2026-12-09-governor-news-governor-polis-opposes-blms-oil-and-gas-leasin": "2026-12-14",
+"2026-12-09-governor-news-polis-administration-launches-new-home-energy": "2026-12-14",
+"2026-12-10-governor-news-governor-polis-celebrates-first-trip-2026-27-s": "2026-12-14",
+"2026-12-11-governor-news-colorado-works-federal-and-local-partners-adva": "2026-12-14",
+"2026-12-11-governor-news-governor-polis-highlights-accomplishments-lowe": "2026-12-14"
 },
 "powell": {
 "powell20240823a": "2026-10-05",
@@ -1395,13 +1415,17 @@
 "waller20260903a": "2026-10-13",
 "waller20260928a": "2026-10-13",
 "waller20261001a": "2026-10-13",
-"waller20261008a": "2026-10-13"
+"waller20261008a": "2026-10-13",
+"waller20261110a": "2026-12-14",
+"waller20261117a": "2026-12-14",
+"waller20261120a": "2026-12-14"
 },
 "warsh": {
 "FOMCpresconf20260617": "2026-10-28",
 "FOMCpresconf20260729": "2026-10-28",
 "FOMCpresconf20260916": "2026-10-28",
 "FOMCpresconf20261028": "2026-10-28",
+"FOMCpresconf20261209": "2026-12-14",
 "warsh20260714a": "2026-10-01",
 "warsh20260828a": "2026-10-01",
 "warsh20261116a": "2026-11-23"

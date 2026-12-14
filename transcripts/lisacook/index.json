@@ -1,5 +1,25 @@
 [
   {
+    "file": "cook20261211a.txt",
+    "date": "2026-12-11",
+    "type": "speech",
+    "title": "Continuous Improvement in Financial Stability Analysis",
+    "speaker": "Governor Lisa D. Cook",
+    "location": "At the New York Association for Business Economics, New York, New York",
+    "url": "https://www.federalreserve.gov/newsevents/speech/cook20261211a.htm",
+    "fetched": "2026-12-14T08:12:54"
+  },
+  {
+    "file": "cook20261120a.txt",
+    "date": "2026-11-20",
+    "type": "speech",
+    "title": "The U.S. Economy in Global Context",
+    "speaker": "Governor Lisa D. Cook",
+    "location": "At the XXIX Annual Conference of the Central Bank of Chile, Santiago, Chile",
+    "url": "https://www.federalreserve.gov/newsevents/speech/cook20261120a.htm",
+    "fetched": "2026-12-14T08:12:56"
+  },
+  {
     "file": "cook20260930a.txt",
     "date": "2026-09-30",
     "type": "speech",
@@ -178,25 +198,5 @@
     "location": "At the James Madison College 2025 Spring Commencement, Michigan State University, East Lansing, Michigan",
     "url": "https://www.federalreserve.gov/newsevents/speech/cook20250503a.htm",
     "fetched": "2026-10-13T20:12:33"
-  },
-  {
-    "file": "cook20250415a.txt",
-    "date": "2025-04-15",
-    "type": "speech",
-    "title": "2025 Distinguished Alumna Award Acceptance Remarks",
-    "speaker": "Governor Lisa D. Cook",
-    "location": "At the Cal Alumni Club of Washington, D.C. Annual Reception, Washington, D.C.",
-    "url": "https://www.federalreserve.gov/newsevents/speech/cook20250415a.htm",
-    "fetched": "2026-10-13T20:12:34"
-  },
-  {
-    "file": "cook20250403a.txt",
-    "date": "2025-04-03",
-    "type": "speech",
-    "title": "The Economic Outlook and Path of Policy",
-    "speaker": "Governor Lisa D. Cook",
-    "location": "At the 2025 McKay Lecture, University of Pittsburgh, Pittsburgh, Pennsylvania ",
-    "url": "https://www.federalreserve.gov/newsevents/speech/cook20250403a.htm",
-    "fetched": "2026-10-13T20:12:36"
   }
 ]

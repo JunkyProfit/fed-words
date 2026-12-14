@@ -1,0 +1,55 @@
+Good morning, and thank you Chairman Hill, Ranking Member Waters, and Members of the Committee for the opportunity to speak with you today.
+
+Since I last appeared before this Committee in June, we have continued to advance our work to modernize supervision and regulation, and I would like to update the Committee on several key developments. In addition to moving forward on our community banking agenda, we have finalized revisions to the stress testing framework. Two interim reports from the ongoing independent review of Silicon Valley Bank's (SVB) failure have been published, and we have begun work to restructure the Federal Reserve's supervisory function. Our work to modernize supervision and regulation includes updating the CAMELS ratings framework and other long-outdated asset thresholds. This work is also advancing around the world through our participation in international bodies.
+
+Supporting Community Banks
+
+Beginning with community banks, over the summer, the Federal Financial Institutions Examination Council (FFIEC) reaffirmed its support for de novo bank formation, and we continue to examine ways to clarify approval standards and processing timelines for new banks. We also published new third-party risk-management guidance with a compliance guide tailored specifically for community banks that primarily focus on traditional banking activities, recognizing their specific challenges in negotiating with large service providers. In September, the federal banking agencies issued an interim final rule to expand 18-month exam cycle eligibility by increasing the applicable asset threshold from $3 billion to $6 billion as required by the 21st Century ROAD to Housing Act. The Federal Reserve Board (Board) will also consider broader structural reforms to asset-based thresholds, including the outdated $10 billion asset size definition for community banks, which has remained fixed for the past 15 years.
+
+Stress Testing Final Rule
+
+On September 30, the Board finalized reforms to the stress testing framework. Stress testing remains an essential component of the regulatory capital framework, helping ensure that our largest banks can continue lending even under severe stress. The final rule requires detailed information on the stress test models and scenario design to be published annually, providing opportunity for public comment. The final rule reduces volatility in stress capital buffer requirements by averaging results from the two most recent annual tests and gives firms additional time to comply with stress capital buffer requirements. These changes preserve the resilience and risk sensitivity of the stress test while making it more transparent, granular, and predictable. They strengthen both the framework and the public's confidence in it. Going forward, we will continue to improve this tool in a way that enhances our supervision.
+
+Independent Review of Silicon Valley Bank
+
+Yesterday, the Starling Advisory Group released a second report on its review of SVB's 2023 failure. The initial report found that supervisory staff knew, or should have known, about SVB's key vulnerabilities as early as March 2022 but did not act to address them. The review cited a long-standing culture of risk aversion and failure to take prompt, decisive, and proportional action; emphasized a reliance on decisionmaking by committee; and noted an organizational lack of clarity related to decision rights and accountability. Importantly, the first report concluded that the lack of effective supervision did not result from the 2018 congressional mandate to tailor banking regulation (and supervision). In addition, the first report found no evidence to support the assertion that social media fueled the run on the bank's deposits.
+
+Starling's second report found that the supervisory staff took substantial actions, but that those actions failed to mitigate SVB's key vulnerabilities. It attributes this to fragmented responsibility, authority, and accountability between the Board and Reserve Banks. The report also found that there is a lack of consensus about the statutory authority of the Vice Chair for Supervision and the accountability for the effectiveness of supervision. Of the four individuals who have served as Vice Chair for Supervision or exercised its functions, three describe the position's statutory authority in executive terms and one in federated terms.
+
+These findings will continue to inform our approach to regulation and supervision.
+
+Restructuring the Supervisory Function
+
+Over the course of this year, we have been taking steps to reorganize the Federal Reserve's supervisory function in response to both our own assessments and the findings of Starling's independent review.
+
+Our goal is to achieve a clearer, more accountable supervisory organization that strengthens decisionmaking, improves coordination with our state supervisory partners, and promotes consistent examinations, messaging, and expectations across the Federal Reserve System. Restructuring simplifies leadership structures and aligns authority with accountability, addressing core deficiencies identified in the independent SVB review—particularly the failure to act promptly and decisively on material safety and soundness concerns.
+
+Changing culture within an organization is challenging, and it is nearly impossible without structures that have clear decisionmaking authority and accountability by individuals rather than by committees.
+
+Further Progress on Supervisory and Regulatory Modernization
+
+Earlier this year, I described proposed revisions to the CAMELS rating framework to this Committee, including changes to ensure that the management component no longer singularly drives a bank's composite rating. The FFIEC continues to work toward finalizing this framework.
+
+We have also taken further steps to update regulatory tailoring and outdated thresholds. In July, the Board requested comment on a proposal to modernize Regulation O, which governs lending to bank executives and directors, to revisit thresholds, many of which had not been updated since 1979.
+
+We are also developing a proposal to update fixed-dollar asset thresholds across Federal Reserve–only regulations. The proposal includes a mechanism to automatically adjust thresholds every five years so that they remain appropriate and are not eroded by inflation and economic growth over time. Some thresholds have not been updated in four decades, which disproportionately impacts small banks. When thresholds remain static, a bank's regulatory burden can increase over time for reasons unrelated to changes in that bank's relative size, complexity, or risk profile, subjecting it to requirements designed for larger and complex banks.
+
+The Board also recently published two GENIUS Act proposals. These proposals will provide a comprehensive regulatory framework and establish a tailored application process for Board-supervised stablecoin issuers. The proposals further demonstrate our commitment to promoting innovation in the banking system, and we look forward to public comments.
+
+Finally, we expect to finalize the Basel III proposal and the GSIB surcharge framework shortly. More than a decade after the core standards were agreed upon, finalizing these proposals is long overdue. It is essential to provide regulatory certainty for long-term capital planning and to better align capital requirements with actual risks.
+
+International Modernization
+
+Through my role as Chair of the Financial Stability Board's (FSB) Standing Committee on Supervisory and Regulatory Cooperation (SRC), the FSB is working to support regulatory and supervisory modernization efforts across the globe. In October, the FSB published proposed principles for regulatory and supervisory modernization for public consultation, which were developed at the request of the U.S. G-20 Presidency. The principles encourage authorities to modernize these frameworks on an ongoing basis, tailor requirements to risk, focus on material risks, and preserve or enhance resilience.
+
+The principles also shape how we approach technology and cyber risk, both internationally and in our own supervision. Under the SRC, the FSB has advanced sound practices for the responsible adoption of artificial/super intelligence (SI). They are designed so that institutions of every size, including smaller institutions, can use SI to strengthen fraud detection and cyber defense. The standards keep accountability with boards and senior management but serve as guidelines to foster responsible SI adoption.
+
+Domestically, we apply the same approach. Supervised institutions must understand and manage technology risks. We continue to examine firms' information technology and cybersecurity practices, focusing supervision on material risks. We are also engaging with firms and service providers on SI systems, including frontier models, agentic tools, and associated cyber threats and vulnerabilities. This engagement keeps our supervisory approach current as the threat landscape rapidly evolves.
+
+These efforts help to keep U.S. institutions competitive and our financial system resilient both at home and abroad.
+
+Conclusion
+
+Together, these developments reflect a consistent principle. We appropriately calibrate our regulatory and supervisory requirements and revisit them on an ongoing basis. We also acknowledge and address our shortcomings. Through this approach, we adopt the same techniques we require of our regulated institutions, resulting in strengthened bank safety and soundness and U.S. financial stability, thereby positioning the banking system to support economic growth.
+
+Thank you, and I am happy to take your questions.

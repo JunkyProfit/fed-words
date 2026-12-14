@@ -1,5 +1,35 @@
 [
   {
+    "file": "barr20261118a.txt",
+    "date": "2026-11-18",
+    "type": "speech",
+    "title": "Investing in America\u2019s Underserved Communities",
+    "speaker": "Governor Michael S. Barr",
+    "location": "At Making Missing Markets: Catalyzing Capital and Igniting Innovation, Federal Reserve Bank of New York, New York, New York",
+    "url": "https://www.federalreserve.gov/newsevents/speech/barr20261118a.htm",
+    "fetched": "2026-12-14T08:12:47"
+  },
+  {
+    "file": "barr20261116a.txt",
+    "date": "2026-11-16",
+    "type": "speech",
+    "title": "Some Potential Financial Stability Implications of Artificial Intelligence",
+    "speaker": "Governor Michael S. Barr",
+    "location": "At the Seventh Annual Association for Computing Machinery International Conference on Artificial Intelligence in Finance, Milan, Italy",
+    "url": "https://www.federalreserve.gov/newsevents/speech/barr20261116a.htm",
+    "fetched": "2026-12-14T08:12:49"
+  },
+  {
+    "file": "barr20261112a.txt",
+    "date": "2026-11-12",
+    "type": "speech",
+    "title": "American Inequality and the Future of AI",
+    "speaker": "Governor Michael S. Barr",
+    "location": "At Yale University, New Haven, Connecticut",
+    "url": "https://www.federalreserve.gov/newsevents/speech/barr20261112a.htm",
+    "fetched": "2026-12-14T08:12:51"
+  },
+  {
     "file": "barr20260929a.txt",
     "date": "2026-09-29",
     "type": "speech",
@@ -168,35 +198,5 @@
     "location": "At the Crossing the Credit Barrier: Advancing Access and Creating Opportunities Conference, St. Louis, Missouri (via pre-recorded video)",
     "url": "https://www.federalreserve.gov/newsevents/speech/barr20251022b.htm",
     "fetched": "2026-10-13T20:11:56"
-  },
-  {
-    "file": "barr20251022a.txt",
-    "date": "2025-10-22",
-    "type": "speech",
-    "title": "Brief Remarks",
-    "speaker": "Governor Michael S. Barr",
-    "location": "At the Opportunity Finance Network Conference, Washington, D.C. (via pre-recorded video)",
-    "url": "https://www.federalreserve.gov/newsevents/speech/barr20251022a.htm",
-    "fetched": "2026-10-13T20:11:58"
-  },
-  {
-    "file": "barr20251016a.txt",
-    "date": "2025-10-16",
-    "type": "speech",
-    "title": "Exploring the Possibilities and Risks of New Payment Technologies",
-    "speaker": "Governor Michael S. Barr",
-    "location": "At 2025 D.C. Fintech Week, Washington, D.C.",
-    "url": "https://www.federalreserve.gov/newsevents/speech/barr20251016a.htm",
-    "fetched": "2026-10-13T20:11:59"
-  },
-  {
-    "file": "barr20251009a.txt",
-    "date": "2025-10-09",
-    "type": "speech",
-    "title": "The Economic Outlook and Monetary Policy",
-    "speaker": "Governor Michael S. Barr",
-    "location": "At the Economic Club of Minnesota Luncheon, Golden Valley, Minnesota",
-    "url": "https://www.federalreserve.gov/newsevents/speech/barr20251009a.htm",
-    "fetched": "2026-10-13T20:12:01"
   }
 ]

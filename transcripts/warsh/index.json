@@ -1,5 +1,15 @@
 [
   {
+    "file": "FOMCpresconf20261209.txt",
+    "date": "2026-12-09",
+    "type": "press conference",
+    "title": "FOMC Press Conference",
+    "speaker": "Chairman Kevin Warsh",
+    "location": "Washington, D.C.",
+    "url": "https://www.federalreserve.gov/mediacenter/files/FOMCpresconf20261209.pdf",
+    "fetched": "2026-12-14T08:12:31"
+  },
+  {
     "file": "warsh20261116a.txt",
     "date": "2026-11-16",
     "type": "speech",

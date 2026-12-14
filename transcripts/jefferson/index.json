@@ -1,5 +1,25 @@
 [
   {
+    "file": "jefferson20261119a.txt",
+    "date": "2026-11-19",
+    "type": "speech",
+    "title": "Monetary Policy amid Frequent and Complex Shocks",
+    "speaker": "Vice Chair Philip N. Jefferson",
+    "location": "At the International Monetary Fund and Central Bank of Brazil Conference \u201cA Quarter Century of Inflation Targeting in Latin America:  Progress, Challenges, and the Road Ahead,\u201d Bras\u00edlia, Brazil",
+    "url": "https://www.federalreserve.gov/newsevents/speech/jefferson20261119a.htm",
+    "fetched": "2026-12-14T08:12:34"
+  },
+  {
+    "file": "jefferson20261113a.txt",
+    "date": "2026-11-13",
+    "type": "speech",
+    "title": "New Technology, Old Questions: Productivity Puzzles  and the Macroeconomy",
+    "speaker": "Vice Chair Philip N. Jefferson",
+    "location": "At the University of California, San Diego Economic Roundtable, San Diego, California",
+    "url": "https://www.federalreserve.gov/newsevents/speech/jefferson20261113a.htm",
+    "fetched": "2026-12-14T08:12:36"
+  },
+  {
     "file": "jefferson20261001a.txt",
     "date": "2026-10-01",
     "type": "speech",
@@ -178,25 +198,5 @@
     "location": "At the Macroeconomics and Monetary Policy Conference, Federal Reserve Bank of San Francisco, San Francisco, California",
     "url": "https://www.federalreserve.gov/newsevents/speech/jefferson20250221a.htm",
     "fetched": "2026-10-13T20:10:48"
-  },
-  {
-    "file": "jefferson20250219a.txt",
-    "date": "2025-02-19",
-    "type": "speech",
-    "title": "How Healthy are U.S. Households\u2019 Balance Sheets?",
-    "speaker": "Vice Chair Philip N. Jefferson",
-    "location": "At the Martin H. Crego Lecture in Economics, Vassar College, Poughkeepsie, New York",
-    "url": "https://www.federalreserve.gov/newsevents/speech/jefferson20250219a.htm",
-    "fetched": "2026-10-13T20:10:50"
-  },
-  {
-    "file": "jefferson20250205a.txt",
-    "date": "2025-02-05",
-    "type": "speech",
-    "title": "Do Non-inflationary Economic Expansions Promote Shared Prosperity? Evidence from the U.S. Labor Market",
-    "speaker": "Vice Chair Philip N. Jefferson",
-    "location": "At Swarthmore College, Swarthmore, Pennsylvania",
-    "url": "https://www.federalreserve.gov/newsevents/speech/jefferson20250205a.htm",
-    "fetched": "2026-10-13T20:10:51"
   }
 ]

@@ -1,5 +1,18 @@
 [
  {
+  "id": "sb0707",
+  "file": "sb0707.txt",
+  "person": "Scott Bessent",
+  "url": "https://home.treasury.gov/news/press-releases/sb0707/",
+  "type": "speech",
+  "title": "Remarks from Secretary of the Treasury Scott Bessent on Operation Economic Outcast",
+  "date": "2026-12-08",
+  "location": "",
+  "source": "treasury.gov",
+  "note": "Remarks as prepared for delivery, U.S. Department of the Treasury",
+  "fetched": "2026-12-14T08:13:46"
+ },
+ {
   "id": "sb0688",
   "file": "sb0688.txt",
   "person": "Scott Bessent",

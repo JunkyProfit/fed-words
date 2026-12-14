@@ -1,5 +1,35 @@
 [
   {
+    "file": "bowman20261201a.txt",
+    "date": "2026-12-01",
+    "type": "testimony",
+    "title": "Supervision and Regulation",
+    "speaker": "Vice Chair for Supervision Michelle W. Bowman",
+    "location": "Before the Committee on Financial Services, U.S. House of Representatives, Washington, D.C. ",
+    "url": "https://www.federalreserve.gov/newsevents/testimony/bowman20261201a.htm",
+    "fetched": "2026-12-14T08:12:39"
+  },
+  {
+    "file": "bowman20261125a.txt",
+    "date": "2026-11-25",
+    "type": "speech",
+    "title": "Modernizing Banking Supervision: A Shared Agenda for the Americas",
+    "speaker": "Vice Chair for Supervision Michelle W. Bowman",
+    "location": "At the ASBA\u2013BCBS\u2013FSI High-Level Meeting for the Americas on Banking Supervision, Bras\u00edlia, Brazil (via pre-recorded video)",
+    "url": "https://www.federalreserve.gov/newsevents/speech/bowman20261125a.htm",
+    "fetched": "2026-12-14T08:12:41"
+  },
+  {
+    "file": "bowman20261110a.txt",
+    "date": "2026-11-10",
+    "type": "speech",
+    "title": "The U.S. Economy and Considerations for Monetary Policy",
+    "speaker": "Vice Chair for Supervision Michelle W. Bowman",
+    "location": "At the C. Peter McColough Series on International Economics Council on Foreign Relations, Washington, D.C.",
+    "url": "https://www.federalreserve.gov/newsevents/speech/bowman20261110a.htm",
+    "fetched": "2026-12-14T08:12:42"
+  },
+  {
     "file": "bowman20261014a.txt",
     "date": "2026-10-14",
     "type": "speech",
@@ -168,35 +198,5 @@
     "location": "At the Cato Institute Policy Forum: Basel III and Bank Capital Rules, Washington, D.C.",
     "url": "https://www.federalreserve.gov/newsevents/speech/bowman20260312a.htm",
     "fetched": "2026-10-13T20:11:20"
-  },
-  {
-    "file": "bowman20260303a.txt",
-    "date": "2026-03-03",
-    "type": "speech",
-    "title": "Liquidity Resiliency, Financial Stability, and the Role of the Federal Reserve",
-    "speaker": "Vice Chair for Supervision Michelle W. Bowman",
-    "location": "At The Roundtable on Liquidity and Lender of Last Resort sponsored by the Committee on Capital Markets Regulation, Washington, D.C.",
-    "url": "https://www.federalreserve.gov/newsevents/speech/bowman20260303a.htm",
-    "fetched": "2026-10-13T20:11:21"
-  },
-  {
-    "file": "bowman20260226a.txt",
-    "date": "2026-02-26",
-    "type": "testimony",
-    "title": "Supervision and Regulation",
-    "speaker": "Vice Chair for Supervision Michelle W. Bowman",
-    "location": "Before the Committee on Banking, Housing, and Urban Affairs, U.S. Senate, Washington, D.C.",
-    "url": "https://www.federalreserve.gov/newsevents/testimony/bowman20260226a.htm",
-    "fetched": "2026-10-13T20:11:23"
-  },
-  {
-    "file": "bowman20260219a.txt",
-    "date": "2026-02-19",
-    "type": "speech",
-    "title": "Opening Remarks",
-    "speaker": "Vice Chair for Supervision Michelle W. Bowman",
-    "location": "At the Federal Reserve Bank of Atlanta 2026 Banking Outlook Conference: The Next Horizon in Banking, Atlanta, Georgia (via pre-recorded video)",
-    "url": "https://www.federalreserve.gov/newsevents/speech/bowman20260219a.htm",
-    "fetched": "2026-10-13T20:11:25"
   }
 ]

@@ -1,5 +1,35 @@
 [
   {
+    "file": "waller20261120a.txt",
+    "date": "2026-11-20",
+    "type": "speech",
+    "title": "Opening Remarks",
+    "speaker": "Governor Christopher J. Waller",
+    "location": "At the 2026 College Fed Challenge Finals, Board of Governors of the Federal Reserve System, Washington, D.C. ",
+    "url": "https://www.federalreserve.gov/newsevents/speech/waller20261120a.htm",
+    "fetched": "2026-12-14T08:12:59"
+  },
+  {
+    "file": "waller20261117a.txt",
+    "date": "2026-11-17",
+    "type": "speech",
+    "title": "Considerations at the Intersection of Payments and Tokenized Markets",
+    "speaker": "Governor Christopher J. Waller",
+    "location": "At \u201cNavigating the Future of Banking and Payments,\u201d The Clearing House Annual Conference 2026, New York, New York",
+    "url": "https://www.federalreserve.gov/newsevents/speech/waller20261117a.htm",
+    "fetched": "2026-12-14T08:13:01"
+  },
+  {
+    "file": "waller20261110a.txt",
+    "date": "2026-11-10",
+    "type": "speech",
+    "title": "The Economic Outlook and Some Thoughts on Labor Market Dynamism",
+    "speaker": "Governor Christopher J. Waller",
+    "location": "At the Bank of England Watchers Conference  King\u2019s Business School and Money, Macro and Finance Society, London, United Kingdom",
+    "url": "https://www.federalreserve.gov/newsevents/speech/waller20261110a.htm",
+    "fetched": "2026-12-14T08:13:03"
+  },
+  {
     "file": "waller20261008a.txt",
     "date": "2026-10-08",
     "type": "speech",
@@ -168,35 +198,5 @@
     "location": "At the Council on Foreign Relations, New York, New York",
     "url": "https://www.federalreserve.gov/newsevents/speech/waller20251016a.htm",
     "fetched": "2026-10-13T20:13:06"
-  },
-  {
-    "file": "waller20251015a.txt",
-    "date": "2025-10-15",
-    "type": "speech",
-    "title": "Innovation at the Speed of AI",
-    "speaker": "Governor Christopher J. Waller",
-    "location": "At DC Fintech Week, Arlington, Virginia",
-    "url": "https://www.federalreserve.gov/newsevents/speech/waller20251015a.htm",
-    "fetched": "2026-10-13T20:13:07"
-  },
-  {
-    "file": "waller20250929a.txt",
-    "date": "2025-09-29",
-    "type": "speech",
-    "title": "The Next Frontier of Payments Innovation",
-    "speaker": "Governor Christopher J. Waller",
-    "location": "At Sibos 2025, Frankfurt, Germany",
-    "url": "https://www.federalreserve.gov/newsevents/speech/waller20250929a.htm",
-    "fetched": "2026-10-13T20:13:09"
-  },
-  {
-    "file": "waller20250828a.txt",
-    "date": "2025-08-28",
-    "type": "speech",
-    "title": "Let\u2019s Get On with It",
-    "speaker": "Governor Christopher J. Waller",
-    "location": "At the Economic Club of Miami, Miami, Florida",
-    "url": "https://www.federalreserve.gov/newsevents/speech/waller20250828a.htm",
-    "fetched": "2026-10-13T20:13:11"
   }
 ]
