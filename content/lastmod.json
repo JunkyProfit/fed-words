@@ -1,35 +1,39 @@
 {
 "": {
-"d": "2026-12-14",
-"h": "eee2cc16076e3864"
+"d": "2026-12-26",
+"h": "4019b3c342daf040"
 },
 "about.html": {
-"d": "2026-12-14",
-"h": "2f4f7ef4d3557bbd"
+"d": "2026-12-26",
+"h": "c78e6899c35728a8"
 },
 "articles/": {
-"d": "2026-12-03",
-"h": "043ae8039e5c7a93"
+"d": "2026-12-26",
+"h": "47f04523981ed071"
 },
 "articles/bessent-vs-fed-words-dec-2026.html": {
-"d": "2026-12-14",
-"h": "fc10984b07af4930"
+"d": "2026-12-26",
+"h": "e3ea3e84b9bb7fc2"
 },
 "articles/comparing-presidential-vocabulary.html": {
-"d": "2026-12-14",
-"h": "43bf50b64d26b4ec"
+"d": "2026-12-26",
+"h": "a95da6ea6edc48ae"
 },
 "articles/how-mouthmath-counts-words.html": {
-"d": "2026-11-23",
-"h": "fa1095b494f9c907"
+"d": "2026-12-26",
+"h": "d5cc57dc4d5eddf9"
+},
+"articles/warsh-dec-2026-fomc.html": {
+"d": "2026-12-26",
+"h": "52739b67a3d9556a"
 },
 "articles/warsh-oct-2026-fomc.html": {
-"d": "2026-12-14",
-"h": "30d65bc469110c78"
+"d": "2026-12-26",
+"h": "5b94108f313175ef"
 },
 "articles/what-the-fed-chairs-talk-about-most.html": {
-"d": "2026-12-14",
-"h": "0c0595b85f7d523b"
+"d": "2026-12-26",
+"h": "bc5248174b01d50b"
 },
 "contact.html": {
 "d": "2026-12-03",
@@ -340,8 +344,8 @@
 "h": "34fb36fc93660fab"
 },
 "speakers/powell.html": {
-"d": "2026-12-14",
-"h": "513eb67f929dc3e9"
+"d": "2026-12-26",
+"h": "30ae765489fa713a"
 },
 "speakers/reagan.html": {
 "d": "2026-12-03",
@@ -416,8 +420,8 @@
 "h": "134293527a18da59"
 },
 "speakers/warsh.html": {
-"d": "2026-12-14",
-"h": "676e138055131f43"
+"d": "2026-12-26",
+"h": "789b869ff04574cc"
 },
 "speakers/yellen.html": {
 "d": "2026-12-03",
@@ -432,7 +436,7 @@
 "h": "aa463f7c6b31aa2c"
 },
 "whats-new.html": {
-"d": "2026-12-14",
-"h": "9cdc9633433140d2"
+"d": "2026-12-26",
+"h": "083ec69c6317fdb2"
 }
 }

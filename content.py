@@ -217,7 +217,7 @@ def recent_html(people, n=6):
     ds = sorted(((d["date"], p, d) for p in people for d in p["docs"]), key=lambda t: t[0], reverse=True)[:n]
     li = "".join(f'<li><a href="speakers/{esc(p["slug"])}.html">{esc(p["name"])}</a>: {esc(d["title"])} <span class="dt">· {fdate(d["date"])}</span></li>' for _, p, d in ds)
     return (f'<h4 class="abcontact" id="recent">Recently added</h4>\n<p class="upd">Last updated: {LAST_UPDATED}. <a href="whats-new.html">See everything that has been added</a>.</p>\n'
-            f'<ul class="abrecent"><li><a href="articles/bessent-vs-fed-words-dec-2026.html"><b>New analysis:</b> What Treasury Secretary Bessent says instead of &#8220;inflation&#8221;</a> <span class="dt">· December 5, 2026</span></li><li><a href="articles/warsh-oct-2026-fomc.html"><b>New analysis:</b> What Warsh&#8217;s October 28 press conference words show</a> <span class="dt">· October 31, 2026</span></li>{li}</ul>')
+            f'<ul class="abrecent"><li><a href="articles/warsh-dec-2026-fomc.html"><b>New analysis:</b> Kevin Warsh in December: more &#8220;inflation,&#8221; fewer mentions of &#8220;data&#8221;</a> <span class="dt">· December 26, 2026</span></li><li><a href="articles/bessent-vs-fed-words-dec-2026.html"><b>New analysis:</b> What Treasury Secretary Bessent says instead of &#8220;inflation&#8221;</a> <span class="dt">· December 5, 2026</span></li><li><a href="articles/warsh-oct-2026-fomc.html"><b>New analysis:</b> What Warsh&#8217;s October 28 press conference words show</a> <span class="dt">· October 31, 2026</span></li>{li}</ul>')
 
 # ---- home page: the default speaker's view, written into the static HTML (the app overwrites it on load) ----
 def _fmt_cnt(p, n):
@@ -480,13 +480,15 @@ ARTICLES = [("how-mouthmath-counts-words", "How MouthMath counts words"),
             ("what-the-fed-chairs-talk-about-most", "What the Fed Chairs talk about most"),
             ("comparing-presidential-vocabulary", "Comparing presidential vocabulary"),
             ("warsh-oct-2026-fomc", "What Kevin Warsh’s October 28 press conference words show"),
-            ("bessent-vs-fed-words-dec-2026", "What Treasury Secretary Bessent says instead of “inflation”")]
+            ("bessent-vs-fed-words-dec-2026", "What Treasury Secretary Bessent says instead of “inflation”"),
+            ("warsh-dec-2026-fomc", "Kevin Warsh in December: more “inflation,” fewer mentions of “data”")]
 ARTICLE_DESC = {   # hand-written meta descriptions (anything not listed uses the first full paragraph)
+    "warsh-dec-2026-fomc": "Kevin Warsh said “inflation” 32 times and “data” once at his December 9, 2026 FOMC press conference. See how his words compare with earlier remarks and with Jerome Powell’s.",
     "bessent-vs-fed-words-dec-2026": "MouthMath counted 44 Treasury documents by Scott Bessent: “inflation” appears 12 times, against 260 in Powell’s 20 documents and 119 in Warsh’s 7.",
 }
 # speaker pages that link to an article (shown as "Related analysis")
-ARTICLE_SPEAKERS = {"bessent-vs-fed-words-dec-2026": ("bessent", "powell", "warsh")}
-ARTICLE_DATES = {"bessent-vs-fed-words-dec-2026": "2026-12-05"}
+ARTICLE_SPEAKERS = {"bessent-vs-fed-words-dec-2026": ("bessent", "powell", "warsh"), "warsh-dec-2026-fomc": ("warsh", "powell")}
+ARTICLE_DATES = {"bessent-vs-fed-words-dec-2026": "2026-12-05", "warsh-dec-2026-fomc": "2026-12-26"}
 
 def article_desc(body):
     """Meta description: the first real paragraph (skips the 'Published ...' line and anything under 12 words), cut at a word boundary."""
@@ -504,12 +506,12 @@ def article_page(slug, title, privacy, fill):
         body = body.replace("{{" + k + "}}", v)
     desc = ARTICLE_DESC.get(slug) or article_desc(body)
     return shell(privacy, title=title, desc=desc, path=f"articles/{slug}.html",
-                 body=f"<h1>{esc(title)}</h1>\n" + body + '\n<p><a href="./">More articles</a> · <a href="../speakers/">All speakers</a></p>', prefix="../")
+                 body=f"<h1>{esc(title)}</h1>\n" + body + '\n<p><a href="articles/">More articles</a> · <a href="speakers/">All speakers</a></p>', prefix="../")
 
 def articles_index(privacy):
-    li = '<li><strong><a href="../findings.html">18 Key Findings from the Transcripts</a></strong> &mdash; concrete word-count patterns across Fed Chairs, US Presidents, and S&amp;P 500 CEOs.</li>' + "".join(f'<li><a href="{s}.html">{esc(t)}</a></li>' for s, t in ARTICLES)
+    li = '<li><strong><a href="findings.html">18 Key Findings from the Transcripts</a></strong> &mdash; concrete word-count patterns across Fed Chairs, US Presidents, and S&amp;P 500 CEOs.</li>' + "".join(f'<li><a href="articles/{s}.html">{esc(t)}</a></li>' for s, t in ARTICLES)
     return shell(privacy, title="Articles", desc="Short articles and data findings about how MouthMath counts words and what the numbers show.",
-                 path="articles/", body=f'<h1>Articles &amp; Findings</h1>\n<p class="upd">Short reads on how MouthMath works and what the counts show.</p>\n<ul class="plain">{li}</ul>\n<p><a href="../speakers/">Browse all speakers</a></p>',
+                 path="articles/", body=f'<h1>Articles &amp; Findings</h1>\n<p class="upd">Short reads on how MouthMath works and what the counts show.</p>\n<ul class="plain">{li}</ul>\n<p><a href="speakers/">Browse all speakers</a></p>',
                  current="articles/", prefix="../")
 
 def table(rows, heads):
@@ -544,6 +546,8 @@ def article_fill(by, stop):
         f["WARSH_RATE_TABLE"] = table(rows, ["Word"] + [fdate(d["date"]).rsplit(",", 1)[0] for d in pcs])
     if all(x in by for x in ("bessent", "powell", "warsh")):
         f.update(bessent_tables(by, stop))
+    if all(x in by for x in ("warsh", "powell")):
+        f.update(warsh_dec_tables(by, stop))
     f["PRES_TABLE"] = table(rows, ["President", "Speeches", "Words per speech", "Different words", "Top 5 words"])
     return f
 
@@ -576,6 +580,34 @@ def bessent_tables(by, stop):
         rows.append([k.replace(" H1", ", first half").replace(" H2", ", second half"), str(len(ds)), f"{t // len(ds):,}",
                      rate("bank", "banks"), rate("trump"), rate("growth")])
     out["BESSENT_TIME_TABLE"] = table(rows, ["Period", "Documents", "Words per document", "“bank” + “banks” per 1,000", "“Trump” per 1,000", "“growth” per 1,000"])
+    return out
+
+def warsh_dec_tables(by, stop):
+    """Tables for the December 9, 2026 Warsh press conference article; groups are fixed by date."""
+    w, pw = by["warsh"], by["powell"]
+    pcs = sorted((d for d in w["docs"] if d["type"] == "press conference" and "2026-06-17" <= d["date"] <= "2026-12-09"), key=lambda d: d["date"])
+    dec = [d for d in pcs if d["date"] == "2026-12-09"]
+    prev = [d for d in pcs if d["date"] < "2026-12-09"]
+    other = [d for d in w["docs"] if d["type"] != "press conference" and d["date"] < "2026-12-09"]
+    powell = [d for d in pw["docs"] if "2024-08-23" <= d["date"] <= "2026-03-21"]
+    def cell(p, ds, *ws):
+        c = counts(p, ds); n = sum(c.get(x, 0) for x in ws); tot = sum(c.values())
+        return f"{1000 * n / tot:.2f} ({n:,})" if tot else "—"
+    rows = []
+    for d in pcs:
+        c = counts(w, [d])
+        rows.append([fdate(d["date"]).rsplit(",", 1)[0], f'{d["words"]:,}', str(c.get("inflation", 0)), str(c.get("data", 0))])
+    out = {"WARSH_DEC_TIMELINE": table(rows, ["Press conference", "Words", "“inflation”", "“data”"])}
+    items = [("“inflation”", ("inflation",)), ("“policy”", ("policy",)), ("“economy”", ("economy",)),
+             ("“financial”", ("financial",)), ("“conditions”", ("conditions",)), ("“markets”", ("markets",)),
+             ("“labor”", ("labor",)), ("“price” + “prices”", ("price", "prices")),
+             ("“committee” + “colleagues”", ("committee", "colleagues")), ("“data”", ("data",))]
+    out["WARSH_DEC_COMPARE"] = table([[lab, cell(w, dec, *ws), cell(w, prev, *ws)] for lab, ws in items],
+                                     ["Per 1,000 words (uses)", "Dec 9", "June–Oct (4)"])
+    items2 = [("“inflation”", ("inflation",)), ("“policy”", ("policy",)), ("“economy”", ("economy",)),
+              ("“financial”", ("financial",)), ("“markets”", ("markets",)), ("“labor”", ("labor",))]
+    out["WARSH_DEC_OTHER"] = table([[lab, cell(w, dec, *ws), cell(w, other, *ws), cell(pw, powell, *ws)] for lab, ws in items2],
+                                   ["Per 1,000 words (uses)", "Warsh Dec 9", "Warsh other (3)", "Powell (20)"])
     return out
 
 def stats(by, stop):   # printed by build.py so the article text can be checked against the data
