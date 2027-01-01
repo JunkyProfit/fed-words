@@ -446,7 +446,7 @@ def speakers_index(people, privacy):
     out = ['<h1>Speakers</h1>\n<p class="upd">Everyone MouthMath counts, with a short profile and their most used words.</p>']
     for g, ps in groups.items():
         out.append(f'<h2 class="grp">{esc(g)}</h2>\n<ul class="plain">' + "".join(
-            f'<li><a href="{esc(p["slug"])}.html">{esc(p["name"])}</a> <span class="dt">· {esc(p["role"])}</span></li>' for p in ps) + "</ul>")
+            f'<li><a href="speakers/{esc(p["slug"])}.html">{esc(p["name"])}</a> <span class="dt">· {esc(p["role"])}</span></li>' for p in ps) + "</ul>")
     return shell(privacy, title="Speakers", desc="Every speaker on MouthMath: Federal Reserve Chairs, CEOs and U.S. government officials, with profiles and top words.",
                  path="speakers/", body="\n".join(out), prefix="../")
 
